@@ -1,0 +1,22 @@
+{
+  "name": "m4-busqueda-mmr",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "tsx index.ts"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.5.1",
+    "@langchain/openai": "^1.8.5",
+    "@langchain/qdrant": "^1.0.3",
+    "@langchain/textsplitters": "^1.0.2",
+    "@qdrant/js-client-rest": "^1.20.0",
+    "dotenv": "^18.0.10"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15"
+  }
+}
