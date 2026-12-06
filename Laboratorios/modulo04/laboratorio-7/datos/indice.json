@@ -1,0 +1,152 @@
+[
+  {
+    "archivo": "01_que-es-docker.txt",
+    "categoria": "tecnologia",
+    "titulo": "Qué es Docker"
+  },
+  {
+    "archivo": "02_control-de-versiones-git.txt",
+    "categoria": "tecnologia",
+    "titulo": "Control de versiones con Git"
+  },
+  {
+    "archivo": "03_contrasenas-seguras.txt",
+    "categoria": "tecnologia",
+    "titulo": "Contraseñas seguras y autenticación"
+  },
+  {
+    "archivo": "04_computacion-en-la-nube.txt",
+    "categoria": "tecnologia",
+    "titulo": "Computación en la nube"
+  },
+  {
+    "archivo": "05_inteligencia-artificial-generativa.txt",
+    "categoria": "tecnologia",
+    "titulo": "Inteligencia artificial generativa"
+  },
+  {
+    "archivo": "06_beneficios-del-sueno.txt",
+    "categoria": "salud",
+    "titulo": "Beneficios del buen sueño"
+  },
+  {
+    "archivo": "07_hidratacion-diaria.txt",
+    "categoria": "salud",
+    "titulo": "Hidratación diaria"
+  },
+  {
+    "archivo": "08_manejo-del-estres.txt",
+    "categoria": "salud",
+    "titulo": "Manejo del estrés"
+  },
+  {
+    "archivo": "09_vacunas-y-prevencion.txt",
+    "categoria": "salud",
+    "titulo": "Vacunas y prevención"
+  },
+  {
+    "archivo": "10_alimentacion-equilibrada.txt",
+    "categoria": "salud",
+    "titulo": "Alimentación equilibrada"
+  },
+  {
+    "archivo": "11_tortilla-de-patatas.txt",
+    "categoria": "cocina",
+    "titulo": "Tortilla de patatas"
+  },
+  {
+    "archivo": "12_masa-madre-pan.txt",
+    "categoria": "cocina",
+    "titulo": "Pan con masa madre"
+  },
+  {
+    "archivo": "13_cocer-arroz-perfecto.txt",
+    "categoria": "cocina",
+    "titulo": "Cómo cocer arroz suelto"
+  },
+  {
+    "archivo": "14_conservas-caseras.txt",
+    "categoria": "cocina",
+    "titulo": "Conservas caseras seguras"
+  },
+  {
+    "archivo": "15_especias-basicas.txt",
+    "categoria": "cocina",
+    "titulo": "Especias básicas de la despensa"
+  },
+  {
+    "archivo": "16_camino-de-santiago.txt",
+    "categoria": "viajes",
+    "titulo": "El Camino de Santiago"
+  },
+  {
+    "archivo": "17_viajar-con-poco-equipaje.txt",
+    "categoria": "viajes",
+    "titulo": "Viajar con poco equipaje"
+  },
+  {
+    "archivo": "18_tren-por-europa.txt",
+    "categoria": "viajes",
+    "titulo": "Recorrer Europa en tren"
+  },
+  {
+    "archivo": "19_seguro-de-viaje.txt",
+    "categoria": "viajes",
+    "titulo": "Seguro de viaje"
+  },
+  {
+    "archivo": "20_turismo-sostenible.txt",
+    "categoria": "viajes",
+    "titulo": "Turismo sostenible"
+  },
+  {
+    "archivo": "21_fondo-de-emergencia.txt",
+    "categoria": "finanzas",
+    "titulo": "Fondo de emergencia"
+  },
+  {
+    "archivo": "22_interes-compuesto.txt",
+    "categoria": "finanzas",
+    "titulo": "El interés compuesto"
+  },
+  {
+    "archivo": "23_presupuesto-mensual.txt",
+    "categoria": "finanzas",
+    "titulo": "Presupuesto mensual"
+  },
+  {
+    "archivo": "24_diversificar-inversiones.txt",
+    "categoria": "finanzas",
+    "titulo": "Diversificar inversiones"
+  },
+  {
+    "archivo": "25_declaracion-de-la-renta.txt",
+    "categoria": "finanzas",
+    "titulo": "Declaración de la renta"
+  },
+  {
+    "archivo": "26_entrenamiento-de-fuerza.txt",
+    "categoria": "deporte",
+    "titulo": "Entrenamiento de fuerza"
+  },
+  {
+    "archivo": "27_correr-para-principiantes.txt",
+    "categoria": "deporte",
+    "titulo": "Correr para principiantes"
+  },
+  {
+    "archivo": "28_nutricion-deportiva.txt",
+    "categoria": "deporte",
+    "titulo": "Nutrición para deportistas"
+  },
+  {
+    "archivo": "29_prevencion-de-lesiones.txt",
+    "categoria": "deporte",
+    "titulo": "Prevención de lesiones deportivas"
+  },
+  {
+    "archivo": "30_historia-del-futbol.txt",
+    "categoria": "deporte",
+    "titulo": "Breve historia del fútbol"
+  }
+]
