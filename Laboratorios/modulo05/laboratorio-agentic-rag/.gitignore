@@ -14,3 +14,6 @@ dist/
 
 # Cobertura de tests
 coverage/
+
+# Índice generado con modelos locales (se regenera con npm run indexar)
+indice-ollama.json

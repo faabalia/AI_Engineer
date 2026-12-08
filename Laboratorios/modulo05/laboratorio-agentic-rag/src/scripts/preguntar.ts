@@ -13,8 +13,9 @@ import { registrarTraza } from "../traza.js";
 const { pregunta, salida, prompt } = leerArgumentosPreguntar(process.argv.slice(2));
 
 const entorno = leerEntorno(process.env);
+const rutaIndice = process.env.INDICE ?? "indice.json";
 const cliente = crearClienteOpenAI(entorno);
-const indice = JSON.parse(await readFile("indice.json", "utf8")) as Indice;
+const indice = JSON.parse(await readFile(rutaIndice, "utf8")) as Indice;
 const search = crearBuscador(corpus, indice, crearEmbedder(cliente, entorno.modeloEmbedding));
 const chat = crearChat(cliente, entorno.modelo);
 

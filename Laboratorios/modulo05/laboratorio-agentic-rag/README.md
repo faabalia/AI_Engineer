@@ -10,7 +10,7 @@ Cada consulta deja una traza en `trazas.json` (fecha de ejecución, pregunta, si
 ## Requisitos
 
 - Node.js 20 o superior
-- Una API key y un endpoint compatible con OpenAI (el proxy del curso)
+- Una API key y un endpoint compatible con OpenAI (el proxy del curso), **o bien** [Ollama](https://ollama.com) con modelos locales (ver [Ejecución con modelos locales](#ejecución-con-modelos-locales-ollama))
 
 ## Instalación
 
@@ -29,6 +29,48 @@ Rellena `.env` con tus valores:
 | `MODELO_EMBEDDING` | Modelo de embeddings |
 
 `.env` está en `.gitignore`: no se sube al repositorio.
+
+Variable opcional: `INDICE` (ruta del índice de embeddings; por defecto `indice.json`).
+
+## Ejecución con modelos locales (Ollama)
+
+Ollama expone una API compatible con OpenAI en `http://localhost:11434/v1`, así que no hace falta cambiar código: solo la configuración.
+
+1. Descarga los modelos y comprueba que Ollama está en marcha:
+
+   ```bash
+   ollama pull qwen3-embedding:4b   # embeddings (2560 dimensiones)
+   ollama pull qwen2.5:32b          # chat; debe soportar tool calling
+   ollama list
+   ```
+
+2. Crea `.env.ollama` (también ignorado por git):
+
+   ```
+   OPENAI_API_KEY=ollama
+   OPENAI_BASE_URL=http://localhost:11434/v1
+   MODELO=qwen2.5:32b
+   MODELO_EMBEDDING=qwen3-embedding:4b
+   INDICE=indice-ollama.json
+   ```
+
+   `OPENAI_API_KEY` es obligatoria para el cliente, pero Ollama ignora su valor. `INDICE` evita pisar el `indice.json` del proxy: los vectores de cada modelo tienen dimensiones distintas y no se pueden mezclar.
+
+3. Ejecuta cualquier script indicando el fichero de entorno con `DOTENV_CONFIG_PATH`:
+
+   ```bash
+   DOTENV_CONFIG_PATH=.env.ollama npm run indexar
+   DOTENV_CONFIG_PATH=.env.ollama npm run preguntar -- "¿Cuánto cuesta el envío a Baleares?"
+   DOTENV_CONFIG_PATH=.env.ollama npm run evaluar -- --salida trazas-ollama.json
+   ```
+
+   Sin el prefijo se usa `.env` (el proxy), como siempre.
+
+Ten en cuenta:
+
+- **Tool calling:** el agente lo necesita. `qwen2.5:32b` y `llama3.1` lo soportan; `qwen2.5-coder` o modelos personalizados pueden fallar.
+- **Velocidad:** `qwen2.5:32b` tarda unos 6–14 s por llamada; para evaluar con más rapidez usa `MODELO=llama3.1:8b`.
+- **Trazas:** `preguntar` y `evaluar` añaden entradas al fichero de salida (`trazas.json` por defecto). Usa otra ruta para no mezclar resultados locales con los del proxy.
 
 ## Ejecución
 
