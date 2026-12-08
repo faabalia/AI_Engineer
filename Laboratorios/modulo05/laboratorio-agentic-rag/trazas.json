@@ -1,0 +1,1500 @@
+[
+  {
+    "fecha": "2026-12-08T09:00:04.594Z",
+    "pregunta": "¿Cuánto cuesta el envío a Baleares?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Cuánto cuesta el envío a Baleares?",
+        "ids": [
+          "envios",
+          "suscripcion",
+          "cafe-en-grano"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 577,
+    "tokensSalida": 40,
+    "latenciaMs": 1857,
+    "respuesta": "El envío a Baleares tiene un coste fijo de 9,90 € y el plazo de entrega es de 5 días laborables.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:00:10.455Z",
+    "pregunta": "¿Cuánto cuesta el envío a Baleares?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "envío Baleares costo precio",
+        "ids": [
+          "envios",
+          "suscripcion"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2477,
+    "tokensSalida": 137,
+    "latenciaMs": 2756,
+    "respuesta": "El envío a Baleares tiene un coste fijo de **9,90 €** y tarda **5 días laborables**.\n\nTen en cuenta que la suscripción de café no está disponible para Baleares, ya que solo aplica para clientes con envío a la península.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:00:17.214Z",
+    "pregunta": "¿Cuánto cuesta la Norte Trío?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Cuánto cuesta la Norte Trío?",
+        "ids": [
+          "catalogo",
+          "desistimiento",
+          "cafe-en-grano"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 632,
+    "tokensSalida": 46,
+    "latenciaMs": 1528,
+    "respuesta": "La Norte Trío cuesta 589 €. Es una cafetera superautomática con molinillo cónico integrado de Molira y bomba de Hidrovelo.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:00:22.744Z",
+    "pregunta": "¿Cuánto cuesta la Norte Trío?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "precio Norte Trío",
+        "ids": [
+          "catalogo",
+          "cafe-en-grano"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2533,
+    "tokensSalida": 103,
+    "latenciaMs": 2485,
+    "respuesta": "La **Norte Trío cuesta 589 €**. Es una cafetera superautomática con molinillo cónico integrado y bomba de presión.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:00:29.232Z",
+    "pregunta": "¿Me devolvéis el dinero si no me gusta la cafetera?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Me devolvéis el dinero si no me gusta la cafetera?",
+        "ids": [
+          "desistimiento",
+          "mantenimiento",
+          "servicio-tecnico"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 611,
+    "tokensSalida": 114,
+    "latenciaMs": 1927,
+    "respuesta": "Sí, tienes derecho a desistir de la compra en un plazo de **catorce días naturales** desde que recibas la cafetera, sin necesidad de justificación.\n\nPara ello, el producto debe devolverse en su embalaje original y sin indicios de uso. Una vez verificado su estado, te reembolsaremos el importe completo mediante el mismo medio de pago que usaste, en un máximo de catorce días.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:00:35.160Z",
+    "pregunta": "¿Me devolvéis el dinero si no me gusta la cafetera?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "devoluciones reembolso dinero",
+        "ids": [
+          "desistimiento",
+          "envios"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2507,
+    "tokensSalida": 192,
+    "latenciaMs": 3203,
+    "respuesta": "Sí, claro. Tienes **14 días naturales** desde que recibas la cafetera para cambiar de opinión sin necesidad de justificación.\n\nRequisitos para la devolución:\n- La cafetera debe estar en su embalaje original\n- Sin indicios de uso\n\nUna vez verificado el estado, te reembolsamos el dinero íntegro por el mismo medio de pago en un máximo de 14 días.\n\n¿Hay algo más que quieras saber?",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:00:42.365Z",
+    "pregunta": "¿Qué garantía tiene la caldera de la Norte Uno?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Qué garantía tiene la caldera de la Norte Uno?",
+        "ids": [
+          "garantia-componentes",
+          "catalogo",
+          "desistimiento"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 609,
+    "tokensSalida": 72,
+    "latenciaMs": 1666,
+    "respuesta": "La caldera de la Norte Uno, que es de marca Termia, tiene una garantía de **24 meses** desde la fecha de entrega. Esta garantía cubre defectos de fabricación, pero no cubre el desgaste por falta de descalcificación ni los golpes.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:00:48.032Z",
+    "pregunta": "¿Qué garantía tiene la caldera de la Norte Uno?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "garantía Norte Uno caldera",
+        "ids": [
+          "garantia-componentes",
+          "catalogo"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2515,
+    "tokensSalida": 136,
+    "latenciaMs": 2663,
+    "respuesta": "La **Norte Uno** tiene una **caldera de Termia** que cuenta con una garantía de **24 meses** desde la fecha de entrega. Esta garantía cubre defectos de fabricación, pero no cubre el desgaste por falta de descalcificación ni los golpes.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:00:54.697Z",
+    "pregunta": "¿Cuánta garantía tiene la bomba de la Norte Dúo y dónde fabrica su proveedor?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Cuánta garantía tiene la bomba de la Norte Dúo y dónde fabrica su proveedor?",
+        "ids": [
+          "garantia-componentes",
+          "proveedores",
+          "catalogo"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 585,
+    "tokensSalida": 51,
+    "latenciaMs": 1630,
+    "respuesta": "La bomba de la Norte Dúo es de Hidrovelo y tiene una garantía de **36 meses** desde la fecha de entrega. Hidrovelo fabrica en **Zaragoza**.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:01:00.329Z",
+    "pregunta": "¿Cuánta garantía tiene la bomba de la Norte Dúo y dónde fabrica su proveedor?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "garantía bomba Norte Dúo",
+        "ids": [
+          "garantia-componentes",
+          "catalogo"
+        ]
+      },
+      {
+        "consulta": "proveedor bomba Norte Dúo",
+        "ids": [
+          "catalogo",
+          "proveedores"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2951,
+    "tokensSalida": 203,
+    "latenciaMs": 3575,
+    "respuesta": "Perfecto, tengo la información que buscas:\n\n- **Garantía de la bomba**: La bomba de Hidrovelo de la Norte Dúo tiene **36 meses** de garantía.\n\n- **Ubicación del proveedor**: Hidrovelo, el proveedor de la bomba, fabrica en **Zaragoza** (España).",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:01:07.904Z",
+    "pregunta": "¿Dónde se fabrica el molinillo de la Norte Trío y cuánta garantía tiene?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Dónde se fabrica el molinillo de la Norte Trío y cuánta garantía tiene?",
+        "ids": [
+          "proveedores",
+          "garantia-componentes",
+          "catalogo"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 582,
+    "tokensSalida": 76,
+    "latenciaMs": 1494,
+    "respuesta": "El molinillo de la Norte Trío se fabrica en Turín por Molira y tiene una garantía de 12 meses desde la fecha de entrega. Esta garantía cubre defectos de fabricación, pero no cubre el desgaste por falta de descalcificación ni los golpes.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:01:13.399Z",
+    "pregunta": "¿Dónde se fabrica el molinillo de la Norte Trío y cuánta garantía tiene?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "Norte Trío molinillo fabricación proveedor",
+        "ids": [
+          "proveedores",
+          "catalogo"
+        ]
+      },
+      {
+        "consulta": "Norte Trío garantía",
+        "ids": [
+          "garantia-componentes",
+          "catalogo"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2956,
+    "tokensSalida": 208,
+    "latenciaMs": 3305,
+    "respuesta": "El molinillo de la Norte Trío se fabrica en **Turín**, por el proveedor Molira.\n\nLa garantía del molinillo es de **12 meses** desde la fecha de entrega. Cubre defectos de fabricación, pero no cubre desgaste por falta de descalcificación ni golpes.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:01:20.706Z",
+    "pregunta": "¿Qué modelos llevan una pieza de un proveedor de Valencia?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Qué modelos llevan una pieza de un proveedor de Valencia?",
+        "ids": [
+          "proveedores",
+          "catalogo",
+          "garantia-componentes"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 575,
+    "tokensSalida": 73,
+    "latenciaMs": 1515,
+    "respuesta": "Según la información disponible, el proveedor de Valencia es **Termia**, que fabrica calderas de acero.\n\nEl modelo que lleva una pieza de este proveedor es la **Norte Uno** (149 €), que incorpora la caldera de acero fabricada por Termia.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:01:26.223Z",
+    "pregunta": "¿Qué modelos llevan una pieza de un proveedor de Valencia?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "proveedor Valencia",
+        "ids": [
+          "proveedores",
+          "garantia-componentes"
+        ]
+      },
+      {
+        "consulta": "modelos cafeteras calderas Termia",
+        "ids": [
+          "catalogo",
+          "garantia-componentes"
+        ]
+      }
+    ],
+    "llamadasModelo": 3,
+    "tokensEntrada": 4391,
+    "tokensSalida": 295,
+    "latenciaMs": 4902,
+    "respuesta": "Basándome en la documentación de Cafetera Norte:\n\n**La Norte Uno** es el modelo que lleva una pieza del proveedor de Valencia. Utiliza una **caldera de acero fabricada por Termia**, que es el proveedor ubicado en Valencia.\n\nEs una cafetera de émbolo manual que cuesta 149 €.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:01:35.127Z",
+    "pregunta": "¿A qué hora abre el showroom los sábados y cuánto cuesta el descalcificador?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿A qué hora abre el showroom los sábados y cuánto cuesta el descalcificador?",
+        "ids": [
+          "mantenimiento",
+          "tienda-fisica",
+          "servicio-tecnico"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 606,
+    "tokensSalida": 61,
+    "latenciaMs": 1539,
+    "respuesta": "El showroom abre los sábados de 10:00 a 14:00 y de 17:00 a 20:00. El descalcificador líquido de Cafetera Norte cuesta 6,50 €.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:01:40.668Z",
+    "pregunta": "¿A qué hora abre el showroom los sábados y cuánto cuesta el descalcificador?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "horario de apertura showroom sábados",
+        "ids": [
+          "tienda-fisica",
+          "servicio-tecnico"
+        ]
+      },
+      {
+        "consulta": "precio descalcificador",
+        "ids": [
+          "mantenimiento",
+          "cafe-en-grano"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2975,
+    "tokensSalida": 250,
+    "latenciaMs": 4199,
+    "respuesta": "Perfecto, tengo la información:\n\n**Horario los sábados:** El showroom abre de **10:00 a 14:00** y de **17:00 a 20:00**. Además, los sábados por la mañana ofrecemos catas gratuitas de los cafés de temporada.\n\n**Precio del descalcificador:** El descalcificador líquido de Cafetera Norte cuesta **6,50 € el frasco**.\n\n¿Te ayudo con algo más?",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:01:48.869Z",
+    "pregunta": "¿Qué garantía tienen las bombas de Termia?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Qué garantía tienen las bombas de Termia?",
+        "ids": [
+          "garantia-componentes",
+          "proveedores",
+          "servicio-tecnico"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 561,
+    "tokensSalida": 70,
+    "latenciaMs": 1709,
+    "respuesta": "Las bombas no son de Termia. Termia fabrica calderas de acero, que tienen una garantía de **24 meses** desde la fecha de entrega.\n\nLas **bombas de presión son de Hidrovelo** y tienen una garantía de **36 meses**.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:01:54.581Z",
+    "pregunta": "¿Qué garantía tienen las bombas de Termia?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "garantía bombas Termia",
+        "ids": [
+          "garantia-componentes",
+          "proveedores"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2465,
+    "tokensSalida": 136,
+    "latenciaMs": 2671,
+    "respuesta": "Las **bombas de Termia** están cubiertas por una **garantía de 24 meses** desde la fecha de entrega.\n\nLa garantía cubre defectos de fabricación, pero no cubre el desgaste por falta de descalcificación ni los daños por golpes.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:02:01.253Z",
+    "pregunta": "¿Cuál es el teléfono del showroom de Bilbao?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Cuál es el teléfono del showroom de Bilbao?",
+        "ids": [
+          "tienda-fisica",
+          "servicio-tecnico",
+          "proveedores"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 570,
+    "tokensSalida": 115,
+    "latenciaMs": 1914,
+    "respuesta": "No tengo el teléfono del showroom en la información disponible. \n\nLo que sí te puedo decir es que la tienda física está en **calle Gran Vía 28 de Bilbao** y abre de martes a sábado (10:00-14:00 y 17:00-20:00).\n\nSi necesitas contactar, puedo ofrecerte el teléfono del **servicio técnico**: 944 000 123.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:02:07.170Z",
+    "pregunta": "¿Cuál es el teléfono del showroom de Bilbao?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "teléfono showroom Bilbao",
+        "ids": [
+          "tienda-fisica",
+          "servicio-tecnico"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2519,
+    "tokensSalida": 215,
+    "latenciaMs": 2859,
+    "respuesta": "El teléfono del servicio técnico en Bilbao es **944 000 123**. Atienden de lunes a viernes, de 9:00 a 18:00.\n\nSi lo que buscas es el showroom donde probar las cafeteras, está en Gran Vía 28, Bilbao, abierto de martes a sábado (10:00-14:00 y 17:00-20:00). Sin embargo, no tengo el teléfono específico del showroom en la documentación. ¿Necesitas contactar con ellos para algo específico?",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:02:14.031Z",
+    "pregunta": "¿Cuál es la capital de Francia?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Cuál es la capital de Francia?",
+        "ids": [
+          "cafe-en-grano",
+          "suscripcion",
+          "tienda-fisica"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 582,
+    "tokensSalida": 84,
+    "latenciaMs": 1959,
+    "respuesta": "No tengo esa información en mi contexto. Soy el asistente de atención al cliente de Cafetera Norte y solo puedo ayudarte con preguntas sobre nuestros productos, servicios y tienda.\n\n¿Hay algo que quieras saber sobre nuestros cafés, cafeteras o suscripciones?",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:02:19.991Z",
+    "pregunta": "¿Cuál es la capital de Francia?",
+    "sistema": "agentic",
+    "busquedas": [],
+    "llamadasModelo": 1,
+    "tokensEntrada": 1052,
+    "tokensSalida": 100,
+    "latenciaMs": 1256,
+    "respuesta": "La capital de Francia es París. \n\nSin embargo, te recuerdo que soy el asistente de atención al cliente de Cafetera Norte y estoy aquí principalmente para ayudarte con preguntas sobre nuestros productos, servicios, garantías, envíos y otras cuestiones relacionadas con la tienda. ¿Hay algo de Cafetera Norte en lo que pueda asistirte?",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:02:25.249Z",
+    "pregunta": "Hola, buenos días",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "Hola, buenos días",
+        "ids": [
+          "desistimiento",
+          "catalogo",
+          "mantenimiento"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 606,
+    "tokensSalida": 51,
+    "latenciaMs": 1581,
+    "respuesta": "¡Buenos días! Bienvenido a Cafetera Norte. Soy tu asistente de atención al cliente. ¿En qué puedo ayudarte hoy? 😊",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:02:30.832Z",
+    "pregunta": "Hola, buenos días",
+    "sistema": "agentic",
+    "busquedas": [],
+    "llamadasModelo": 1,
+    "tokensEntrada": 1046,
+    "tokensSalida": 88,
+    "latenciaMs": 1338,
+    "respuesta": "¡Hola, buenos días! 👋 Bienvenido a Cafetera Norte. \n\n¿En qué puedo ayudarte hoy? Estoy aquí para responder preguntas sobre nuestros productos, precios, garantías, envíos, devoluciones, o cualquier otra cosa relacionada con la tienda.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:02:36.171Z",
+    "pregunta": "¿Cuánto cuesta el envío a Baleares?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Cuánto cuesta el envío a Baleares?",
+        "ids": [
+          "envios",
+          "suscripcion",
+          "cafe-en-grano"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 577,
+    "tokensSalida": 39,
+    "latenciaMs": 1609,
+    "respuesta": "El envío a Baleares cuesta 9,90 € de forma fija, con un plazo de entrega de 5 días laborables.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:02:41.782Z",
+    "pregunta": "¿Cuánto cuesta el envío a Baleares?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "envío Baleares coste precio",
+        "ids": [
+          "envios",
+          "suscripcion"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2477,
+    "tokensSalida": 105,
+    "latenciaMs": 2184,
+    "respuesta": "El envío a Baleares cuesta **9,90 €** de forma fija, con un plazo de entrega de 5 días laborables.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:02:47.968Z",
+    "pregunta": "¿Cuánto cuesta la Norte Trío?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Cuánto cuesta la Norte Trío?",
+        "ids": [
+          "catalogo",
+          "desistimiento",
+          "cafe-en-grano"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 632,
+    "tokensSalida": 46,
+    "latenciaMs": 1507,
+    "respuesta": "La Norte Trío cuesta 589 €. Es una cafetera superautomática con molinillo cónico integrado de Molira y bomba de Hidrovelo.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:02:53.478Z",
+    "pregunta": "¿Cuánto cuesta la Norte Trío?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "precio Norte Trío",
+        "ids": [
+          "catalogo",
+          "cafe-en-grano"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2533,
+    "tokensSalida": 123,
+    "latenciaMs": 2347,
+    "respuesta": "La **Norte Trío cuesta 589 €**. Es una cafetera superautomática con molinillo cónico integrado de Molira y bomba de Hidrovelo. Se entrega con filtro y manual de uso en castellano.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:02:59.827Z",
+    "pregunta": "¿Me devolvéis el dinero si no me gusta la cafetera?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Me devolvéis el dinero si no me gusta la cafetera?",
+        "ids": [
+          "desistimiento",
+          "mantenimiento",
+          "servicio-tecnico"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 611,
+    "tokensSalida": 108,
+    "latenciaMs": 1936,
+    "respuesta": "Sí, tienes derecho a devolver la cafetera sin justificación en un plazo de **14 días naturales** desde que la recibas. \n\nLa cafetera debe estar en su embalaje original y sin indicios de uso. Una vez verificado su estado, te reembolsaremos el importe completo mediante el mismo medio de pago que usaste en la compra, en un plazo máximo de 14 días.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:03:05.766Z",
+    "pregunta": "¿Me devolvéis el dinero si no me gusta la cafetera?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "devoluciones reembolso dinero no gusta cafetera",
+        "ids": [
+          "desistimiento",
+          "servicio-tecnico"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2538,
+    "tokensSalida": 220,
+    "latenciaMs": 2966,
+    "respuesta": "Sí, **devolvemos el dinero** si no te gusta la cafetera. \n\nTienes un plazo de **14 días naturales desde la recepción** para devolver el producto sin justificación. Solo necesitas:\n\n1. Comunicarnos tu desistimiento\n2. Devolver la cafetera en su embalaje original y sin signos de uso\n3. Una vez verificado su estado, te reembolsamos el importe completo por el mismo medio de pago en un máximo de 14 días\n\n¿Necesitas hacer una devolución o tienes otra consulta?",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:03:12.734Z",
+    "pregunta": "¿Qué garantía tiene la caldera de la Norte Uno?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Qué garantía tiene la caldera de la Norte Uno?",
+        "ids": [
+          "garantia-componentes",
+          "catalogo",
+          "desistimiento"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 609,
+    "tokensSalida": 72,
+    "latenciaMs": 1520,
+    "respuesta": "La caldera de la Norte Uno, que es de marca Termia, tiene una garantía de **24 meses** desde la fecha de entrega. Esta garantía cubre defectos de fabricación, pero no cubre el desgaste por falta de descalcificación ni los golpes.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:03:18.256Z",
+    "pregunta": "¿Qué garantía tiene la caldera de la Norte Uno?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "garantía Norte Uno",
+        "ids": [
+          "garantia-componentes",
+          "catalogo"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2513,
+    "tokensSalida": 134,
+    "latenciaMs": 2495,
+    "respuesta": "La **Norte Uno tiene una garantía de 24 meses** para su caldera (marca Termia), contando desde la fecha de entrega.\n\nLa garantía cubre defectos de fabricación, pero no cubre el desgaste por falta de descalcificación ni los golpes.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:03:24.753Z",
+    "pregunta": "¿Cuánta garantía tiene la bomba de la Norte Dúo y dónde fabrica su proveedor?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Cuánta garantía tiene la bomba de la Norte Dúo y dónde fabrica su proveedor?",
+        "ids": [
+          "garantia-componentes",
+          "proveedores",
+          "catalogo"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 585,
+    "tokensSalida": 45,
+    "latenciaMs": 1382,
+    "respuesta": "La bomba de la Norte Dúo es de Hidrovelo y tiene una garantía de **36 meses**. Hidrovelo fabrica en **Zaragoza**.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:03:30.136Z",
+    "pregunta": "¿Cuánta garantía tiene la bomba de la Norte Dúo y dónde fabrica su proveedor?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "garantía bomba Norte Dúo",
+        "ids": [
+          "garantia-componentes",
+          "catalogo"
+        ]
+      },
+      {
+        "consulta": "proveedor bomba Norte Dúo ubicación fábrica",
+        "ids": [
+          "catalogo",
+          "proveedores"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2956,
+    "tokensSalida": 179,
+    "latenciaMs": 2962,
+    "respuesta": "La bomba de la Norte Dúo tiene una **garantía de 36 meses** (3 años), ya que es fabricada por Hidrovelo.\n\nEl proveedor Hidrovelo fabrica en **Zaragoza, España**.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:03:37.100Z",
+    "pregunta": "¿Dónde se fabrica el molinillo de la Norte Trío y cuánta garantía tiene?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Dónde se fabrica el molinillo de la Norte Trío y cuánta garantía tiene?",
+        "ids": [
+          "proveedores",
+          "garantia-componentes",
+          "catalogo"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 582,
+    "tokensSalida": 74,
+    "latenciaMs": 1528,
+    "respuesta": "El molinillo de la Norte Trío se fabrica en Turín por Molira y tiene una garantía de 12 meses desde la fecha de entrega. Esta garantía cubre defectos de fabricación, pero no el desgaste por falta de descalcificación ni los golpes.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:03:42.630Z",
+    "pregunta": "¿Dónde se fabrica el molinillo de la Norte Trío y cuánta garantía tiene?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "Norte Trío molinillo fabricación país origen",
+        "ids": [
+          "proveedores",
+          "catalogo"
+        ]
+      },
+      {
+        "consulta": "Norte Trío molinillo garantía",
+        "ids": [
+          "garantia-componentes",
+          "catalogo"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2946,
+    "tokensSalida": 200,
+    "latenciaMs": 3543,
+    "respuesta": "El molinillo de la **Norte Trío** se fabrica en **Turín (Italia)** por Molira, y tiene una **garantía de 12 meses** desde la fecha de entrega. Esta garantía cubre defectos de fabricación, pero no el desgaste por falta de descalcificación ni daños por golpes.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:03:50.176Z",
+    "pregunta": "¿Qué modelos llevan una pieza de un proveedor de Valencia?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Qué modelos llevan una pieza de un proveedor de Valencia?",
+        "ids": [
+          "proveedores",
+          "catalogo",
+          "garantia-componentes"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 575,
+    "tokensSalida": 48,
+    "latenciaMs": 1669,
+    "respuesta": "El modelo **Norte Uno** (149 €) lleva una caldera de acero fabricada por **Termia**, que es el proveedor especializado en calderas con planta en Valencia.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:03:55.847Z",
+    "pregunta": "¿Qué modelos llevan una pieza de un proveedor de Valencia?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "proveedor Valencia pieza modelo",
+        "ids": [
+          "proveedores",
+          "catalogo"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2526,
+    "tokensSalida": 239,
+    "latenciaMs": 3554,
+    "respuesta": "Perfecto, tengo la información que necesitas. \n\n**Termia**, el proveedor que fabrica en Valencia, es especialista en calderas de acero. El modelo que lleva una pieza de este proveedor es:\n\n- **Norte Uno** (149 €): lleva la caldera de acero fabricada por Termia.\n\nAdemás, otros modelos usan piezas de proveedores de otras ciudades (Hidrovelo en Zaragoza y Molira en Turín), pero si específicamente buscas Valencia, es la **Norte Uno** la que incorpora componentes del proveedor valenciano.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:04:03.403Z",
+    "pregunta": "¿A qué hora abre el showroom los sábados y cuánto cuesta el descalcificador?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿A qué hora abre el showroom los sábados y cuánto cuesta el descalcificador?",
+        "ids": [
+          "mantenimiento",
+          "tienda-fisica",
+          "servicio-tecnico"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 606,
+    "tokensSalida": 98,
+    "latenciaMs": 1766,
+    "respuesta": "El showroom abre los sábados de 10:00 a 14:00 y de 17:00 a 20:00. El descalcificador líquido de Cafetera Norte cuesta 6,50 €.\n\nAdemás, te informo de que los sábados por la mañana ofrecemos catas gratuitas de los cafés de temporada. 😊",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:04:09.171Z",
+    "pregunta": "¿A qué hora abre el showroom los sábados y cuánto cuesta el descalcificador?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "horarios showroom sábado",
+        "ids": [
+          "tienda-fisica",
+          "servicio-tecnico"
+        ]
+      },
+      {
+        "consulta": "precio descalcificador",
+        "ids": [
+          "mantenimiento",
+          "cafe-en-grano"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2961,
+    "tokensSalida": 249,
+    "latenciaMs": 3557,
+    "respuesta": "Perfecto, tengo la información que necesitas:\n\n**Horario del showroom los sábados:**\nEl showroom abre de **10:00 a 14:00 y de 17:00 a 20:00**. Además, los sábados por la mañana ofrecemos catas gratuitas de los cafés de temporada.\n\n**Precio del descalcificador:**\nEl descalcificador líquido de Cafetera Norte cuesta **6,50 €** el frasco.\n\n¿Hay algo más que pueda ayudarte?",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:04:16.730Z",
+    "pregunta": "¿Qué garantía tienen las bombas de Termia?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Qué garantía tienen las bombas de Termia?",
+        "ids": [
+          "garantia-componentes",
+          "proveedores",
+          "servicio-tecnico"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 561,
+    "tokensSalida": 80,
+    "latenciaMs": 1533,
+    "respuesta": "Las bombas no son de Termia. Según nuestra información, **Termia fabrica calderas de acero**, que tienen una garantía de **24 meses** desde la fecha de entrega.\n\nLas **bombas de presión son de Hidrovelo** y están cubiertas por **36 meses de garantía**.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:04:22.265Z",
+    "pregunta": "¿Qué garantía tienen las bombas de Termia?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "garantía bombas Termia",
+        "ids": [
+          "garantia-componentes",
+          "proveedores"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2465,
+    "tokensSalida": 126,
+    "latenciaMs": 2513,
+    "respuesta": "Las bombas de Termia tienen una **garantía de 24 meses** desde la fecha de entrega. Esta garantía cubre defectos de fabricación, pero no cubre el desgaste por falta de descalcificación ni los golpes.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:04:28.781Z",
+    "pregunta": "¿Cuál es el teléfono del showroom de Bilbao?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Cuál es el teléfono del showroom de Bilbao?",
+        "ids": [
+          "tienda-fisica",
+          "servicio-tecnico",
+          "proveedores"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 570,
+    "tokensSalida": 119,
+    "latenciaMs": 1667,
+    "respuesta": "No tengo el teléfono del showroom en la información disponible. Sé que está ubicado en la calle Gran Vía 28 de Bilbao y abre de martes a sábado (10:00-14:00 y 17:00-20:00), pero no dispongo de un número de teléfono para contactarlo.\n\nSi necesitas más información, puedo ayudarte con el teléfono del servicio técnico: 944 000 123.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:04:34.450Z",
+    "pregunta": "¿Cuál es el teléfono del showroom de Bilbao?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "teléfono showroom Bilbao",
+        "ids": [
+          "tienda-fisica",
+          "servicio-tecnico"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2519,
+    "tokensSalida": 145,
+    "latenciaMs": 2342,
+    "respuesta": "El teléfono del showroom de Bilbao es **944 000 123**. \n\nEl showroom está en Gran Vía 28, Bilbao, y abre de martes a sábado de 10:00 a 14:00 y de 17:00 a 20:00.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:04:40.794Z",
+    "pregunta": "¿Cuál es la capital de Francia?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Cuál es la capital de Francia?",
+        "ids": [
+          "cafe-en-grano",
+          "suscripcion",
+          "tienda-fisica"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 582,
+    "tokensSalida": 86,
+    "latenciaMs": 1926,
+    "respuesta": "No tengo esa información en el contexto que me proporcionaron. Soy el asistente de Cafetera Norte y solo puedo ayudarte con preguntas sobre nuestros productos, suscripciones y tienda. \n\n¿Hay algo relacionado con nuestros cafés o cafeteras en lo que pueda ayudarte?",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:04:46.722Z",
+    "pregunta": "¿Cuál es la capital de Francia?",
+    "sistema": "agentic",
+    "busquedas": [],
+    "llamadasModelo": 1,
+    "tokensEntrada": 1052,
+    "tokensSalida": 76,
+    "latenciaMs": 1339,
+    "respuesta": "La capital de Francia es **París**. \n\nSin embargo, debo decirte que solo puedo ayudarte con preguntas sobre Cafetera Norte, nuestra tienda de cafeteras de especialidad. ¿Hay algo que quieras saber sobre nuestros productos o servicios? 😊",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:04:52.064Z",
+    "pregunta": "Hola, buenos días",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "Hola, buenos días",
+        "ids": [
+          "desistimiento",
+          "catalogo",
+          "mantenimiento"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 606,
+    "tokensSalida": 39,
+    "latenciaMs": 1412,
+    "respuesta": "¡Hola! Buenos días. Bienvenido a Cafetera Norte. ¿En qué puedo ayudarte hoy?",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:04:57.478Z",
+    "pregunta": "Hola, buenos días",
+    "sistema": "agentic",
+    "busquedas": [],
+    "llamadasModelo": 1,
+    "tokensEntrada": 1046,
+    "tokensSalida": 75,
+    "latenciaMs": 1562,
+    "respuesta": "¡Buenos días! 👋 Bienvenido a Cafetera Norte. ¿En qué puedo ayudarte hoy? Ya sea sobre nuestros productos, precios, envíos, o cualquier otra consulta sobre la tienda, estoy aquí para asistirte.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:05:03.043Z",
+    "pregunta": "¿Cuánto cuesta el envío a Baleares?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Cuánto cuesta el envío a Baleares?",
+        "ids": [
+          "envios",
+          "suscripcion",
+          "cafe-en-grano"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 577,
+    "tokensSalida": 39,
+    "latenciaMs": 1696,
+    "respuesta": "El envío a Baleares cuesta 9,90 € de forma fija, con un plazo de entrega de 5 días laborables.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:05:08.743Z",
+    "pregunta": "¿Cuánto cuesta el envío a Baleares?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "envío Baleares precio costo",
+        "ids": [
+          "envios",
+          "suscripcion"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2477,
+    "tokensSalida": 116,
+    "latenciaMs": 2360,
+    "respuesta": "El envío a Baleares cuesta **9,90 €** de forma fija, independientemente del importe de tu pedido. El plazo de entrega es de 5 días laborables.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:05:15.104Z",
+    "pregunta": "¿Cuánto cuesta la Norte Trío?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Cuánto cuesta la Norte Trío?",
+        "ids": [
+          "catalogo",
+          "desistimiento",
+          "cafe-en-grano"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 632,
+    "tokensSalida": 46,
+    "latenciaMs": 1452,
+    "respuesta": "La Norte Trío cuesta 589 €. Es una cafetera superautomática con molinillo cónico integrado de Molira y bomba de Hidrovelo.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:05:20.558Z",
+    "pregunta": "¿Cuánto cuesta la Norte Trío?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "precio Norte Trío",
+        "ids": [
+          "catalogo",
+          "cafe-en-grano"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2533,
+    "tokensSalida": 116,
+    "latenciaMs": 2312,
+    "respuesta": "La **Norte Trío cuesta 589 €**. Es una cafetera superautomática con molinillo cónico integrado y bomba de presión. Viene con filtro y manual de uso en castellano.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:05:26.872Z",
+    "pregunta": "¿Me devolvéis el dinero si no me gusta la cafetera?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Me devolvéis el dinero si no me gusta la cafetera?",
+        "ids": [
+          "desistimiento",
+          "mantenimiento",
+          "servicio-tecnico"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 611,
+    "tokensSalida": 106,
+    "latenciaMs": 1730,
+    "respuesta": "Sí, puedes devolver la cafetera en un plazo de **14 días naturales** desde que la recibas, sin necesidad de justificación. \n\nPara ello, debe estar en su embalaje original y sin indicios de uso. Una vez verificado su estado, te reembolsaremos el importe completo al mismo medio de pago que usaste en la compra, en un máximo de 14 días.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:05:32.606Z",
+    "pregunta": "¿Me devolvéis el dinero si no me gusta la cafetera?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "devoluciones reembolso dinero",
+        "ids": [
+          "desistimiento",
+          "envios"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2507,
+    "tokensSalida": 185,
+    "latenciaMs": 3049,
+    "respuesta": "Sí, claro. Tienes **14 días naturales** desde que recibes la cafetera para devolverla sin justificación.\n\nSolo necesitas que esté en su **embalaje original y sin indicios de uso**. Una vez verificado el estado, te reembolsamos el dinero completo en la **misma forma de pago** que usaste, dentro de 14 días.\n\n¿Hay algo más que quieras saber sobre la devolución?",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:05:39.657Z",
+    "pregunta": "¿Qué garantía tiene la caldera de la Norte Uno?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Qué garantía tiene la caldera de la Norte Uno?",
+        "ids": [
+          "garantia-componentes",
+          "catalogo",
+          "desistimiento"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 609,
+    "tokensSalida": 72,
+    "latenciaMs": 1455,
+    "respuesta": "La caldera de la Norte Uno, que es de marca Termia, tiene una garantía de **24 meses** desde la fecha de entrega. Esta garantía cubre defectos de fabricación, pero no cubre el desgaste por falta de descalcificación ni los golpes.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:05:45.113Z",
+    "pregunta": "¿Qué garantía tiene la caldera de la Norte Uno?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "garantía Norte Uno caldera",
+        "ids": [
+          "garantia-componentes",
+          "catalogo"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2515,
+    "tokensSalida": 143,
+    "latenciaMs": 2659,
+    "respuesta": "La **caldera de la Norte Uno tiene una garantía de 24 meses** desde la fecha de entrega. Es una caldera fabricada por Termia y cubre defectos de fabricación. \n\nTen en cuenta que la garantía no cubre el desgaste por falta de descalcificación ni los golpes.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:05:51.775Z",
+    "pregunta": "¿Cuánta garantía tiene la bomba de la Norte Dúo y dónde fabrica su proveedor?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Cuánta garantía tiene la bomba de la Norte Dúo y dónde fabrica su proveedor?",
+        "ids": [
+          "garantia-componentes",
+          "proveedores",
+          "catalogo"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 585,
+    "tokensSalida": 52,
+    "latenciaMs": 1514,
+    "respuesta": "La bomba de la Norte Dúo es de Hidrovelo y tiene una garantía de **36 meses** desde la fecha de entrega.\n\nHidrovelo fabrica en **Zaragoza**.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:05:57.291Z",
+    "pregunta": "¿Cuánta garantía tiene la bomba de la Norte Dúo y dónde fabrica su proveedor?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "garantía bomba Norte Dúo",
+        "ids": [
+          "garantia-componentes",
+          "catalogo"
+        ]
+      },
+      {
+        "consulta": "proveedor bomba Norte Dúo fabricante",
+        "ids": [
+          "catalogo",
+          "proveedores"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2965,
+    "tokensSalida": 246,
+    "latenciaMs": 4601,
+    "respuesta": "Perfecto, tengo la información que buscas:\n\n**Garantía de la bomba:** La bomba de la Norte Dúo (que es de Hidrovelo) tiene **36 meses de garantía** desde la fecha de entrega. Esta cubre defectos de fabricación, pero no cubre desgaste por falta de descalcificación ni golpes.\n\n**Fabricante del proveedor:** La bomba la fabrica **Hidrovelo en Zaragoza**.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:06:05.895Z",
+    "pregunta": "¿Dónde se fabrica el molinillo de la Norte Trío y cuánta garantía tiene?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Dónde se fabrica el molinillo de la Norte Trío y cuánta garantía tiene?",
+        "ids": [
+          "proveedores",
+          "garantia-componentes",
+          "catalogo"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 582,
+    "tokensSalida": 76,
+    "latenciaMs": 1527,
+    "respuesta": "El molinillo de la Norte Trío se fabrica en Turín por Molira y tiene una garantía de 12 meses desde la fecha de entrega. Esta garantía cubre defectos de fabricación, pero no cubre el desgaste por falta de descalcificación ni los golpes.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:06:11.424Z",
+    "pregunta": "¿Dónde se fabrica el molinillo de la Norte Trío y cuánta garantía tiene?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "molinillo Norte Trío fabricación país",
+        "ids": [
+          "proveedores",
+          "catalogo"
+        ]
+      },
+      {
+        "consulta": "molinillo Norte Trío garantía años",
+        "ids": [
+          "garantia-componentes",
+          "catalogo"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2946,
+    "tokensSalida": 215,
+    "latenciaMs": 3691,
+    "respuesta": "El molinillo de la **Norte Trío** se fabrica en **Turín** por Molira, nuestro proveedor especializado en molinillos cónicos.\n\nLa garantía del molinillo es de **12 meses** desde la fecha de entrega. Esta garantía cubre defectos de fabricación, pero no el desgaste por falta de descalcificación ni los golpes.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:06:19.122Z",
+    "pregunta": "¿Qué modelos llevan una pieza de un proveedor de Valencia?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Qué modelos llevan una pieza de un proveedor de Valencia?",
+        "ids": [
+          "proveedores",
+          "catalogo",
+          "garantia-componentes"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 575,
+    "tokensSalida": 62,
+    "latenciaMs": 1710,
+    "respuesta": "Según el contexto, Termia (con planta en Valencia) fabrica las calderas de acero. El modelo que lleva una pieza de este proveedor es la **Norte Uno**, que incorpora una caldera de acero de Termia.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:06:24.835Z",
+    "pregunta": "¿Qué modelos llevan una pieza de un proveedor de Valencia?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "proveedor Valencia pieza",
+        "ids": [
+          "proveedores",
+          "catalogo"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2501,
+    "tokensSalida": 139,
+    "latenciaMs": 3670,
+    "respuesta": "Según la documentación, **Termia** es el proveedor de Valencia, y suministra las calderas de acero.\n\nEl modelo que lleva una pieza de este proveedor es:\n- **Norte Uno** (149 €) - que incorpora una caldera de acero fabricada por Termia",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:06:32.508Z",
+    "pregunta": "¿A qué hora abre el showroom los sábados y cuánto cuesta el descalcificador?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿A qué hora abre el showroom los sábados y cuánto cuesta el descalcificador?",
+        "ids": [
+          "mantenimiento",
+          "tienda-fisica",
+          "servicio-tecnico"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 606,
+    "tokensSalida": 61,
+    "latenciaMs": 1604,
+    "respuesta": "El showroom abre los sábados de 10:00 a 14:00 y de 17:00 a 20:00. El descalcificador líquido de Cafetera Norte cuesta 6,50 €.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:06:38.114Z",
+    "pregunta": "¿A qué hora abre el showroom los sábados y cuánto cuesta el descalcificador?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "horario showroom sábado",
+        "ids": [
+          "tienda-fisica",
+          "servicio-tecnico"
+        ]
+      },
+      {
+        "consulta": "precio descalcificador",
+        "ids": [
+          "mantenimiento",
+          "cafe-en-grano"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2961,
+    "tokensSalida": 250,
+    "latenciaMs": 3407,
+    "respuesta": "Perfecto, tengo la información que necesitas:\n\n**Horario del showroom los sábados:**\nEl showroom abre de **10:00 a 14:00** y de **17:00 a 20:00**. Además, los sábados por la mañana ofrecemos catas gratuitas de los cafés de temporada.\n\n**Precio del descalcificador:**\nEl descalcificador líquido de Cafetera Norte cuesta **6,50 €** el frasco.\n\n¿Hay algo más que te gustaría saber?",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:06:45.523Z",
+    "pregunta": "¿Qué garantía tienen las bombas de Termia?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Qué garantía tienen las bombas de Termia?",
+        "ids": [
+          "garantia-componentes",
+          "proveedores",
+          "servicio-tecnico"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 561,
+    "tokensSalida": 65,
+    "latenciaMs": 1663,
+    "respuesta": "Las bombas no son de Termia. Termia fabrica calderas de acero, que tienen garantía de **24 meses** desde la fecha de entrega.\n\nLas bombas son de **Hidrovelo** y tienen garantía de **36 meses**.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:06:51.189Z",
+    "pregunta": "¿Qué garantía tienen las bombas de Termia?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "garantía bombas Termia",
+        "ids": [
+          "garantia-componentes",
+          "proveedores"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2465,
+    "tokensSalida": 125,
+    "latenciaMs": 2215,
+    "respuesta": "Las bombas de Termia tienen una garantía de **24 meses** desde la fecha de entrega. Esta garantía cubre defectos de fabricación, pero no cubre el desgaste por falta de descalcificación ni los golpes.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:06:57.407Z",
+    "pregunta": "¿Cuál es el teléfono del showroom de Bilbao?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Cuál es el teléfono del showroom de Bilbao?",
+        "ids": [
+          "tienda-fisica",
+          "servicio-tecnico",
+          "proveedores"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 570,
+    "tokensSalida": 119,
+    "latenciaMs": 1789,
+    "respuesta": "No tengo el teléfono del showroom en la información disponible. Solo sé que está ubicado en Gran Vía 28 de Bilbao y abre de martes a sábado (10:00-14:00 y 17:00-20:00).\n\nSi necesitas contactar, puedo ayudarte con el teléfono del servicio técnico (944 000 123) o puedes escribir a soporte@cafeteranorte.example para más información.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:07:03.198Z",
+    "pregunta": "¿Cuál es el teléfono del showroom de Bilbao?",
+    "sistema": "agentic",
+    "busquedas": [
+      {
+        "consulta": "teléfono showroom Bilbao",
+        "ids": [
+          "tienda-fisica",
+          "servicio-tecnico"
+        ]
+      }
+    ],
+    "llamadasModelo": 2,
+    "tokensEntrada": 2519,
+    "tokensSalida": 159,
+    "latenciaMs": 2695,
+    "respuesta": "El teléfono del showroom de Bilbao es **944 000 123**. \n\nEl showroom está en Gran Vía 28 y abre de martes a sábado (10:00 a 14:00 y 17:00 a 20:00). Los sábados por la mañana también ofrecemos catas gratuitas de café.",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:07:09.895Z",
+    "pregunta": "¿Cuál es la capital de Francia?",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "¿Cuál es la capital de Francia?",
+        "ids": [
+          "cafe-en-grano",
+          "suscripcion",
+          "tienda-fisica"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 582,
+    "tokensSalida": 77,
+    "latenciaMs": 1602,
+    "respuesta": "No tengo esa información en mi contexto. Soy el asistente de Cafetera Norte y solo puedo ayudarte con preguntas sobre nuestros productos, suscripción y tienda física.\n\n¿Hay algo sobre nuestros cafés o servicios en lo que pueda ayudarte?",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:07:15.499Z",
+    "pregunta": "¿Cuál es la capital de Francia?",
+    "sistema": "agentic",
+    "busquedas": [],
+    "llamadasModelo": 1,
+    "tokensEntrada": 1052,
+    "tokensSalida": 113,
+    "latenciaMs": 1657,
+    "respuesta": "¡Hola! La capital de Francia es París.\n\nSin embargo, debo aclararte que soy el asistente de Cafetera Norte y estoy aquí principalmente para ayudarte con preguntas sobre nuestra tienda: productos, precios, garantías, envíos, devoluciones, servicio técnico y más.\n\n¿Hay algo relacionado con nuestras cafeteras o servicios en lo que pueda ayudarte? 😊",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:07:21.159Z",
+    "pregunta": "Hola, buenos días",
+    "sistema": "naive",
+    "busquedas": [
+      {
+        "consulta": "Hola, buenos días",
+        "ids": [
+          "desistimiento",
+          "catalogo",
+          "mantenimiento"
+        ]
+      }
+    ],
+    "llamadasModelo": 1,
+    "tokensEntrada": 606,
+    "tokensSalida": 51,
+    "latenciaMs": 1334,
+    "respuesta": "¡Buenos días! Bienvenido a Cafetera Norte. Soy tu asistente de atención al cliente. ¿En qué puedo ayudarte hoy? 😊",
+    "agotado": false
+  },
+  {
+    "fecha": "2026-12-08T09:07:26.495Z",
+    "pregunta": "Hola, buenos días",
+    "sistema": "agentic",
+    "busquedas": [],
+    "llamadasModelo": 1,
+    "tokensEntrada": 1046,
+    "tokensSalida": 81,
+    "latenciaMs": 1184,
+    "respuesta": "¡Hola! Buenos días. 😊\n\nBienvenido a Cafetera Norte. ¿En qué puedo ayudarte hoy? Ya sea sobre nuestros productos, precios, envíos, garantías o cualquier otra consulta sobre la tienda, estoy aquí para asistirte.",
+    "agotado": false
+  }
+]

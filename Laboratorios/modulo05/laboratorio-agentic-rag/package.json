@@ -1,0 +1,31 @@
+{
+  "name": "laboratorio-agentic-rag",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "indexar": "tsx src/scripts/indexar.ts",
+    "preguntar": "tsx src/scripts/preguntar.ts",
+    "evaluar": "tsx src/scripts/evaluar.ts",
+    "analizar": "tsx src/scripts/analizar.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "openai": "^6.49.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "^4.1.12",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.12"
+  }
+}
