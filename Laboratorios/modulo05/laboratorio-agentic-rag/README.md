@@ -44,7 +44,7 @@ Ollama expone una API compatible con OpenAI en `http://localhost:11434/v1`, así
    ollama list
    ```
 
-2. Crea `.env.ollama` (también ignorado por git):
+2. Crea `.env.ollama` (ya viene incluido en el repositorio; no contiene secretos):
 
    ```
    OPENAI_API_KEY=ollama
