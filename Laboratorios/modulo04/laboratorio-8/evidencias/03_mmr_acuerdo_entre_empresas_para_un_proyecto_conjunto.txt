@@ -1,0 +1,36 @@
+Consulta: "acuerdo entre empresas para un proyecto conjunto"
+
+Exacta (KNN, exact=true)
+  1. [0.363] (reputacion) Monómeros llegó a acuerdo comercial con Grupo Daabon y Acepalma
+  2. [0.323] (alianzas) Una alianza tecnológica para superar la dislexia
+  3. [0.268] (innovación) Antena 3 y Vía Digital anuncian una colaboración muy estrecha
+  4. [0.261] (alianzas) Yahoo y Ebay firman una alianza para hacer frente a Google y MSN
+  5. [0.260] (alianzas) La alianza que busca revolucionar el modelo de entretenimiento en Colombia
+
+Aproximada (HNSW, hnsw_ef=64)
+  1. [0.363] (reputacion) Monómeros llegó a acuerdo comercial con Grupo Daabon y Acepalma
+  2. [0.323] (alianzas) Una alianza tecnológica para superar la dislexia
+  3. [0.268] (innovación) Antena 3 y Vía Digital anuncian una colaboración muy estrecha
+  4. [0.261] (alianzas) Yahoo y Ebay firman una alianza para hacer frente a Google y MSN
+  5. [0.260] (alianzas) La alianza que busca revolucionar el modelo de entretenimiento en Colombia
+
+MMR (50 candidatos, diversity=0)
+  1. [0.363] (reputacion) Monómeros llegó a acuerdo comercial con Grupo Daabon y Acepalma
+  2. [0.323] (alianzas) Una alianza tecnológica para superar la dislexia
+  3. [0.268] (innovación) Antena 3 y Vía Digital anuncian una colaboración muy estrecha
+  4. [0.261] (alianzas) Yahoo y Ebay firman una alianza para hacer frente a Google y MSN
+  5. [0.260] (alianzas) La alianza que busca revolucionar el modelo de entretenimiento en Colombia
+
+MMR (50 candidatos, diversity=0.5)
+  1. [0.363] (reputacion) Monómeros llegó a acuerdo comercial con Grupo Daabon y Acepalma
+  2. [0.323] (alianzas) Una alianza tecnológica para superar la dislexia
+  3. [0.207] (innovación) KPMG ayudará a Renfe a presentar proyectos a los fondos europeos
+  4. [0.204] (alianzas) Subaru y seguros SBS lanzarán una póliza que cubre el 100% de los riesgos
+  5. [0.257] (sostenibilidad) Alianzas empresariales potencian reforestación en Colombia
+
+MMR (50 candidatos, diversity=1)
+  1. [0.363] (reputacion) Monómeros llegó a acuerdo comercial con Grupo Daabon y Acepalma
+  2. [0.178] (regulaciones) Llamamiento para negociar un marco de relaciones laborales
+  3. [0.196] (reputacion) Las ideas, el principal activo de un proyecto empresarial
+  4. [0.204] (alianzas) Subaru y seguros SBS lanzarán una póliza que cubre el 100% de los riesgos
+  5. [0.179] (macroeconomia) Empresas de EE.UU. apoyarán emprendedores en Colombia

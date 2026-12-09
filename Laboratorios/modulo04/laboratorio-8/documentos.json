@@ -1,0 +1,5002 @@
+[
+  {
+    "id": 0,
+    "texto": "En una ceremonia “secreta” se casó la presentadora Elianis Garrido",
+    "categoria": "gente"
+  },
+  {
+    "id": 1,
+    "texto": "Del relevo de Amancio Ortega al éxito de las marcas digitales: evolución de la moda española en la última década",
+    "categoria": "innovación"
+  },
+  {
+    "id": 2,
+    "texto": "Codirectora Soto: Colombia debe continuar reformas graduales para sostenibilidad de la deuda",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 3,
+    "texto": "Los factores por los que aumenta el nivel de ácido úrico en la sangre",
+    "categoria": "gente"
+  },
+  {
+    "id": 4,
+    "texto": "Trampeando con la alianza de civilizaciones",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 5,
+    "texto": "“Está mal”: La dura decisión que tomó Clara Chía tras el lanzamiento de Monotonía de Shakira",
+    "categoria": "gente"
+  },
+  {
+    "id": 6,
+    "texto": "Una brecha digital expone datos privados de millones de ecuatorianos",
+    "categoria": "innovación"
+  },
+  {
+    "id": 7,
+    "texto": "Moody’s rebajó perspectiva de Ecuador de estable a negativa",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 8,
+    "texto": "Andrea Nocetti afirma que Marlon Moreno la golpeó mientras grababan una novela",
+    "categoria": "gente"
+  },
+  {
+    "id": 9,
+    "texto": "Tras ruptura con Carolina Cruz, Lincoln Palomeque revela cómo es su mujer ideal",
+    "categoria": "gente"
+  },
+  {
+    "id": 10,
+    "texto": "Abierta convocatoria para los Masters on-line del IUP",
+    "categoria": "innovación"
+  },
+  {
+    "id": 11,
+    "texto": "Sifre alerta de que 3.500 trabajadores están amenazados de regulación",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 12,
+    "texto": "¿Buscará de nuevo el amor? Esto respondió Shakira al hablar por primera vez de su ruptura con Piqué",
+    "categoria": "gente"
+  },
+  {
+    "id": 13,
+    "texto": "División digital",
+    "categoria": "innovación"
+  },
+  {
+    "id": 14,
+    "texto": "Crecen rumores sobre salida de presidente de ISA y más filiales de Ecopetrol tras barrida de directivos",
+    "categoria": "infraesctructura"
+  },
+  {
+    "id": 15,
+    "texto": "Celsia y Bancolombia crean nueva plataforma de inversión para sistemas de energía solar en empresas",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 16,
+    "texto": "La economía digital, el 1,74% del PIB español",
+    "categoria": "innovación"
+  },
+  {
+    "id": 17,
+    "texto": "Lo último: asesinan a balazos a diputada en México",
+    "categoria": "otros"
+  },
+  {
+    "id": 18,
+    "texto": "Colombianos no renovaron el clóset",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 19,
+    "texto": "La imagen digital se hace con el 80% del mercado español",
+    "categoria": "innovación"
+  },
+  {
+    "id": 20,
+    "texto": "Denuncian que presos políticos en Nicaragua están siendo “exhibidos” en sesiones judiciales",
+    "categoria": "otros"
+  },
+  {
+    "id": 21,
+    "texto": "Stellantis acuerda la compra del 100% de la española Clicars",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 22,
+    "texto": "Caída y pérdida del pelo, ¿es un signo normal o es para preocuparse?",
+    "categoria": "gente"
+  },
+  {
+    "id": 23,
+    "texto": "Lorena Meritano, sobreviviente de cáncer, recordó con un mensaje los tatuajes de sus senos",
+    "categoria": "gente"
+  },
+  {
+    "id": 24,
+    "texto": "Murió el expresidente de Angola José Eduardo dos Santos",
+    "categoria": "otros"
+  },
+  {
+    "id": 25,
+    "texto": "Star Alliance quiere atraer a Air China y Thai a Barcelona",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 26,
+    "texto": "Felix Odey (Schroder):“No vemos un shock energético como el de los años setenta”",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 27,
+    "texto": "Mayor Zaragoza copresidirá la Alianza de Civilizaciones",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 28,
+    "texto": "Samba triste en la Bolsa brasileña",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 29,
+    "texto": "ONG y sindicatos se irán del Consejo de Medio Ambiente si no hay diálogo",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 30,
+    "texto": "Desempleo en Colombia: ¿por qué no baja como se espera?",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 31,
+    "texto": "Windows reinventado",
+    "categoria": "innovación"
+  },
+  {
+    "id": 32,
+    "texto": "Román Escolano será el nuevo presidente del ICO",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 33,
+    "texto": "Bitcoin conquista el sector empresarial en Colombia",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 34,
+    "texto": "La facturación empresarial modera su crecimiento al 29,9% en junio pero logra sumar 16 meses al alza",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 35,
+    "texto": "Periodos de gracia y prórrogas en créditos llegaron a $222,76 billones en Colombia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 36,
+    "texto": "Perte agroalimentario: la ocasión de revalorizar el producto español",
+    "categoria": "innovación"
+  },
+  {
+    "id": 37,
+    "texto": "En 2022 estaría lista la modernización del Tesoro de Colombia",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 38,
+    "texto": "Abecé sobre las infecciones vaginales, sus síntomas y cómo prevenirlas",
+    "categoria": "gente"
+  },
+  {
+    "id": 39,
+    "texto": "“Es mi novio”: la actriz Alina Lozano responde a quienes la critican en redes sociales",
+    "categoria": "gente"
+  },
+  {
+    "id": 40,
+    "texto": "Diez hábitos que hacen aumentar de peso",
+    "categoria": "gente"
+  },
+  {
+    "id": 41,
+    "texto": "Canacol Energy reeligió a su Junta Directiva",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 42,
+    "texto": "La dieta que puede reducir el riesgo de demencia",
+    "categoria": "gente"
+  },
+  {
+    "id": 43,
+    "texto": "EU critica los daños causados por el plan eólico al medio ambiente",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 44,
+    "texto": "Estas son las noticias más positivas del día en Colombia y el mundo",
+    "categoria": "innovación"
+  },
+  {
+    "id": 45,
+    "texto": "El mundo digital, ¿un refugio para el arte cinematográfico?",
+    "categoria": "innovación"
+  },
+  {
+    "id": 46,
+    "texto": "La Xunta pretende legalizar un gran vertedero del AVE en un bosque",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 47,
+    "texto": "Claro invierte US$45 millones en ciberseguridad y Data Center",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 48,
+    "texto": "¿Qué beneficios tiene el jugo de manzana roja?",
+    "categoria": "gente"
+  },
+  {
+    "id": 49,
+    "texto": "BID: “Si hay países con superávit de vacunas, se las compramos”",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 50,
+    "texto": "Una banca que ha hecho sus deberes, pero que debe llegar a todos sus clientes",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 51,
+    "texto": "Estas son las propuestas económicas que lleva a la mesa el Comité del Paro",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 52,
+    "texto": "Ford presenta a los sindicatos una regulación de empleo de 280 trabajadores",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 53,
+    "texto": "Papa Francisco contra la eutanasia: “no se puede pedir a los médicos que maten a sus pacientes”",
+    "categoria": "otros"
+  },
+  {
+    "id": 54,
+    "texto": "Blanco: \"La concesión del AVE a la Meca es un hito histórico empresarial\"",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 55,
+    "texto": "Las ideas, el principal activo de un proyecto empresarial",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 56,
+    "texto": "Integrante de la serie ‘La ley y el orden’ fue asesinado a balazos en el set de grabación",
+    "categoria": "gente"
+  },
+  {
+    "id": 57,
+    "texto": "Un detective investigó a 14 amigos del rey emérito por encargo de Corinna Larsen",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 58,
+    "texto": "Marta Ortega coge el timón de Inditex en plena tormenta",
+    "categoria": "innovación"
+  },
+  {
+    "id": 59,
+    "texto": "Video",
+    "categoria": "gente"
+  },
+  {
+    "id": 60,
+    "texto": "La reacción de Melissa Martínez tras disculpas de Matías Mier",
+    "categoria": "gente"
+  },
+  {
+    "id": 61,
+    "texto": "Noticias positivas de Schindler, Makro, Juan Valdez y el emprendimiento LE BBQ",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 62,
+    "texto": "UGT denuncia a Tudor ante el fiscal de Medio Ambiente por contaminación química",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 63,
+    "texto": "EE. UU. compraría 500 millones de dosis de vacunas Covid-19 para distribución global",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 64,
+    "texto": "La balanza de pagos española acumula un déficit de 4.200 millones de euros – Publimetro Colombia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 65,
+    "texto": "Ahora | Se aplazan vuelos de Wingo a Venezuela: aerolínea ya no volará desde el 4 de octubre",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 66,
+    "texto": "Descontrolado: viruela del mono ya supera los 600 casos en Perú",
+    "categoria": "otros"
+  },
+  {
+    "id": 67,
+    "texto": "Akmios -de la familia Tcherassi- responde a Bridgewood por reclamos por marca EPK",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 68,
+    "texto": "El despido colectivo: más europeo",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 69,
+    "texto": "Pemex: la compra de 51 % del astillero Barreras refuerza alianza con Galicia",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 70,
+    "texto": "La fruta que mejora la visión y la digestión",
+    "categoria": "gente"
+  },
+  {
+    "id": 71,
+    "texto": "El blanqueo y la inversión española",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 72,
+    "texto": "EE UU busca un fuerte endurecimiento de la regulación de derivados",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 73,
+    "texto": "El coronavirus en Colombia nos dejó pobres, literalmente | Pódcast | EL ESPECTADOR",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 74,
+    "texto": "Desahuciar es innecesario",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 75,
+    "texto": "Helmut Kohl anuncia la creación de un Ministerio de Medio Ambiente en la RFA",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 76,
+    "texto": "Las alianzas políticas, en el aire",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 77,
+    "texto": "¿Qué pasa si se comen uvas todos los días?",
+    "categoria": "gente"
+  },
+  {
+    "id": 78,
+    "texto": "Casi la mitad del agua consumida no se factura por las fugas o por ser de uso público y agrícola",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 79,
+    "texto": "Findeter eleva emisión de CDT para financiar a empresas de servicios públicos",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 80,
+    "texto": "Avanza plan de Banco Agrario para ecosistemas digitales",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 81,
+    "texto": "Castellón recupera la normalidad en medio de los destrozos causados por el vendaval",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 82,
+    "texto": "Remedios naturales para aumentar defensas y quitar la fatiga",
+    "categoria": "gente"
+  },
+  {
+    "id": 83,
+    "texto": "Rápida recuperación de la demanda, entre otros factores, han llevado a una aceleración de la inflación de EE. UU., según el FMI",
+    "categoria": "otros"
+  },
+  {
+    "id": 84,
+    "texto": "Medio Ambiente cede en su pulso sobre la costa gallega",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 85,
+    "texto": "El bienestar de los trabajadores, base de la gestión empresarial",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 86,
+    "texto": "Alianza Democratica apela a la solidaridad de los portugueses",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 87,
+    "texto": "El Banco de España advierte de que la crisis de suministros restará hasta 1,2 puntos al crecimiento",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 88,
+    "texto": "Lo que debe saber para hacer negocios en los Estados Unidos",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 89,
+    "texto": "Visa para Estados Unidos: estos son los mitos más comunes al solicitarla",
+    "categoria": "otros"
+  },
+  {
+    "id": 90,
+    "texto": "Autoridades de California incautaron más de 250 libras de metanfetamina escondidas en bolsas de basura",
+    "categoria": "otros"
+  },
+  {
+    "id": 91,
+    "texto": "Antoñanzas critica el retraso de Trabajo en dar respuesta al expediente de regulación en SEAT",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 92,
+    "texto": "Colombia apuesta a la exportación de cannabis medicinal: esta es la visión a 2030",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 93,
+    "texto": "Alianza Popular anuncia que presentará una querella contra Calviño",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 94,
+    "texto": "Alierta solicita en Bruselas una regulación apropiada para impulsar inversión",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 95,
+    "texto": "Bitácora Fenalco: octubre marcó récord de ventas en comercio de Colombia",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 96,
+    "texto": "Junts per Catalunya y ERC alertan de un pacto entre el PSOE y C's",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 97,
+    "texto": "Las aerolíneas tienen mala reputación en Internet pese a su elevada presencia, según un estudio",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 98,
+    "texto": "Inició la instalación de paneles solares en Providencia para beneficiar a 530 familias",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 99,
+    "texto": "Nueva fiebre del oro por el arte en Los Ángeles",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 100,
+    "texto": "El tiempo: Las “insólitas” temperaturas de octubre: máximas de 35 grados en Jerez y mínimas de 25,5 en Santander",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 101,
+    "texto": "La burocracia demora la regulacion de aperturas",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 102,
+    "texto": "Citroën negocia un ERE temporal para 400 operarios de la planta de Vigo",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 103,
+    "texto": "Inversiones de grandes empresas de Colombia en sector educativo suben desde 2008",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 104,
+    "texto": "Por fin, la ley de prevención del desperdicio alimentario",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 105,
+    "texto": "La legislación sobre medio ambiente está repartida en un laberinto de 14.000 normas",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 106,
+    "texto": "IFC: inclusión financiera es clave para la integración de venezolanos",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 107,
+    "texto": "Grecia apoyará el ingreso de España en la CEE y en la Alianza Atlántica",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 108,
+    "texto": "Nitrofert dispone de 400 mil toneladas de fertilizantes para producción agrícola en Colombia",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 109,
+    "texto": "Cinco desafíos que tendrá el nuevo Gobierno para seguir consolidando el sector energético",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 110,
+    "texto": "Los beneficios del fondo europeo Next Generation EU para el autoconsumo eléctrico en las empresas",
+    "categoria": "innovación"
+  },
+  {
+    "id": 111,
+    "texto": "Ucrania cree que Rusia podría atacar la central nuclear de Zaporiyia",
+    "categoria": "otros"
+  },
+  {
+    "id": 112,
+    "texto": "Esta es la visión económica de Credicorp Capital sobre Colombia en 2021 y 2022",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 113,
+    "texto": "Claudia López anunció medidas para apoyar el sector turístico afectado por la pandemia",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 114,
+    "texto": "El PDP será sólo subgrupo parlamentario, tal como se pactó por escrito con Alianza Popular",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 115,
+    "texto": "La aplicación colombiana que combate el desperdicio de comida | EL ESPECTADOR",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 116,
+    "texto": "Inmersivo, inclusivo y previsor: así será el turismo del futuro",
+    "categoria": "innovación"
+  },
+  {
+    "id": 117,
+    "texto": "Gemelos digitales para revolucionar nuestro conocimiento de los océanos",
+    "categoria": "innovación"
+  },
+  {
+    "id": 118,
+    "texto": "Kutxabank enfatiza la atención personalizada de los servicios digitales",
+    "categoria": "innovación"
+  },
+  {
+    "id": 119,
+    "texto": "Decepción: cantante que creyó que le habían dado 4 mil pesos mexicanos, pero eran colombianos",
+    "categoria": "gente"
+  },
+  {
+    "id": 120,
+    "texto": "1.900 periodistas firman un manifiesto contra los 215 despidos de Antena 3",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 121,
+    "texto": "Canacol y Parex Resources firman contratos con Colombia tras ganar subasta petrolera",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 122,
+    "texto": "La individualización de los riesgos",
+    "categoria": "innovación"
+  },
+  {
+    "id": 123,
+    "texto": "Taylor Hawkins: padre de menor que hizo campaña para conocer al baterista de Foo Fighters habló",
+    "categoria": "gente"
+  },
+  {
+    "id": 124,
+    "texto": "Alianza en defensa del fondo de cohesión",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 125,
+    "texto": "Ahora | Dólar en Colombia al alza: supera $3.600 por primera vez desde noviembre",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 126,
+    "texto": "Fenalco alerta por aumento del 32 % en costos laborales en Colombia con salario mínimo y reforma laboral",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 127,
+    "texto": "Las nuevas caras de la discriminación laboral",
+    "categoria": "innovación"
+  },
+  {
+    "id": 128,
+    "texto": "¿Cómo la inflación en Colombia afecta a las tiendas de barrio?",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 129,
+    "texto": "Asociaciones catalanas de construcción formalizan alianzas con Marruecos",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 130,
+    "texto": "Colombia eleva estimación de déficit fiscal primario para 2020",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 131,
+    "texto": "“El problema laboral de Glovo es que regulación está anticuada»",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 132,
+    "texto": "Repsol crea una tecnológica para transformar residuos en bioetanol",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 133,
+    "texto": "PayFit cierra una financiación de 254 millones y creará 300 empleos, 100 de ellos en España",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 134,
+    "texto": "Telefónica presenta un plan de salidas voluntarias al que podrán acogerse un máximo de 1.960 empleados",
+    "categoria": "innovación"
+  },
+  {
+    "id": 135,
+    "texto": "Bankinter busca unirse a la alianza de cajeros sin comisiones",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 136,
+    "texto": "Bruselas defiende un reparto \"más justo\" de las ayudas a agricultores",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 137,
+    "texto": "José Antonio Ocampo, nuevo MinHacienda, explica qué va a pasar con el dólar y si hay que preocuparse",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 138,
+    "texto": "5 alimentos a eliminar de la dieta para frenar el envejecimiento rápido",
+    "categoria": "innovación"
+  },
+  {
+    "id": 139,
+    "texto": "¿Tiene deudas de impuestos con la Dian? Las facilidades para ponerse al día con los pagos",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 140,
+    "texto": "AOL y Time Warner protagonizan la mayor fusión empresarial de la historia",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 141,
+    "texto": "Cúcuta, la ciudad con más inflación de Colombia. ¿Qué está pasando en esta capital?",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 142,
+    "texto": "Bank of America reafirma su alianza con el chino CCB",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 143,
+    "texto": "¿Cuál es la verdad acerca del Decreto 1174?",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 144,
+    "texto": "J.P. Morgan revisó previsiones de crecimiento de Colombia a la baja para 2023",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 145,
+    "texto": "Avanzan millonarias inversiones en plantas de Smurfit Kappa en Antioquia y Valle del Cauca",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 146,
+    "texto": "Broadcom pacta la compra de VMware por 57.000 millones para crecer en software empresarial",
+    "categoria": "innovación"
+  },
+  {
+    "id": 147,
+    "texto": "Panrico propone 197 nuevos despidos y suma ya 500",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 148,
+    "texto": "De la Alianza Atlántica a la 'entente' paneuropea",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 149,
+    "texto": "Esta es la historia de Leandro Díaz, el compositor interpretado por Silvestre Dangond",
+    "categoria": "gente"
+  },
+  {
+    "id": 150,
+    "texto": "Masa muscular: cómo preparar un batido casero para aumentarla rápidamente",
+    "categoria": "gente"
+  },
+  {
+    "id": 151,
+    "texto": "La SEPI rescata a Ferroatlántica con 34,5 millones del fondo de solvencia empresarial",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 152,
+    "texto": "Suben algunas tarifas de servicios del Registro Único Nacional de Tránsito (Runt) en Colombia",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 153,
+    "texto": "Índice de confianza de Davivienda repuntó fuerte en febrero, aunque sigue negativo",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 154,
+    "texto": "La CNMC critica que los grandes operadores de telefonía siguen subiendo precios",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 155,
+    "texto": "La guerra taxis-Uber es solo el principio",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 156,
+    "texto": "Presidente Biden hará gira por EE. UU. para celebrar ley para reducir la inflación",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 157,
+    "texto": "Compañía de Empaques se transforma en Grupo Excala y llega a México",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 158,
+    "texto": "Una ganga: el 24 de octubre subastarán tres carros Ferrari en Colombia, estos son los precios",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 159,
+    "texto": "Mercado único digital: segunda fase",
+    "categoria": "innovación"
+  },
+  {
+    "id": 160,
+    "texto": "Fotos",
+    "categoria": "gente"
+  },
+  {
+    "id": 161,
+    "texto": "110 jóvenes de 51 municipios buscan acelerar su impacto en las comunidades | EL ESPECTADOR",
+    "categoria": "innovación"
+  },
+  {
+    "id": 162,
+    "texto": "El talento digital, un bien escaso que hay que crear internamente",
+    "categoria": "innovación"
+  },
+  {
+    "id": 163,
+    "texto": "Atención | Vacunación contra Covid-19 inicia el 20 de febrero en Colombia",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 164,
+    "texto": "GPRS, a la conquista del mercado empresarial",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 165,
+    "texto": "La procesionaria gana la batalla",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 166,
+    "texto": "Gobierno Duque sacará nuevo decreto para agilizar la devolución del IVA a extranjeros",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 167,
+    "texto": "Seis signos y síntomas de salud que ninguna persona debe ignorar",
+    "categoria": "gente"
+  },
+  {
+    "id": 168,
+    "texto": "Hacienda estudiará medidas para paliar la subida del impuesto de matriculación",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 169,
+    "texto": "Alianza Popular de Castilla y León cree que aún se puede cambiar el mapa autonómico",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 170,
+    "texto": "¿Qué vitaminas tiene la papa y cuáles son sus beneficios?",
+    "categoria": "gente"
+  },
+  {
+    "id": 171,
+    "texto": "Reino Unido",
+    "categoria": "otros"
+  },
+  {
+    "id": 172,
+    "texto": "Cómo un elefante huérfano le dio un nuevo propósito a una artista",
+    "categoria": "gente"
+  },
+  {
+    "id": 173,
+    "texto": "S&P tiene una perspectiva estable de la infraestructura de transporte para 2018",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 174,
+    "texto": "Las criptomonedas saltan al deporte: una historia de conveniencia y desconfianza",
+    "categoria": "innovación"
+  },
+  {
+    "id": 175,
+    "texto": "Enteritis: ¿cuáles son las causas y cómo se puede tratar?",
+    "categoria": "gente"
+  },
+  {
+    "id": 176,
+    "texto": "La iniciativa empresarial de la mujer supone la creación de 1.193 empresas en cinco años",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 177,
+    "texto": "Calendario astronómico de octubre: lluvia de oriónidas y otros eventos del mes",
+    "categoria": "gente"
+  },
+  {
+    "id": 178,
+    "texto": "Proponen reducir salario y aportes para recuperar un millón de empleos",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 179,
+    "texto": "‘Andor’: una galaxia sin botones o el lado obrero de Star Wars",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 180,
+    "texto": "Yogurt Alpina lanza edición especial en homenaje a la Feria de las Flores",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 181,
+    "texto": "Los sindicatos piden al Banco de España y al FROB que vigile a Liberbank",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 182,
+    "texto": "Johnny Depp gana millones de dólares con una nueva faceta, ¿qué hizo el actor?",
+    "categoria": "gente"
+  },
+  {
+    "id": 183,
+    "texto": "“Sus postulados extremos terminarán dividiendo a Chile”: exfuncionario de Piñera sobre nueva constitución",
+    "categoria": "otros"
+  },
+  {
+    "id": 184,
+    "texto": "¿Cuáles son las enfermedades hereditarias y cómo tratarlas?",
+    "categoria": "gente"
+  },
+  {
+    "id": 185,
+    "texto": "Este es el top 10 de empresas más equitativas en Colombia y Latinoamérica",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 186,
+    "texto": "12 viñetas de Mafalda sobre el medio ambiente",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 187,
+    "texto": "Abdomen plano: los alimentos que ayudan a marcarlo de manera rápida",
+    "categoria": "gente"
+  },
+  {
+    "id": 188,
+    "texto": "Ficod impulsará la transformación de la economía digital en España",
+    "categoria": "innovación"
+  },
+  {
+    "id": 189,
+    "texto": "Viajar sin límites: el anhelo pospandemia",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 190,
+    "texto": "Empleados de Enfersa y Asur inician un encierro en sus factorías",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 191,
+    "texto": "Así se puede adelgazar caminando media hora diaria",
+    "categoria": "gente"
+  },
+  {
+    "id": 192,
+    "texto": "¿Se frenó su recuperación? Acción de Ecopetrol cae en BVC y se aleja de los $ 2.400",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 193,
+    "texto": "Exasesor de Donald Trump, Steve Bannon, se entregó por lavado de activos",
+    "categoria": "otros"
+  },
+  {
+    "id": 194,
+    "texto": "'Debemos gestionar poniendo la vista más allá de una generación'",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 195,
+    "texto": "Medio Ambiente contestará hoy a la fiscalía sobre Valdemingómez",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 196,
+    "texto": "Medio Ambiente ignora cómo frenar la mortandad de aves de El Fondó En dos meses han perecido 1.200 pájaros",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 197,
+    "texto": "¿Carmen Villalobos se divorciará de Sebastián Caicedo?, esto es lo que han dicho los actores",
+    "categoria": "gente"
+  },
+  {
+    "id": 198,
+    "texto": "El alimento que ayuda a regular la presión arterial y prevenir la diabetes",
+    "categoria": "gente"
+  },
+  {
+    "id": 199,
+    "texto": "Las 4 alternativas destacadas que propone la Andi para la reforma tributaria en Colombia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 200,
+    "texto": "La Europa que saldrá de la guerra",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 201,
+    "texto": "Ojo: estos son los síntomas de las enfermedades cardiovasculares más comunes",
+    "categoria": "gente"
+  },
+  {
+    "id": 202,
+    "texto": "Con la covid-19, fortuna de los 10 más ricos se duplicó y el resto del mundo se empobreció",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 203,
+    "texto": "Rusia condiciona la ampliación de la OTAN a su ingreso en la Alianza",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 204,
+    "texto": "Bienestar Social pacta con los familiares la regulación de centros de salud mental",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 205,
+    "texto": "‘Pornoactivismo’, cuando el sexo se vuelve reivindicativo",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 206,
+    "texto": "‘Es incómodo, pero hay que eliminar beneficios, punto’: duro mensaje de Ocampo a gremios con reforma tributaria",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 207,
+    "texto": "Lina Tejeiro se fue de “cursi” con regalo que le dio a Juan Duque",
+    "categoria": "gente"
+  },
+  {
+    "id": 208,
+    "texto": "¿Cuáles son las frutas menos saludables?",
+    "categoria": "gente"
+  },
+  {
+    "id": 209,
+    "texto": "¿Qué beneficios tiene hervir la manzana con romero?",
+    "categoria": "gente"
+  },
+  {
+    "id": 210,
+    "texto": "Encontraron en su pulmón el ‘piercing’ de nariz que un hombre perdió hace cinco años",
+    "categoria": "otros"
+  },
+  {
+    "id": 211,
+    "texto": "El éxodo de agosto causó este año 13 muertes mas que en 1985",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 212,
+    "texto": "Programa Nuevo Empleo se mantendrá durante todo 2022 en Colombia; este es el balance 2021",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 213,
+    "texto": "En plena Era Anal",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 214,
+    "texto": "La Fórmula 1 se queda en Montmeló hasta 2026",
+    "categoria": "innovación"
+  },
+  {
+    "id": 215,
+    "texto": "La inversión de 4.720 millones de Qatar en España se centrará en las energías verdes y la digitalización",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 216,
+    "texto": "Colombia fija el cupo completo de emisiones de deuda pública de 2021",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 217,
+    "texto": "Los alimentos que activan las defensas naturales en el cuerpo",
+    "categoria": "gente"
+  },
+  {
+    "id": 218,
+    "texto": "Pozos, traídas y explotaciones, exentas del canon del agua",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 219,
+    "texto": "Fuertes enfrentamientos en Aravaca",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 220,
+    "texto": "Importaciones de Colombia bajaron 27,3% en agosto",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 221,
+    "texto": "Detenidos por un delito contra el medio ambiente",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 222,
+    "texto": "Bancos y resistencia climática",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 223,
+    "texto": "Superfinanciero adhiere a propuesta de que bancos retengan utilidades",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 224,
+    "texto": "La cementera de Morata podrá quemar residuos “no peligrosos”",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 225,
+    "texto": "Las vitaminas que ayudan a aumentar la serotonina y mejorar el ánimo",
+    "categoria": "gente"
+  },
+  {
+    "id": 226,
+    "texto": "Hawái ha prohibido estos dos filtros solares pero su crema puede tenerlos, ¿debería evitarlos?",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 227,
+    "texto": "Odontología robótica | EL ESPECTADOR",
+    "categoria": "innovación"
+  },
+  {
+    "id": 228,
+    "texto": "¿Compran la libertad? Miles de libaneses buscan salir del país con la compra de “pasaportes dorados”",
+    "categoria": "otros"
+  },
+  {
+    "id": 229,
+    "texto": "Estos son los datos económicos relevantes para esta semana",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 230,
+    "texto": "Momento crucial para el progreso digital",
+    "categoria": "innovación"
+  },
+  {
+    "id": 231,
+    "texto": "Dólar Colombia 24 de junio: empieza cerca de los $4.100 a espera de empalme económico",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 232,
+    "texto": "Una alianza tecnológica para superar la dislexia",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 233,
+    "texto": "Lissavetzky pide que Seguridad siga teniendo comisión propia",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 234,
+    "texto": "Grandes empresas de Castilla-La Mancha inician el pago de la ecotasa",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 235,
+    "texto": "El Gobierno y al menos cuatro autonomías han anunciado o aprobado medidas contra las macrogranjas",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 236,
+    "texto": "Las tendencias del consumo de alimentos observadas en 2021 y su impacto para 2022",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 237,
+    "texto": "El plan para reactivar el turismo en el Amazonas",
+    "categoria": "innovación"
+  },
+  {
+    "id": 238,
+    "texto": "Mário Centeno (Banco de Portugal): “La reacción de Europa a esta crisis ha reforzado el europeísmo”",
+    "categoria": "innovación"
+  },
+  {
+    "id": 239,
+    "texto": "IAG rompe su alianza con Quantas",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 240,
+    "texto": "Analizamos las últimas y mejores tabletas del momento",
+    "categoria": "innovación"
+  },
+  {
+    "id": 241,
+    "texto": "Emprendimiento e Innovación ¿Mito o necesidad? | EL ESPECTADOR",
+    "categoria": "innovación"
+  },
+  {
+    "id": 242,
+    "texto": "“Sueño muy grande en esta carrera musical”: Lucy Vives sobre su inicio como solista",
+    "categoria": "gente"
+  },
+  {
+    "id": 243,
+    "texto": "Miriam Escacena: “Si en otros países hay escuelas públicas basadas en pedagogía Montessori, deberíamos hacerlo posible en España”",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 244,
+    "texto": "Video: burro ‘toma justicia’ y arremete a mordiscos contra su jinete maltratador",
+    "categoria": "otros"
+  },
+  {
+    "id": 245,
+    "texto": "Así son los dueños de los restaurantes vip españoles",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 246,
+    "texto": "Contactos para una alianza de centro-izquierda",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 247,
+    "texto": "Camila Cabello tiene un nuevo amor, ¿quién es?",
+    "categoria": "gente"
+  },
+  {
+    "id": 248,
+    "texto": "El Defensor del Pueblo cuestiona la \"transparencia y objetividad\" de la Aneca",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 249,
+    "texto": "Dólar Colombia 1 de julio: abre en máximos de inicio de la pandemia y roza los $4.200",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 250,
+    "texto": "El fruto seco para mejorar la memoria y reducir el colesterol alto",
+    "categoria": "gente"
+  },
+  {
+    "id": 251,
+    "texto": "Planes económicos",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 252,
+    "texto": "Artá compra a Cuatrecasas el asesor empresarial Gesdocument",
+    "categoria": "innovación"
+  },
+  {
+    "id": 253,
+    "texto": "Rajoy deja caer al ministro Gallardón en busca del centro político",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 254,
+    "texto": "La vivienda aumentó de precio en el primer trimestre, ¿dónde comprar más barato?",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 255,
+    "texto": "Barranquilla y su gran apuesta por los jóvenes en medio de la reactivación económica",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 256,
+    "texto": "Tecnoglass se asocia con francesa Saint-Gobain para expandir operaciones",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 257,
+    "texto": "“Llegué muy triste”: Maleja Restrepo contó cómo han sido los días previo al estreno de ‘Duro contra el mundo’",
+    "categoria": "gente"
+  },
+  {
+    "id": 258,
+    "texto": "Incertidumbre por elecciones en Colombia en mayoría de empresarios con inversiones",
+    "categoria": "innovación"
+  },
+  {
+    "id": 259,
+    "texto": "Atención, gente de Cali: Importante empresa está en búsqueda de personal para diferentes áreas",
+    "categoria": "gente"
+  },
+  {
+    "id": 260,
+    "texto": "El Tribunal Superior desestima la petición ecologista de paralizar las obras de la M-501",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 261,
+    "texto": "Aida Victoria Merlano se burló de periodista tras “peinarla” en una entrevista",
+    "categoria": "gente"
+  },
+  {
+    "id": 262,
+    "texto": "La nueva sede de la Consejería de Medio Ambiente carece de licencia",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 263,
+    "texto": "Sergi Claveria, caporal de los Mossos, especialista en huellas: “Soy medio policía, medio mago”",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 264,
+    "texto": "En medio de un ataque yihadista, en Somalia, murieron 13 personas",
+    "categoria": "otros"
+  },
+  {
+    "id": 265,
+    "texto": "El atropellado pacto para un frente amplio en Andalucía abre una crisis en la izquierda",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 266,
+    "texto": "El Banco de España alerta de que los beneficios empresariales crecen más que los salarios",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 267,
+    "texto": "Corte Constitucional prohíbe indemnizar a contratistas vinculados a casos de corrupción",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 268,
+    "texto": "Monti pide pleno poder para vigilar las alianzas aéreas transatlánticas",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 269,
+    "texto": "El coronavirus cambia en qué se gastan el dinero pymes y autónomos",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 270,
+    "texto": "El buque de contenedores más grande que ha llegado a Colombia atracó en Buenaventura",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 271,
+    "texto": "Bares y ambiente",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 272,
+    "texto": "Ex asesor de Putin fue hospitalizado en Italia: estudian posible caso de envenenamiento",
+    "categoria": "otros"
+  },
+  {
+    "id": 273,
+    "texto": "Movilizadores de capital",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 274,
+    "texto": "Hasta $20 billones al año perdería Colombia sin el sector minero",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 275,
+    "texto": "Encuesta BanRep: empresarios colombianos, con mejores expectativas de ventas",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 276,
+    "texto": "Rappi Colombia: las regiones que más consumen café son Bogotá, Atlántico, Boyacá y Antioquia",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 277,
+    "texto": "Aromáticas, esmeraldas y eventos, apuestas empresariales",
+    "categoria": "innovación"
+  },
+  {
+    "id": 278,
+    "texto": "Medio Ambiente declara de interés nacional el paraje Pinya de Rosa, en Blanes",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 279,
+    "texto": "Registro de nuevas motos aumentó 44,7 % a octubre en Colombia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 280,
+    "texto": "Bicarbonato de sodio para eliminar las uñas amarillas de los pies: así se prepara",
+    "categoria": "gente"
+  },
+  {
+    "id": 281,
+    "texto": "La falta de vitamina que puede producir dolor de espalda y articulaciones",
+    "categoria": "gente"
+  },
+  {
+    "id": 282,
+    "texto": "Greeicy Rendón: nuevas imágenes y dedicatoria a su bebé",
+    "categoria": "gente"
+  },
+  {
+    "id": 283,
+    "texto": "Estas son las noticias más positivas del día en Colombia y el mundo",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 284,
+    "texto": "Así habría descubierto realmente Shakira la infidelidad de Gerard Piqué",
+    "categoria": "gente"
+  },
+  {
+    "id": 285,
+    "texto": "¿Cuánto creció la economía en el primer trimestre de este año? Estas son las apuestas",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 286,
+    "texto": "Anif y Fedesarrollo coinciden en importancia de reforma tributaria para la reactivación",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 287,
+    "texto": "Fitch subió calificación de Argentina después de recortarla la semana pasada",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 288,
+    "texto": "Así es la reforma tributaria estructural económica que propone Fedesarrollo para Colombia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 289,
+    "texto": "Gerard Piqué se estaría ‘burlando’ de Shakira; dice que se siente más joven con Clara Chía",
+    "categoria": "gente"
+  },
+  {
+    "id": 290,
+    "texto": "Medio Ambiente crea una fundación para potenciar la industria del corcho",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 291,
+    "texto": "El lobo merodea ya en los límites de la Comunidad",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 292,
+    "texto": "Esclavos del ‘trending topic’",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 293,
+    "texto": "Natalia Zuleta presenta su libro ‘Tres principios para la reinvención’, con reflexiones espirituales",
+    "categoria": "gente"
+  },
+  {
+    "id": 294,
+    "texto": "Terra adquiere el 49% del banco por Internet Uno-e",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 295,
+    "texto": "La planta medicinal que ayuda a combatir el acné",
+    "categoria": "gente"
+  },
+  {
+    "id": 296,
+    "texto": "Gobierno en línea",
+    "categoria": "innovación"
+  },
+  {
+    "id": 297,
+    "texto": "Dólar abre al alza en Colombia a la espera de transición presidencial en EE. UU.; petróleo, en niveles de prepandemia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 298,
+    "texto": "En una semana, dólar en Colombia perdió $45; tasas de TES, a la baja",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 299,
+    "texto": "Detectives bajo la lupa",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 300,
+    "texto": "González niega que las tropas de EE UU en España sean de la Alianza Atlántica",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 301,
+    "texto": "Inversiones de Endesa en medio ambiente",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 302,
+    "texto": "“Colombia es una potencia ganadera”: el gremio celebra el día del ganadero",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 303,
+    "texto": "Fusión de Avon y Natura formará la cuarta empresa global del sector belleza",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 304,
+    "texto": "Porvenir e inversionistas institucionales impulsan sostenibilidad de los negocios en Colombia",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 305,
+    "texto": "China navega entre dos aguas en la guerra de Ucrania",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 306,
+    "texto": "Expertos en infraestructura solicitan expandir mercado de capitales para diversificar inversión del sector",
+    "categoria": "infraesctructura"
+  },
+  {
+    "id": 307,
+    "texto": "El comercio peruano encontró en Colombia un nuevo destino de crecimiento",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 308,
+    "texto": "Telefónica Tech cierra su segunda gran compra en Reino Unido y se refuerza como proveedor de Microsoft",
+    "categoria": "innovación"
+  },
+  {
+    "id": 309,
+    "texto": "Protestas ecologistas y vecinales contra los rellenos previstos en la ría de Vigo",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 310,
+    "texto": "Un experto en Medio Ambiente impartirá una conferencia en la UMH sobre tecnologías de la información",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 311,
+    "texto": "Servientrega: la empresa de soluciones integrales renueva su imagen",
+    "categoria": "innovación"
+  },
+  {
+    "id": 312,
+    "texto": "Las trenzas quieren romper filas",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 313,
+    "texto": "Se rebotaron: camioneros se declaran en asamblea permanente, por precios del ACPM, y se sumarán a protestas",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 314,
+    "texto": "El espejismo de la reforma laboral",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 315,
+    "texto": "La justicia de la UE anula un fallo que dio la razón a Madrid contra los nuevos límites de emisiones de diésel",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 316,
+    "texto": "Hongos en las uñas: cómo usar romero y ajo para eliminarlos",
+    "categoria": "gente"
+  },
+  {
+    "id": 317,
+    "texto": "Doce millones de personas en la UE trabajaron a través de plataformas digitales en 2021",
+    "categoria": "innovación"
+  },
+  {
+    "id": 318,
+    "texto": "¿Cómo controlar las peleas entre hermanos? Expertos responden",
+    "categoria": "gente"
+  },
+  {
+    "id": 319,
+    "texto": "En 1982 descendió el número de trabajadores afectados por expedientes de regulación de empleo",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 320,
+    "texto": "Justin Bieber vuelve a cancelar su gira mundial, esta vez hasta enero",
+    "categoria": "gente"
+  },
+  {
+    "id": 321,
+    "texto": "El fin de una hegemonía",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 322,
+    "texto": "Nueva fuga radiactiva en la central japonesa afectada por el seísmo",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 323,
+    "texto": "Pirelli presenta el ERE para despedir a 491 personas en Manresa",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 324,
+    "texto": "La desaceleración llevó a los colombianos a extender sus deudas",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 325,
+    "texto": "Correa medió en negocios con dos ministerios de Aznar",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 326,
+    "texto": "Crecen las exportaciones desde sectores emergentes",
+    "categoria": "innovación"
+  },
+  {
+    "id": 327,
+    "texto": "Colombia tiene más servicios para atender necesidades de micronegocios en 2021",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 328,
+    "texto": "Pearson rebaja su previsión de beneficios y anuncia su intención de salir de Penguin Random Haouse",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 329,
+    "texto": "15.000 sindicalistas gallegos protestan contra la crisis",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 330,
+    "texto": "Telefónica Tech creará filiales de ciberseguridad en todos sus países",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 331,
+    "texto": "Especial medio ambiente: Abrazar la naturaleza, este domingo, en ‘El País Semanal’",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 332,
+    "texto": "Juegos de poder",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 333,
+    "texto": "Hermano de Ricky Martin reveló quién demandó al artista por violencia doméstica",
+    "categoria": "gente"
+  },
+  {
+    "id": 334,
+    "texto": "Márketing y responsabilidad",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 335,
+    "texto": "Inflación en Colombia: un efecto de la falta de competitividad",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 336,
+    "texto": "Fedesarrollo: Confianza comercial e industrial subieron en junio, pero siguen en negativo",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 337,
+    "texto": "Noticias positivas de Banco de Bogotá, ClarkeModet y Asoeventos",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 338,
+    "texto": "‘El insoportable peso de un talento descomunal’: Nicolas Cage se ríe de sí mismo como salvador de la hija del presidente de Cataluña",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 339,
+    "texto": "Moody’s: Perspectiva negativa para entidades financieras en emergentes en 2021",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 340,
+    "texto": "Dólar cierra estable en Colombia a pesar de rebrotes de Covid-19 en Europa, TES terminaron mixtos",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 341,
+    "texto": "El Gobierno exigirá un mínimo de 500.000 pesetas para crear una sociedad limitada",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 342,
+    "texto": "BNG, Bildu y ERC reeditan la alianza independentista de izquierda para las europeas",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 343,
+    "texto": "Trabajo no sancionará a los afectados de Air Madrid que se incorporen tarde a su empleo",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 344,
+    "texto": "La analítica de las cenizas de Seseña concluye que no son peligrosas",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 345,
+    "texto": "El fiscal denuncia a un alto cargo de Fraga por secar la cascada de Ézaro",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 346,
+    "texto": "“No nos abandonen”: Marbelle se puso sentimental y les hizo súplica a Álvaro Uribe y al Centro Democrático",
+    "categoria": "gente"
+  },
+  {
+    "id": 347,
+    "texto": "Iberdrola presenta un expediente de regulación para prejubilar a 1.500 trabajadores",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 348,
+    "texto": "Universitas: la formación del futuro, sin salir de la propia compañía",
+    "categoria": "innovación"
+  },
+  {
+    "id": 349,
+    "texto": "El Corte Inglés reduce costes y se apoya en su filial logística para atajar la inflación",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 350,
+    "texto": "El Gobierno destina a fomento empresarial 8.000 millones",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 351,
+    "texto": "Feijóo marca distancias con Ayuso y se suma a la reivindicación del Corredor Mediterráneo de AVE",
+    "categoria": "innovación"
+  },
+  {
+    "id": 352,
+    "texto": "La regulación de empleo de Ascon se ampliará tres meses",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 353,
+    "texto": "Trabajo autoriza la supensión de empleo en Fasa-Renault",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 354,
+    "texto": "Europa ante el medio ambiente desde una perspectiva mundial",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 355,
+    "texto": "Abertis negocia el reparto del capital de la alianza con ACS y AENA para aeropuertos",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 356,
+    "texto": "Yailin, la más viral, habría dejado al descubierto su supuesto embarazo con un video",
+    "categoria": "gente"
+  },
+  {
+    "id": 357,
+    "texto": "Los clientes de fondos ya se podrán retratar en inversión sostenible",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 358,
+    "texto": "Lokillo regresó a ‘Sábados felices’ y lanzó pesados chistes; se pasó con Hassam y Alerta",
+    "categoria": "gente"
+  },
+  {
+    "id": 359,
+    "texto": "Desempleo mundial de 2022 superará en 21 millones de personas a cifras de prepandemia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 360,
+    "texto": "Bruselas aprobará las alianzas aéreas de líneas europeas y estadounidenses",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 361,
+    "texto": "Dólar en Colombia empieza al alza luego de aprobación de vacunas en Reino Unido",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 362,
+    "texto": "Ecopetrol lanza plan de inversión entre US$3.500 y US$4.000 millones para 2021; US$600 millones a fracking",
+    "categoria": "innovación"
+  },
+  {
+    "id": 363,
+    "texto": "\"Las publicaciones sólo digitales tienen escaso futuro\"",
+    "categoria": "innovación"
+  },
+  {
+    "id": 364,
+    "texto": "Medimás toma medidas de reestructuración",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 365,
+    "texto": "Dólar a más de cinco mil: ¿a cuánto estaría la moneda si Petro no fuera el presidente? Óscar Iván Zuluaga se atreve a dar la cifra exacta",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 366,
+    "texto": "Las reservas de agua embalsada se mantienen al 65,4%",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 367,
+    "texto": "Huracán ‘Ian’: el alto precio de vivir en el paraíso",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 368,
+    "texto": "De la gran transformación digital a la de las personas",
+    "categoria": "innovación"
+  },
+  {
+    "id": 369,
+    "texto": "Sequía en el estado de Rhode Island genera alerta en Estados Unidos",
+    "categoria": "otros"
+  },
+  {
+    "id": 370,
+    "texto": "Nokia y Apple dejan atrás sus disputas legales para convertirse en socios empresariales",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 371,
+    "texto": "MinMinas recibió con “optimismo” la nueva junta de Ecopetrol y les dio una “gran responsabilidad”",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 372,
+    "texto": "Tejer ciudadanía social más allá del Estado de bienestar",
+    "categoria": "innovación"
+  },
+  {
+    "id": 373,
+    "texto": "¿Por qué los hombres adelgazan más rápido que las mujeres?",
+    "categoria": "gente"
+  },
+  {
+    "id": 374,
+    "texto": "La periodista que protestó contra la invasión en Ucrania confirmó que huyó de Rusia desafiando su orden de arresto",
+    "categoria": "otros"
+  },
+  {
+    "id": 375,
+    "texto": "Las empresas energéticas prevén meses de litigios pese al rechazo de la reforma eléctrica",
+    "categoria": "innovación"
+  },
+  {
+    "id": 376,
+    "texto": "Bwin negocia la primera licencia de juego online de Madrid",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 377,
+    "texto": "Medio Ambiente autoriza la ampliación de la AP-9 en Santiago",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 378,
+    "texto": "Muebles Jamar tendría nuevo récord en ventas; anuncia expansión nacional e internacional",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 379,
+    "texto": "Miembro de la familia de Trump pudo ser el ‘soplón’ que llevó a que el FBI allanara la mansión",
+    "categoria": "otros"
+  },
+  {
+    "id": 380,
+    "texto": "El Eje Cafetero fortalece su diversificación",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 381,
+    "texto": "Importaciones a Colombia crecieron 44,3 % a julio de 2022",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 382,
+    "texto": "Asobancaria: indicador de cartera vencida en Colombia, en niveles prepandemia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 383,
+    "texto": "Investigación BBC: petroleras no están declarando fuentes significativas de gases tóxicos",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 384,
+    "texto": "Gabriela Tafur confesó que se fue a vivir con Esteban Santos apenas lo conoció",
+    "categoria": "gente"
+  },
+  {
+    "id": 385,
+    "texto": "Inicio",
+    "categoria": "innovación"
+  },
+  {
+    "id": 386,
+    "texto": "Lush deja las principales redes sociales",
+    "categoria": "innovación"
+  },
+  {
+    "id": 387,
+    "texto": "La iniciativa de Yanbal para promover autoestima en niñas y mujeres de América Latina",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 388,
+    "texto": "Guerra cultural en Estados Unidos",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 389,
+    "texto": "Yina Calderón defiende su reality: “Las gordas tienen derecho a tocarse, a lo que quieran”",
+    "categoria": "gente"
+  },
+  {
+    "id": 390,
+    "texto": "El puerto de Vigo autoriza un desguace a 20 metros de las casas",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 391,
+    "texto": "Los empresarios alemanes tienen peor imagen de Cataluña por el ‘proceso’",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 392,
+    "texto": "El G7 aplicará “urgentemente” un tope a los precios del petróleo ruso",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 393,
+    "texto": "EE UU resta 1.800 millones al Programa de Medio Ambiente de Naciones Unidas",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 394,
+    "texto": "Iglesias busca contener la imagen de radicalidad de la alianza con IU",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 395,
+    "texto": "Fitch mejoró perspectiva de la CAF a ‘positiva’ y ratificó calificación",
+    "categoria": "innovación"
+  },
+  {
+    "id": 396,
+    "texto": "Diez decretos para hacer frente a la crisis energética con medidas fiscales y ayudas sociales",
+    "categoria": "innovación"
+  },
+  {
+    "id": 397,
+    "texto": "¿Cómo mejorar la vista rápidamente? cinco consejos de expertos",
+    "categoria": "gente"
+  },
+  {
+    "id": 398,
+    "texto": "Una lección que nunca olvidará: empleados se unen para renunciar al tiempo por “explotación”",
+    "categoria": "otros"
+  },
+  {
+    "id": 399,
+    "texto": "El rey Carlos III es obsesivo: revelan que carga la cama ortopédica, el inodoro y hasta el papel higiénico, y ni qué decir de lo que hace con la crema dental",
+    "categoria": "otros"
+  },
+  {
+    "id": 400,
+    "texto": "El pánico vendedor hunde las bolsas por los escándalos y los resultados empresariales",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 401,
+    "texto": "¿Donald Trump podrá ser procesado por el asalto al Capitolio?",
+    "categoria": "otros"
+  },
+  {
+    "id": 402,
+    "texto": "“La acción militar no es suficiente para derrotar al Estado Islámico”",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 403,
+    "texto": "Ciberseguridad: Una responsabilidad de todos",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 404,
+    "texto": "Licuados naturales para aliviar los síntomas de la gastritis",
+    "categoria": "gente"
+  },
+  {
+    "id": 405,
+    "texto": "¿Cómo tomar el agua de apio para bajar de peso?",
+    "categoria": "gente"
+  },
+  {
+    "id": 406,
+    "texto": "Zoom alcanza acuerdo extrajudicial de US$ 85 millones por violar la privacidad",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 407,
+    "texto": "Un foro de empresarios pide hacer peatonal la Gran Vía de forma permanente",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 408,
+    "texto": "Así se puede saber si se tiene dengue",
+    "categoria": "gente"
+  },
+  {
+    "id": 409,
+    "texto": "Las sorprendentes nuevas imágenes que la Nasa reveló de Júpiter",
+    "categoria": "otros"
+  },
+  {
+    "id": 410,
+    "texto": "Ola de críticas a Carolina Cruz por cómo reaccionó a desmayo en ‘Día a día’",
+    "categoria": "gente"
+  },
+  {
+    "id": 411,
+    "texto": "El mercado de M&A confía en mantener en 2022 el ‘boom’ de este año",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 412,
+    "texto": "Citigroup reducirá plantilla en 4.500 empleos",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 413,
+    "texto": "España y Colombia son los países de la Ocde con el desempleo más alto",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 414,
+    "texto": "El divorciado medio español supera los 40 años y lleva más de 5 de cese de convivencia",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 415,
+    "texto": "Carvajal S.A. concretó readquisición de acciones ordinarias",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 416,
+    "texto": "El mejor entrenamiento físico que recomiendan para hombres mayores de 50 años",
+    "categoria": "gente"
+  },
+  {
+    "id": 417,
+    "texto": "Casado entierra la alianza de España Suma con Vox y Cs: “Estamos en otra etapa”",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 418,
+    "texto": "\"Este es un tiempo de transformación\"",
+    "categoria": "innovación"
+  },
+  {
+    "id": 419,
+    "texto": "SuperApp Rappi es el nuevo patrocinador de la Confederación Brasileña de Fútbol",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 420,
+    "texto": "Un sector financiero que recuerde que proteger al cliente es cuidar el negocio",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 421,
+    "texto": "Exesposa de Hassam se lanzó contra él tras video sobre el divorcio; lo trató de “machista” y de “pobre mental”",
+    "categoria": "gente"
+  },
+  {
+    "id": 422,
+    "texto": "Miles de desplazados y millonarias pérdidas deja huracán Fiona tras su paso por República Dominicana",
+    "categoria": "otros"
+  },
+  {
+    "id": 423,
+    "texto": "Chaves pide más esfuerzo empresarial para superar la brecha tecnológica",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 424,
+    "texto": "Colorado inicia la venta legal de marihuana para uso recreativo",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 425,
+    "texto": "El comité de Inama culpa a Medio Ambiente de propiciar su deslocalización",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 426,
+    "texto": "‘El impuesto al patrimonio es modestico y va a ser aprobado en el Congreso’: ministro de Hacienda",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 427,
+    "texto": "“No parábamos de reír”: habla el último y gran amor de Darío Gómez",
+    "categoria": "gente"
+  },
+  {
+    "id": 428,
+    "texto": "“No pienso tirar la toalla”: así se abren paso los jóvenes con discapacidad en el mercado laboral",
+    "categoria": "innovación"
+  },
+  {
+    "id": 429,
+    "texto": "Drew Barrymore: la reconocida actriz lleva seis años sin tener relaciones. Este es el motivo",
+    "categoria": "gente"
+  },
+  {
+    "id": 430,
+    "texto": "Descuentos hasta del 80 % en el arriendo, la oferta de la SAE que podría ayudar a revivir negocios quebrados",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 431,
+    "texto": "Avanzit prepara otra regulación de empleo para 470 empleados",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 432,
+    "texto": "Adiós al tapabocas: Chile anuncia el fin de la medida a partir del 1 de octubre",
+    "categoria": "otros"
+  },
+  {
+    "id": 433,
+    "texto": "La unión SABMiller y AB InBev traería nuevas marcas de cerveza al país – Publimetro Colombia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 434,
+    "texto": "Epa Colombia se quejó de sus nuevos vecinos; se mostró nostálgica por su antiguo barrio",
+    "categoria": "gente"
+  },
+  {
+    "id": 435,
+    "texto": "Ex de Mauro Urquijo confesó que ya encontró nuevo amor tras ruptura con el actor",
+    "categoria": "gente"
+  },
+  {
+    "id": 436,
+    "texto": "Exclusiva | Unicornio Habi cerró compra de firma de crédito hipotecario en Colombia",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 437,
+    "texto": "¿Qué probabilidades hay de que el dólar vuelva a bajar a $4.000?",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 438,
+    "texto": "Hoy se firmó acta de inicio de obras para primera línea del Metro de Bogotá",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 439,
+    "texto": "Caixa Galicia estará preparada para emitir cuotas en junio de 2004",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 440,
+    "texto": "Vodafone crece en España en el semestre pero cree que es necesaria más consolidación",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 441,
+    "texto": "Oportunidad de trabajo y sostenibilidad, valores de Constructora Bolívar",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 442,
+    "texto": "25 años sin Lady Di: reveladores detalles de cómo fueron sus últimos días junto a Dodi Al Fayed",
+    "categoria": "gente"
+  },
+  {
+    "id": 443,
+    "texto": "Ocde advierte sobre riesgo de retiros parciales de pensión",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 444,
+    "texto": "Falleció María Eugenia Gaviria, esposa del empresario Carlos Ardila Lülle",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 445,
+    "texto": "La nueva cooperación española",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 446,
+    "texto": "Hacia un nuevo paradigma en la regulación de 'telecos'",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 447,
+    "texto": "El impresionante cambio físico de Maleja para llegar al ‘Desafío’",
+    "categoria": "gente"
+  },
+  {
+    "id": 448,
+    "texto": "Fitch Ratings bajó las calificaciones de Bogotá, Medellín y Barranquilla",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 449,
+    "texto": "Desafíos gerenciales en biotecnología",
+    "categoria": "innovación"
+  },
+  {
+    "id": 450,
+    "texto": "Feria Belleza y Salud en Colombia dejó expectativa de negocios por más de US$5 millones",
+    "categoria": "innovación"
+  },
+  {
+    "id": 451,
+    "texto": "Latin America Influencer Council: nace el gremio de los influenciadores en Colombia",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 452,
+    "texto": "Revolución ‘smart working’: cuando los empleados deciden cómo quieren trabajar",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 453,
+    "texto": "Murdoch ficha a Aznar como consejero de su grupo empresarial",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 454,
+    "texto": "Cinco universidades crean el primer ‘lobby’ transatlántico",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 455,
+    "texto": "‘Día a día’: Catalina Gómez vivió inesperada e incómoda situación en el programa",
+    "categoria": "gente"
+  },
+  {
+    "id": 456,
+    "texto": "Economía chilena no registró variaciones en agosto frente al mes anterior",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 457,
+    "texto": "Remesas de trabajadores a Colombia crecieron 4,5 % en septiembre",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 458,
+    "texto": "México planta cara a Estados Unidos y endurece el control a sus agentes en territorio nacional",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 459,
+    "texto": "Grupo Sura cita a Asamblea General de Accionistas el 25 de marzo",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 460,
+    "texto": "'Sumémonos a un Mundo Mejor', la estrategia sostenible del Parque La Colina | EL ESPECTADOR",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 461,
+    "texto": "Anif lanza duras advertencias sobre el sector de la construcción en Colombia: “se debilita”",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 462,
+    "texto": "El jugo con aloe vera y pepino para desinflamar el colon y adelgazar",
+    "categoria": "gente"
+  },
+  {
+    "id": 463,
+    "texto": "El superalimento que ayuda a fortalecer huesos y dientes de manera natural",
+    "categoria": "gente"
+  },
+  {
+    "id": 464,
+    "texto": "Los nuevos medios nutren a los tradicionales, y viceversa",
+    "categoria": "innovación"
+  },
+  {
+    "id": 465,
+    "texto": "Abren nueva sede de Wellness Spa en Cali",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 466,
+    "texto": "Invitación a la protesta efectiva",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 467,
+    "texto": "El alimento que ayuda a prevenir las arrugas y suavizar la piel",
+    "categoria": "gente"
+  },
+  {
+    "id": 468,
+    "texto": "Los ídolos empresariales de Isidro Fainé",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 469,
+    "texto": "Estudio identifica nuevos síntomas clínicos de la viruela del mono, ¿de cuáles se trata?",
+    "categoria": "otros"
+  },
+  {
+    "id": 470,
+    "texto": "Algunos miembros de la Unión Europea negarán visa de turismo a los rusos",
+    "categoria": "otros"
+  },
+  {
+    "id": 471,
+    "texto": "Yahoo y Ebay firman una alianza para hacer frente a Google y MSN",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 472,
+    "texto": "Telefónica acusa a la Comisión Europea de frenar la inversión y el desarrollo de Internet",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 473,
+    "texto": "¿Cómo elegir el mejor sérum facial?",
+    "categoria": "gente"
+  },
+  {
+    "id": 474,
+    "texto": "Monómeros llegó a acuerdo comercial con Grupo Daabon y Acepalma",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 475,
+    "texto": "El Parlamento Europeo pide a la Comisión que no financie el Plan Hidrológico",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 476,
+    "texto": "¿Qué es el código abierto y por qué es importante para la conectividad?",
+    "categoria": "innovación"
+  },
+  {
+    "id": 477,
+    "texto": "Negocios innovadores, seguros y sostenibles, la apuesta de los productores de carbón metalúrgico",
+    "categoria": "innovación"
+  },
+  {
+    "id": 478,
+    "texto": "Nuevo plan de reactivación de Bogotá por $1,7 billones aplazará inversiones menos urgentes",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 479,
+    "texto": "Alianza Popular y el PSOE exponen sus criterios sobre la enseñanza",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 480,
+    "texto": "Relevante | Fitch no ve que Colombia recupere grado de inversión en corto plazo",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 481,
+    "texto": "El Ministerio de Industria promueve la RSE en las pymes",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 482,
+    "texto": "Fitch: cuatro desafíos para calificación soberana de América Latina",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 483,
+    "texto": "Fatima Hamed, la política ceutí del pañuelo en discordia",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 484,
+    "texto": "Encuesta Fedesarrollo-bvc de mayo: aumentó pronóstico de inflación al 8 % en 2022 para Colombia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 485,
+    "texto": "Buenaventura sin Caney",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 486,
+    "texto": "Así está el dólar en Colombia; la TRM que regirá este lunes tras posesión de Petro",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 487,
+    "texto": "Mala reputación y 15 elementos más que lastran la economía valenciana",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 488,
+    "texto": "El vacío en la economía que generan las tiendas de bajo costo",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 489,
+    "texto": "Terapias naturales que ayudan aliviar los síntomas de la artritis",
+    "categoria": "gente"
+  },
+  {
+    "id": 490,
+    "texto": "Secretario de la OEA, Luis Almagro, investigado por sostener presunta relación con funcionaria",
+    "categoria": "otros"
+  },
+  {
+    "id": 491,
+    "texto": "Precio del dólar: ¿cómo inició este miércoles 4 de mayo?",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 492,
+    "texto": "Emilio Romero no ha recibido propuesta para un periódico de \"Alianza Popular\"",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 493,
+    "texto": "La patronal guipuzcoana concede por ahora a Bildu \"el beneficio de la duda\"",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 494,
+    "texto": "Sovereign y Santander revisan su alianza para evitar el voto de los accionistas",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 495,
+    "texto": "Gilinski busca tercer miembro en Junta de Sura solicitando Asamblea Extraordinaria",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 496,
+    "texto": "El pacto por los Presupuestos avanza la alianza poselectoral de PP y Ciudadanos en 2019",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 497,
+    "texto": "Las leyes antinegocios",
+    "categoria": "innovación"
+  },
+  {
+    "id": 498,
+    "texto": "Las mejores estaciones meteorológicas para el hogar",
+    "categoria": "innovación"
+  },
+  {
+    "id": 499,
+    "texto": "Generali España vuelve a crear empleo tras la regulación",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 500,
+    "texto": "Tres pymes inspiradoras que hacen camino solidario al andar",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 501,
+    "texto": "Video",
+    "categoria": "gente"
+  },
+  {
+    "id": 502,
+    "texto": "Alma Financiera: fintech de microcrédito que hace alianzas con MiPymes en Colombia",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 503,
+    "texto": "Las empresa que más se destacaron por su rol social",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 504,
+    "texto": "BCC",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 505,
+    "texto": "Luis Suñén deja Alianza y se incorpora a Espasa Calpe",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 506,
+    "texto": "Salman Rushdie tiene ventilador y podría perder un ojo tras ser apuñalado en EE. UU.",
+    "categoria": "otros"
+  },
+  {
+    "id": 507,
+    "texto": "Solidez estructural y visión de trascendencia del Grupo Argos, fundamentos del gestor de inversiones en coyunturas",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 508,
+    "texto": "¿Menos crédito y más ahorro?, cómo enfrentan hoy los colombianos el alza de las tasas de interés",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 509,
+    "texto": "¿Por qué se le conocía a Darío Gómez como el ‘rey del despecho’?",
+    "categoria": "gente"
+  },
+  {
+    "id": 510,
+    "texto": "El país se enfrenta a una disminución de ingresos y más deuda por el crudo barato",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 511,
+    "texto": "El futuro de los más de $200 billones de créditos en periodo de gracia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 512,
+    "texto": "Siguen llegando migrantes a Nueva York y el alcalde abrió nuevos centros especiales para recibirlos; así lucen",
+    "categoria": "otros"
+  },
+  {
+    "id": 513,
+    "texto": "Casi un centenar de trabajadores vuelven a su puesto en Inespal",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 514,
+    "texto": "Un poco de Karl Lagerfeld es mucho",
+    "categoria": "innovación"
+  },
+  {
+    "id": 515,
+    "texto": "Cortes y heridas que no cicatrizan rápido, esta es la vitamina que podría hacer falta",
+    "categoria": "gente"
+  },
+  {
+    "id": 516,
+    "texto": "Aumento de pagos digitales por pandemia creó nuevas oportunidades económicas, según Banco Mundial",
+    "categoria": "innovación"
+  },
+  {
+    "id": 517,
+    "texto": "La confianza empresarial sube en el cuarto trimestre por las mejores expectativas",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 518,
+    "texto": "Los sindicatos pactan con Stellantis un ERTE de hasta 60 días por trabajador en la planta de Zaragoza",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 519,
+    "texto": "FMI lanza peor previsión para PIB de Colombia en 2020",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 520,
+    "texto": "María Pagés: “A los lugares cercanos se va a seguir yendo, pero a los lejanos… quién va a poder comprar los billetes”",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 521,
+    "texto": "5 claves para entender las criptomonedas: ¿qué son? ¿desde cuándo existen?",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 522,
+    "texto": "El ministro Kicillof aparece en una reunión con el mediador del litigio sobre la deuda – Publimetro Colombia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 523,
+    "texto": "'Cinco Días' refuerza sus ediciones digital e impresa",
+    "categoria": "innovación"
+  },
+  {
+    "id": 524,
+    "texto": "¿Qué comer para evitar cáncer de pulmón?",
+    "categoria": "gente"
+  },
+  {
+    "id": 525,
+    "texto": "Alianza Popular",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 526,
+    "texto": "Puente se desplomó cuando cortaron la cinta de inauguración",
+    "categoria": "otros"
+  },
+  {
+    "id": 527,
+    "texto": "Consejos prácticos para bajar el cortisol rápidamente",
+    "categoria": "gente"
+  },
+  {
+    "id": 528,
+    "texto": "“Más de 70.000 colombianos ya cuentan con la tarjeta verde débito Amazonía”",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 529,
+    "texto": "Voi capta 101 millones para expandir su servicio de micromovilidad y planea cotizar en 2022",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 530,
+    "texto": "Estos son los ganadores del Fondo de Innovación en Ciberseguridad | EL ESPECTADOR",
+    "categoria": "innovación"
+  },
+  {
+    "id": 531,
+    "texto": "'Tribuna' plantea regulación de empleo para 18 trabajadores",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 532,
+    "texto": "La Airef considera que Gobierno podría recaudar hasta 3.500 millones adicionales por la subida de los precios energéticos",
+    "categoria": "innovación"
+  },
+  {
+    "id": 533,
+    "texto": "Sanitas, SEAT, Pelayo, Too Good To Go, Idealista y otras marcas líderes compartirán en Digital Tech & Trends Summit 2021 las tendencias y claves de innovación como factor estratégico del crecimiento e",
+    "categoria": "innovación"
+  },
+  {
+    "id": 534,
+    "texto": "Go green recaudó $200 millones con a2censo de la Bolsa de Colombia",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 535,
+    "texto": "Imagen externa y economía",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 536,
+    "texto": "“Enterrar a cualquier enemigo invasor”, el polémico video publicitario del ejército chino",
+    "categoria": "otros"
+  },
+  {
+    "id": 537,
+    "texto": "Presidente de Grupo Argos: ofertas por Nutresa y Sura “han generado confusión a accionistas y el mercado”",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 538,
+    "texto": "Necesaria regulación sindical",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 539,
+    "texto": "La candidatura valenciana de Podemos registra la petición de grupo propio",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 540,
+    "texto": "Más de 23 millones de niños no recibieron las vacunas esenciales debido a la pandemia",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 541,
+    "texto": "Entumecimiento y hormigueo en las manos: estas pueden ser la causas",
+    "categoria": "gente"
+  },
+  {
+    "id": 542,
+    "texto": "Puratos, proveedor de productos para McDonald’s y Dunkin, tendrá canal propio",
+    "categoria": "innovación"
+  },
+  {
+    "id": 543,
+    "texto": "Incremento del 2% del salario mínimo es “razonable” para Carrasquilla",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 544,
+    "texto": "El actor Sebastián Vega revela que la mamá de su hijo no se lo ha dejado ver por un tiempo",
+    "categoria": "gente"
+  },
+  {
+    "id": 545,
+    "texto": "Martínez de Pisón recomienda sus libros para la feria",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 546,
+    "texto": "Esta es la película que Sandra Bullock se avergüenza de haber filmado",
+    "categoria": "gente"
+  },
+  {
+    "id": 547,
+    "texto": "Holanda será la sede de la alianza mundial de Telefónica Móviles",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 548,
+    "texto": "Turquía censura las versiones en turco de los medios internacionales ‘Voice of America’ y ‘Deutsche Welle’",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 549,
+    "texto": "Es cierto: El presidente Gustavo Petro quiere que se acabe el detestable impuesto del 4 x 1000. Aquí le contamos cómo sería",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 550,
+    "texto": "Los ERE afectaron a casi 300.000 personas hasta agosto, un 53% más",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 551,
+    "texto": "La inteligencia artificial choca con los directivos",
+    "categoria": "innovación"
+  },
+  {
+    "id": 552,
+    "texto": "El número de trabajadores afectados por EREs aumentó un 76% hasta marzo",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 553,
+    "texto": "Barranquilla ingresó al Consejo Mundial de Ciudades Energéticas",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 554,
+    "texto": "Los comunistas proponen romper con la tutela central y los privilegios a los alcaldes",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 555,
+    "texto": "Confianza del consumidor en Colombia cayó con fuerza y volvió al terreno negativo",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 556,
+    "texto": "¿Qué es 'Materia'?",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 557,
+    "texto": "¿Cómo consumir naranja para reducir los picos de glucosa?",
+    "categoria": "gente"
+  },
+  {
+    "id": 558,
+    "texto": "Gallego asegura que IAG sopesará otras alianzas si no prospera la compra de Air Europa",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 559,
+    "texto": "Huelga ilegal de los trabajadores del puerto de Bilbao",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 560,
+    "texto": "MinHacienda: Estabilidad fiscal podría no permitir expansiones en infraestructura o educación",
+    "categoria": "infraesctructura"
+  },
+  {
+    "id": 561,
+    "texto": "Tres patronales exigen anular las ayudas formativas de 2014",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 562,
+    "texto": "Dresser-Rand compra el 100% del grupo Guascor por 500 millones",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 563,
+    "texto": "Dos estrellas de la escalada en las grandes paredes remotas del planeta",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 564,
+    "texto": "Atención: escándalo de Centros Poblados y MinTic es de “impacto nacional”, según Contraloría",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 565,
+    "texto": "Corrupción, el arma principal de los traficantes de personas, según EE. UU.",
+    "categoria": "otros"
+  },
+  {
+    "id": 566,
+    "texto": "Hogares colombianos han gastado más de $ 600 billones en lo que va de 2021",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 567,
+    "texto": "Video: el impactante instante en el que un robot de ajedrez rompe el dedo de un niño de siete años",
+    "categoria": "otros"
+  },
+  {
+    "id": 568,
+    "texto": "‘Yo me llamo’: la fortuna que se lleva el ganador del ‘reality’ de televisión",
+    "categoria": "gente"
+  },
+  {
+    "id": 569,
+    "texto": "Cuándo responde la empresa por las meteduras de pata de sus trabajadores",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 570,
+    "texto": "La regulación de empleo que ultima Iberia afectará a unos 3.000 trabajadores",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 571,
+    "texto": "Fitch mejora pronóstico de PIB de Colombia para 2022; mide riesgos para bancos",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 572,
+    "texto": "Gobierno radicó proyecto de ley para modernizar el sistema de pagos e impulsar el desarrollo del mercado de capitales",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 573,
+    "texto": "Rusia digital",
+    "categoria": "innovación"
+  },
+  {
+    "id": 574,
+    "texto": "Poblenou: el paraíso barcelonés de los nómadas digitales",
+    "categoria": "innovación"
+  },
+  {
+    "id": 575,
+    "texto": "Viene en Colombia nuevo mecanismo de dispersión de subsidios bajo ‘open finance’",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 576,
+    "texto": "Nueva York: cómo enfrenta la ciudad más poblada de EE.UU. el éxodo de sus habitantes por el coronavirus",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 577,
+    "texto": "Escalando sueños: empresarios de la confección le apuestan a la competitividad – Publimetro Colombia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 578,
+    "texto": "Qué buena leche",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 579,
+    "texto": "EE UU ofrece hasta 10 millones de dólares por la identificación de cualquier ciberataque ruso contra infraestructuras críticas",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 580,
+    "texto": "Crudo cerró bajo máximos de cinco meses por preocupaciones sobre demanda",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 581,
+    "texto": "La basura protagoniza el Día del Medio Ambiente",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 582,
+    "texto": "Juntos, pero no revueltos | EL ESPECTADOR",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 583,
+    "texto": "Premercado | Dudas sobre vacuna de AstraZeneca impactan precios del petróleo",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 584,
+    "texto": "Greenpeace deposita 4.000 kilos de basura en el Ministerio de Medio Ambiente",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 585,
+    "texto": "El PSOE recuerda que también es libre para decidir sus alianzas",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 586,
+    "texto": "KPMG ayudará a Renfe a presentar proyectos a los fondos europeos",
+    "categoria": "innovación"
+  },
+  {
+    "id": 587,
+    "texto": "Antena 3 y Vía Digital anuncian una colaboración muy estrecha",
+    "categoria": "innovación"
+  },
+  {
+    "id": 588,
+    "texto": "Grecia comenzó a repartir leña entre sus habitantes por los altos precios de la energía",
+    "categoria": "otros"
+  },
+  {
+    "id": 589,
+    "texto": "Llega a Venezuela el resto de tripulantes de avión venezolano retenido en Argentina",
+    "categoria": "otros"
+  },
+  {
+    "id": 590,
+    "texto": "El fuego destruye más de 840 hectáreas de monte de altísimo valor ecológico",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 591,
+    "texto": "Estas son las nuevas medidas en Colombia para la industria aérea",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 592,
+    "texto": "Los superalimentos que mejoran la concentración y estimulan el cerebro",
+    "categoria": "gente"
+  },
+  {
+    "id": 593,
+    "texto": "Algunos líderes empresariales no se acostumbran a los retos",
+    "categoria": "innovación"
+  },
+  {
+    "id": 594,
+    "texto": "Mujeres serán protagonistas de Colombia Fintech en el 2022",
+    "categoria": "innovación"
+  },
+  {
+    "id": 595,
+    "texto": "Jugos naturales para bajar la presión arterial",
+    "categoria": "gente"
+  },
+  {
+    "id": 596,
+    "texto": "Cadenas competitivas",
+    "categoria": "innovación"
+  },
+  {
+    "id": 597,
+    "texto": "El Gobierno recurre ante el Constitucional que Galicia pueda regular las adopciones",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 598,
+    "texto": "La despectiva forma en la que Donald Trump se refería a la excanciller alemana Angela Merkel",
+    "categoria": "otros"
+  },
+  {
+    "id": 599,
+    "texto": "Semana decisiva para que Indra renueve su consejo y refuerce su actividad de defensa",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 600,
+    "texto": "¿Por qué los japoneses duermen en el piso?",
+    "categoria": "otros"
+  },
+  {
+    "id": 601,
+    "texto": "Inflación de Colombia en el mes de agosto fue de -0,01%",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 602,
+    "texto": "El Estado mantendrá relaciones de cooperación con las Iglesias",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 603,
+    "texto": "Valeriano Gómez anuncia una subida del paro en agosto quebrando cuatro meses de bajadas",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 604,
+    "texto": "Criptomonedas: la crisis de fe de la última religión inversora",
+    "categoria": "innovación"
+  },
+  {
+    "id": 605,
+    "texto": "El desencanto",
+    "categoria": "innovación"
+  },
+  {
+    "id": 606,
+    "texto": "Jessica Cediel reveló que fue lo último que habló con el médico que la inyectó",
+    "categoria": "gente"
+  },
+  {
+    "id": 607,
+    "texto": "Fitch eleva perspectiva de Avianca Holdings",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 608,
+    "texto": "Paloma Wool o cómo trasladar una firma puramente digital a las calles de Los Ángeles, Nueva York o París",
+    "categoria": "innovación"
+  },
+  {
+    "id": 609,
+    "texto": "Bruselas acepta la candidatura de Ucrania a la UE pero exige a Zelenski grandes reformas democráticas",
+    "categoria": "innovación"
+  },
+  {
+    "id": 610,
+    "texto": "Segundo pago de Familias en Acción en Colombia inicia el 5 de mayo",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 611,
+    "texto": "Aguilar acusa al PP de \"juego sucio\" en la crisis del pepino",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 612,
+    "texto": "El I Foro de Civilizaciones se cierra con 12 acuerdos y una inversión de 134 millones de euros",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 613,
+    "texto": "Platzi lanza programa de aceleración de startups 2022",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 614,
+    "texto": "Por 10 años se protegerá a compradores de vivienda nueva de fallas en estructura",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 615,
+    "texto": "Analdex, en alerta por regreso de la tabla de fletes",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 616,
+    "texto": "Primicia | Banco Agrario de Colombia lanza billetera digital y entrega expectativas de ganancias",
+    "categoria": "innovación"
+  },
+  {
+    "id": 617,
+    "texto": "Cadenas de suministro regionalizadas pero globales",
+    "categoria": "innovación"
+  },
+  {
+    "id": 618,
+    "texto": "Abante pedirá licencia para vender los seguros de Mapfre en su red",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 619,
+    "texto": "Dólar en Colombia abrió sin mayores cambios este lunes, ¿en cuánto se cotiza?",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 620,
+    "texto": "Así reaccionó Henry Cavill, de ‘Superman’, al ver a Shakira: quedó sorprendido por su belleza",
+    "categoria": "gente"
+  },
+  {
+    "id": 621,
+    "texto": "La política de medio ambiente de Chile",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 622,
+    "texto": "La Xunta autoriza batidas contra los lobos en Muras",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 623,
+    "texto": "Las propiedades quemagrasa de la semilla de aguacate",
+    "categoria": "gente"
+  },
+  {
+    "id": 624,
+    "texto": "La pérdida de importantes ciudades en las elecciones abre grietas en el partido de Erdogan",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 625,
+    "texto": "Canadá busca colombianos que quiera ir a trabajar y vivir en ese país – Publimetro Colombia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 626,
+    "texto": "¿Cuáles son los cinco peores alimentos si se sufre de artritis?",
+    "categoria": "gente"
+  },
+  {
+    "id": 627,
+    "texto": "Ingeteam buscará alianzas para crecer un 15 % en ventas en tres años",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 628,
+    "texto": "La guerra de Ucrania crea problemas, pero también una oportunidad para África -Presidente del BAfD",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 629,
+    "texto": "Sin cirugías: ¿cómo se veían Luisa W, Epa Colombia y Dani Duke antes de ser famosas?",
+    "categoria": "gente"
+  },
+  {
+    "id": 630,
+    "texto": "Bimbo Global Race 2022, la carrera contra el hambre en Colombia",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 631,
+    "texto": "MCI elige la fusión con WorldCom por 5,5 billones y deshace su alianza con BT",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 632,
+    "texto": "Si Estado y autonomías no pactan no habrá fondos europeos para las zonas incendiadas",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 633,
+    "texto": "Vodafone rechaza una oferta de 11.250 millones por su filial italiana de Iliad y Apax",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 634,
+    "texto": "Carmen Villalobos dice que dejó “atrás todo lo que duele” y vive “un día a la vez”",
+    "categoria": "gente"
+  },
+  {
+    "id": 635,
+    "texto": "Se acabaron las excusas para no ser digital",
+    "categoria": "innovación"
+  },
+  {
+    "id": 636,
+    "texto": "Bolsa de Colombia cerró 2020 con altibajos en medio de la crisis; Colcap cayó 13,5 %",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 637,
+    "texto": "Productividad y función empresarial",
+    "categoria": "innovación"
+  },
+  {
+    "id": 638,
+    "texto": "Andrés Cepeda anuncia su primer concierto en Caracas, Venezuela; esta es la fecha",
+    "categoria": "gente"
+  },
+  {
+    "id": 639,
+    "texto": "Servicios postales colombianos renuevan contrato con Lleida.net",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 640,
+    "texto": "Ingresos de Grupo Argos subieron a $11,9 billones al tercer trimestre",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 641,
+    "texto": "CiU, PNV e IU-IC apoyan una comisión que estudie la eutanasia",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 642,
+    "texto": "Subaru y seguros SBS lanzarán una póliza que cubre el 100% de los riesgos",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 643,
+    "texto": "Economía apercibe a la banca para que se comprometa a trabajar más en la inclusión de las personas mayores",
+    "categoria": "innovación"
+  },
+  {
+    "id": 644,
+    "texto": "Talibanes contra las mujeres",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 645,
+    "texto": "Pobreza y desempleo, el lastre social de Colombia | Pódcast | EL ESPECTADOR",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 646,
+    "texto": "Escasez de talento TI y ataques, entre desafíos de ciberseguridad para 2022",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 647,
+    "texto": "Powell recomienda a la oposición que frene su avance hacia Kabul",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 648,
+    "texto": "Polémico tatuaje: Ricky Montaner es criticado por tatuarse una parte del cuerpo de su esposa",
+    "categoria": "gente"
+  },
+  {
+    "id": 649,
+    "texto": "Medio Ambiente vendió la madera de tres incendios de Jaén por 3,5 millones",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 650,
+    "texto": "Confianza del consumidor se recupera, pero continúa negativa",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 651,
+    "texto": "Colombia perdió cuatro años de crecimiento económico en 2020",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 652,
+    "texto": "Yina Calderón impresiona en las redes sociales llorando angustiada: dice que pensó que un hombre la iba a matar",
+    "categoria": "gente"
+  },
+  {
+    "id": 653,
+    "texto": "La regulación del alquiler agrieta al Govern en plena campaña electoral",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 654,
+    "texto": "SuperGIROS nombra nuevo gerente general",
+    "categoria": "innovación"
+  },
+  {
+    "id": 655,
+    "texto": "Medio Ambiente investiga una tala abusiva de robles y encinas en Cazorla",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 656,
+    "texto": "Lenovo asegura que 2023 será el año de Motorola en España",
+    "categoria": "innovación"
+  },
+  {
+    "id": 657,
+    "texto": "Gobierno anunció recursos para emprendimientos de líderes sociales y defensores de derechos",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 658,
+    "texto": "Fagor Ederlan logra financiación de 27 millones del BEI",
+    "categoria": "innovación"
+  },
+  {
+    "id": 659,
+    "texto": "Entrevista | Este es el panorama para los insumos del agro en Colombia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 660,
+    "texto": "Petróleo se dispara más de un 5 % ante posible veto de EE. UU. al crudo de Rusia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 661,
+    "texto": "Brasil no aguanta más",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 662,
+    "texto": "Disturbios en Chile: miles de personas ingresaron a la fuerza a conciertos de Daddy Yankee en Santiago",
+    "categoria": "otros"
+  },
+  {
+    "id": 663,
+    "texto": "Códigos éticos empresariales: ¿'postureo' o realidad?",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 664,
+    "texto": "Activistas climáticos lanzan puré de patata a un cuadro de Monet en Alemania",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 665,
+    "texto": "El miedo a nuevos escándalos contables debilita la deuda empresarial europea",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 666,
+    "texto": "Cómo apostar por la sostenibilidad desde las urbes",
+    "categoria": "innovación"
+  },
+  {
+    "id": 667,
+    "texto": "Noticias positivas de Nequi, CocaCola Femsa y Scott",
+    "categoria": "innovación"
+  },
+  {
+    "id": 668,
+    "texto": "SuperGIROS otorgaría más de 2.500 viviendas a mujeres cabeza de hogar en Colombia",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 669,
+    "texto": "“Los precios de los aceites han venido incrementando”, asegura Fedepalma debido a “la guerra entre Rusia y Ucrania”",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 670,
+    "texto": "Leche Pascual busca alianzas dentro y fuera de España",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 671,
+    "texto": "Premium | Colombia tiene ministro de Hacienda encargado",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 672,
+    "texto": "Licuado para limpiar el colon de manera natural: así se prepara",
+    "categoria": "gente"
+  },
+  {
+    "id": 673,
+    "texto": "BBVA, Sabadell y Santander, bancos menos criticados por los internautas",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 674,
+    "texto": "Banco de la República ganó 4,7% más en 2020, y sus utilidades llegaron a casi $7,5 billones",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 675,
+    "texto": "Las tres tendencias de transformación digital que se verán en Latinoamérica en 2021",
+    "categoria": "innovación"
+  },
+  {
+    "id": 676,
+    "texto": "La Reina critica los excesos de desarrollo y subdesarrollo en el II Congreso Nacional de Medio Ambiente",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 677,
+    "texto": "La confianza empresarial japonesa registra el peor nivel trimestral de su historia",
+    "categoria": "innovación"
+  },
+  {
+    "id": 678,
+    "texto": "Trabajo deniega el expediente de regulación de empleo de Galerías",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 679,
+    "texto": "Una alianza española para combatir la pobreza en el mundo",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 680,
+    "texto": "Alianza de lujo entre Frank Lacy y Abdu Salim",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 681,
+    "texto": "Empresas con propósito verdadero",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 682,
+    "texto": "Claves para mejorar el score crediticio de las mipymes en Colombia",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 683,
+    "texto": "El Gobierno estima que las rentas empresariales crecerá en este año el 15,5%, el triple que el coste salarial",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 684,
+    "texto": "Las 10 ideas de la coyuntura económica, según el Gobierno",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 685,
+    "texto": "Cuidar al cliente para dar valor al accionista",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 686,
+    "texto": "Almunia avisa de que la CE intervendrá ante los abusos contra la protección de datos",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 687,
+    "texto": "Urgente: FED sube su tasa de interés de referencia en medio punto",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 688,
+    "texto": "El Ibex firma su mejor racha desde mayo de 2020 con el impulso del IPC de EE UU",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 689,
+    "texto": "El Estado tardó una media de 47,5 días en pagar a los proveedores en 2012",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 690,
+    "texto": "Frutos secos: así se pueden consumir para bajar de peso",
+    "categoria": "gente"
+  },
+  {
+    "id": 691,
+    "texto": "Inteligencia artificial, igualdad real",
+    "categoria": "innovación"
+  },
+  {
+    "id": 692,
+    "texto": "Infusiones que ayudan a dormir mejor",
+    "categoria": "gente"
+  },
+  {
+    "id": 693,
+    "texto": "Sí se puede: tres formas de emprender",
+    "categoria": "innovación"
+  },
+  {
+    "id": 694,
+    "texto": "El Ministerio de Medio Ambiente quiere convertir la sierra en un parque nacional",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 695,
+    "texto": "El Barcelona convierte en inmortal a Cruyff mediante una obra de arte digital inspirada en un gol mítico",
+    "categoria": "innovación"
+  },
+  {
+    "id": 696,
+    "texto": "El ingrediente casero para eliminar callos y hongos en las uñas de los pies",
+    "categoria": "gente"
+  },
+  {
+    "id": 697,
+    "texto": "Meghan Markle solicitó una reunión privada con el rey Carlos III, según prensa británica",
+    "categoria": "otros"
+  },
+  {
+    "id": 698,
+    "texto": "Cómo limpiar el colon y eliminar las toxinas de manera natural",
+    "categoria": "gente"
+  },
+  {
+    "id": 699,
+    "texto": "Departamento de Antioquia no asumirá costos de condena a Ingenio Vegachí por $1.800 millones",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 700,
+    "texto": "El FMI desbloquea 1.390 millones de dólares dentro del programa para Ucrania – Publimetro Colombia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 701,
+    "texto": "Alianzas empresariales potencian reforestación en Colombia",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 702,
+    "texto": "¡Evítelos! Los errores más comunes al aprender otro idioma – Publimetro Colombia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 703,
+    "texto": "EPM insistirá en enajenación en Tigo-UNE, pero no descarta alternativas jurídicas",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 704,
+    "texto": "Imperialismo, medio ambiente y matemáticas: todas las imágenes del mundo están en Paris Photo",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 705,
+    "texto": "“Todas las actividades en L’Oréal van a operar dentro de los límites del planeta”",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 706,
+    "texto": "La plataforma iFood empezará a operar en La Guajira y Casanare",
+    "categoria": "innovación"
+  },
+  {
+    "id": 707,
+    "texto": "Moody’s vuelve a rebajar calificaciones de petrolera mexicana Pemex",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 708,
+    "texto": "Las encuestas siguen bajo la lupa de los brasileños a un par de semanas de la segunda vuelta",
+    "categoria": "otros"
+  },
+  {
+    "id": 709,
+    "texto": "YO tampoco fui a Copenhague",
+    "categoria": "innovación"
+  },
+  {
+    "id": 710,
+    "texto": "Fitch empeora estimación PIB de Colombia en 2020 y ve afectación en bancos",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 711,
+    "texto": "El alimento que mejora la visión y combate el estreñimiento",
+    "categoria": "gente"
+  },
+  {
+    "id": 712,
+    "texto": "La fuerza del euro merma la confianza empresarial alemana",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 713,
+    "texto": "“Muy guapo, por cierto”: Lina Tejeiro reveló la relación que tiene con James Rodríguez",
+    "categoria": "gente"
+  },
+  {
+    "id": 714,
+    "texto": "Lo que revelarían las manos enrojecidas e hinchadas de Carlos III sobre su estado de salud",
+    "categoria": "otros"
+  },
+  {
+    "id": 715,
+    "texto": "Cementos Argos suministrará concreto para nueva planta de Coca Cola en Texas",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 716,
+    "texto": "El control de precios de las pruebas de antígenos: una medida que casi todos consideran que llega tarde",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 717,
+    "texto": "Meta de déficit fiscal de 2021 se reduce a 7,6 % del PIB por el mayor crecimiento económico en al menos un siglo",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 718,
+    "texto": "El fin de la resistencia al cambio",
+    "categoria": "innovación"
+  },
+  {
+    "id": 719,
+    "texto": "Lo que se sabe del nuevo mineral que China encontró en la Luna",
+    "categoria": "otros"
+  },
+  {
+    "id": 720,
+    "texto": "Hay más de 100 vacantes para colombianos en Canadá – Publimetro Colombia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 721,
+    "texto": "El hijo del dictador Marcos y la hija de Duterte ganan las elecciones en Filipinas",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 722,
+    "texto": "Vientos independentistas agitan las aguas de Taiwán",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 723,
+    "texto": "Banco de España.",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 724,
+    "texto": "Tras llegada del dólar a $ 5.000, Miguel Uribe advierte que reforma tributaria profundiza la desconfianza en el mercado colombiano",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 725,
+    "texto": "Aznar asegura que el Gobierno no defiende 'las ambiciones empresariales de nadie'",
+    "categoria": "innovación"
+  },
+  {
+    "id": 726,
+    "texto": "Segura acusa de \"catalizador\" de la crisis a las agencias de calificación",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 727,
+    "texto": "Noticias positivas de Carrera de la Mujer, Home Capital, Barranquilla y Falabella",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 728,
+    "texto": "La alianza que busca revolucionar el modelo de entretenimiento en Colombia",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 729,
+    "texto": "Nuevo programa de aceleración para startups sostenibles",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 730,
+    "texto": "Kantar: 56% de los hogares colombianos compran marcas más económicas en canasta familiar",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 731,
+    "texto": "Medio Ambiente fija en 15.000 hectáreas la extensión del parque natural de Peñalara",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 732,
+    "texto": "En Colombia, 489.000 personas ingresaron a pobreza multidimensional en 2020: suman 9,04 millones",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 733,
+    "texto": "La Carlos III funde Derecho y Empresariales",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 734,
+    "texto": "En una semana, dólar en Colombia aumentó $120; tasas de TES, a la baja",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 735,
+    "texto": "Té de jengibre con hinojo: estos son los beneficios que tiene su consumo",
+    "categoria": "gente"
+  },
+  {
+    "id": 736,
+    "texto": "La Asociación de la Prensa pide la regulación del secreto profesional",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 737,
+    "texto": "Si no es reelegido, Bolsonaro se retiraría de la política",
+    "categoria": "otros"
+  },
+  {
+    "id": 738,
+    "texto": "Cumbre empresarial",
+    "categoria": "innovación"
+  },
+  {
+    "id": 739,
+    "texto": "KPMG ficha al ex director de energía eléctrica de la CNE",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 740,
+    "texto": "El mundo se despide de la “catastrófica” gasolina con plomo un siglo después de su invención",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 741,
+    "texto": "Europa se enfrenta en la Alianza al intento de EEUU de resucitar la \"guerra de las galaxias\"",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 742,
+    "texto": "En Colombia se inauguró el primer Centro de programas para la Obesidad",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 743,
+    "texto": "Berlusconi ve muy conveniente una posible alianza entre Alitalia y Lufthansa",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 744,
+    "texto": "La presentadora Milena López responde a quienes la critican por no tener hijos",
+    "categoria": "gente"
+  },
+  {
+    "id": 745,
+    "texto": "Subsidio para acueductos rurales en Colombia se extiende hasta junio",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 746,
+    "texto": "La confianza empresarial alemana, en máximos de los últimos quince años",
+    "categoria": "innovación"
+  },
+  {
+    "id": 747,
+    "texto": "Lo último",
+    "categoria": "otros"
+  },
+  {
+    "id": 748,
+    "texto": "Las empresas con mujeres directivas tienen mayores beneficios, según la OIT",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 749,
+    "texto": "¡Tome nota! Microsoft presentará este mes la actualización más grande de su sistema operativo Windows",
+    "categoria": "innovación"
+  },
+  {
+    "id": 750,
+    "texto": "UGT demanda al Gobierno ante Europa por el bajo coste de los despidos en España",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 751,
+    "texto": "El presidente del ICO sustituirá a Magdalena Álvarez a la cabeza del BEI",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 752,
+    "texto": "Pasaia admite que no habrá puerto sin el visto bueno de Medio Ambiente",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 753,
+    "texto": "Óscar Iván Zuluaga apoyará oficialmente la candidatura de Duque | EL ESPECTADOR",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 754,
+    "texto": "Los desafíos de la educación",
+    "categoria": "innovación"
+  },
+  {
+    "id": 755,
+    "texto": "Sacyr demandará al Invías por supuestos sobrecostos en Puente Pumarejo de Barranquilla",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 756,
+    "texto": "Se salió todo de control: tildan de satánica a Andrea Valdiri por disfraz de Halloween",
+    "categoria": "gente"
+  },
+  {
+    "id": 757,
+    "texto": "Telefónica prepara un nuevo plan de bajas voluntarias para 3.000 empleados",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 758,
+    "texto": "Unión Europea lleva a Hungría a tribunales europeos por ley LGBTI",
+    "categoria": "otros"
+  },
+  {
+    "id": 759,
+    "texto": "Fitch a Colombia: será difícil incrementar gastos sociales con urgencia de ajuste fiscal",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 760,
+    "texto": "Faltan $12,1 billones en 2023 para cubrir déficit por subsidio a la gasolina en Colombia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 761,
+    "texto": "Gobierno quiere duplicar las familias con compensación del IVA",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 762,
+    "texto": "Las mipyme y el ALCA",
+    "categoria": "innovación"
+  },
+  {
+    "id": 763,
+    "texto": "En una semana, peso en Colombia recuperó $109 frente al dólar; tasas de TES, mixtas",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 764,
+    "texto": "La CNMC sí aprueba la alianza de compras de Dia y Eroski",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 765,
+    "texto": "Una leve mejora del clima empresarial en Alemania dispara las bolsas europeas",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 766,
+    "texto": "Anbor Consulting firma dos alianzas para crecer en el extranjero",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 767,
+    "texto": "Solicitudes de subsidio por desempleo crecieron a máximos de agosto en EE. UU.",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 768,
+    "texto": "La Agencia Tributaria y la excelencia",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 769,
+    "texto": "Ecopetrol abrió vacantes para ofrecer nuevos empleos en Colombia",
+    "categoria": "innovación"
+  },
+  {
+    "id": 770,
+    "texto": "Cemex Latam Holdings abre temporada de resultados empresariales 2021 en Colombia: conozca su balance",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 771,
+    "texto": "Los ERTE estructurales se financiarán con un fondo que pagarán los trabajadores, las empresas y la Administración",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 772,
+    "texto": "Antonio Scurati: “Putin no sigue una lógica política, sino criminal”",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 773,
+    "texto": "Las ideas de Manuel Ramírez siguen vivas en Econometría",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 774,
+    "texto": "“Estamos en un mundo de nacionalismos mal entendidos y tenemos que defender nuestras exportaciones”",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 775,
+    "texto": "La Generalitat pide prudencia “porque riesgo cero no existe” tras las siete muertes en los ‘bous al carrer’",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 776,
+    "texto": "Así ven afuera al posible equipo y a las políticas económicas de Petro y Hernández",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 777,
+    "texto": "Quintana vincula sus alianzas a las de PNV y CiU",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 778,
+    "texto": "Alianza Popular estudia la situación de las cámaras agrarias",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 779,
+    "texto": "Occidente impone primeras sanciones a Rusia; temen invasión a Ucrania",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 780,
+    "texto": "Desde 2001, han desaparecido 23 comisionistas de Bolsa del mercado colombiano",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 781,
+    "texto": "El nuevo negocio de los Santo Domingo",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 782,
+    "texto": "Sobre la dificultad de pensar bien",
+    "categoria": "innovación"
+  },
+  {
+    "id": 783,
+    "texto": "Unai Sordo: “Las empresas tienen que pagar más y dejar de quejarse”",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 784,
+    "texto": "Los desafíos de las juntas directivas en Colombia",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 785,
+    "texto": "Bogotá planea crear 300.000 empleos y apoyar 60.000 empresas en la reactivación",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 786,
+    "texto": "Estratos medios y altos creen que serán los más golpeados con la tributaria (Colombia)",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 787,
+    "texto": "Un nuevo golpe a la reputación de la turística Túnez",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 788,
+    "texto": "Solo la extinción de incendios se salva del drástico recorte en Medio Ambiente",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 789,
+    "texto": "Medio Ambiente prohíbe un gran complejo de ocio en Villaviciosa",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 790,
+    "texto": "El presidente de Telefónica Digital compra 27.750 acciones de la operadora",
+    "categoria": "innovación"
+  },
+  {
+    "id": 791,
+    "texto": "Confianza del consumidor en Colombia desmejoró levemente en mayo",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 792,
+    "texto": "Miley Cyrus tuvo que suspender su show por unos minutos debido a la altura de Bogotá",
+    "categoria": "gente"
+  },
+  {
+    "id": 793,
+    "texto": "Rota llevará ante el juez a Medio Ambiente por los cortes en Costa Ballena",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 794,
+    "texto": "Las consecuencias de optimizar recursos   | EL ESPECTADOR",
+    "categoria": "innovación"
+  },
+  {
+    "id": 795,
+    "texto": "Justicia excluye de la ley la unión no matrimonial",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 796,
+    "texto": "Los socialistas condicionan una alianza con el PNV a que rompa con el Acuerdo de Lizarra",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 797,
+    "texto": "Puig mantendrá la alianza con la líder andaluza de cara al congreso del PSOE",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 798,
+    "texto": "Anif: el salario mínimo no puede subir más del 6% en 2016 – Publimetro Colombia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 799,
+    "texto": "El Ministerio del Interior quiere controlar las actividades de carácter pornogáfico por real decreto",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 800,
+    "texto": "La tecnología que permite conocer datos científicos sobre el sueño",
+    "categoria": "innovación"
+  },
+  {
+    "id": 801,
+    "texto": "El alimento que disminuye el cansancio y mejora la concentración",
+    "categoria": "gente"
+  },
+  {
+    "id": 802,
+    "texto": "Después de una fuerte disparada en la apertura, el dólar volvió a cerrar sobre los $4.500",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 803,
+    "texto": "Empresas en Colombia podrán pagar regalías con obras en donde operen",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 804,
+    "texto": "EE UU llama a reinventar la OTAN",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 805,
+    "texto": "El Atlético ralentiza su transformación",
+    "categoria": "innovación"
+  },
+  {
+    "id": 806,
+    "texto": "Falleció soldado que custodió ataúd de la reina Isabel II",
+    "categoria": "otros"
+  },
+  {
+    "id": 807,
+    "texto": "Mineros reporta accidente fatal en operación aluvial en Antioquia",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 808,
+    "texto": "CMS Albiñana & Suárez de Lezo nombra tres nuevos socios de mercantil",
+    "categoria": "innovación"
+  },
+  {
+    "id": 809,
+    "texto": "Telefónica firma una gran alianza en su apuesta en redes 5G alternativas a Huawei y los grandes fabricantes",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 810,
+    "texto": "Una propuesta para codificar toda la regulación jurídico-administrativa",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 811,
+    "texto": "Open Innovation & Investor Summit Colombia: así puede participar",
+    "categoria": "infraesctructura"
+  },
+  {
+    "id": 812,
+    "texto": "Y las truchas encontraron a su media naranja",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 813,
+    "texto": "“Este es el resultado de la incertidumbre”: Miguel Uribe se despachó por la disparada del dólar",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 814,
+    "texto": "Gortázar (CaixaBank) reconoce que el sector ha cometido errores y pide abordar la mala reputación",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 815,
+    "texto": "Precios al consumidor en México subieron 4,05 % interanual en agosto",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 816,
+    "texto": "Sanciones penales para los que la atenten contra el medio ambiente",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 817,
+    "texto": "Insólito: hombre da positivo a la vez en VIH, coronavirus y viruela del mono",
+    "categoria": "otros"
+  },
+  {
+    "id": 818,
+    "texto": "Merkel considera prioritaria la regulación de los mercados en la cumbre G20",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 819,
+    "texto": "Tabacalera analiza hoy en Madrid el plan de regulación de empleo",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 820,
+    "texto": "Colombia ampliaría cuarentena por Covid-19",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 821,
+    "texto": "Colombia firmará dos contratos más de pilotos de fracking en las próximas semanas",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 822,
+    "texto": "Tras un mes, dólar en Colombia vuelve al margen de los $3.600; tasas de TES a la baja",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 823,
+    "texto": "China enviará a Rusia tropas militares para maniobras conjuntas",
+    "categoria": "otros"
+  },
+  {
+    "id": 824,
+    "texto": "Tecnología, lo que viene",
+    "categoria": "innovación"
+  },
+  {
+    "id": 825,
+    "texto": "¿Una ‘nueva’ ciudad global?",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 826,
+    "texto": "Demanda de crédito en Colombia se recuperó a cierre de 2020",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 827,
+    "texto": "Las fintech animan a las alianzas con la banca ante la competencia europea que se avecina",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 828,
+    "texto": "¿Cómo le va al campo colombiano en el cierre de la brecha de pobreza?",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 829,
+    "texto": "Dólar hoy en Colombia, 25 de septiembre: precio de compra y venta en casas de cambio",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 830,
+    "texto": "Granja solar del Valle del Cauca genera tanta energía como el consumo de 236 hogares",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 831,
+    "texto": "Un estudio reveló qué pasa después de la muerte en el cerebro",
+    "categoria": "gente"
+  },
+  {
+    "id": 832,
+    "texto": "Colombia sigue avanzando en inclusión financiera, pero es desigual",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 833,
+    "texto": "Deficiencia de vitamina B6 en el organismo: estos son los síntomas",
+    "categoria": "gente"
+  },
+  {
+    "id": 834,
+    "texto": "Nadal gana revoluciones hacia los octavos",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 835,
+    "texto": "Borrell: “Tememos que Putin se anexione las partes ocupadas de Ucrania”",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 836,
+    "texto": "Juan Servando Branca: Nuevo coordinador de la Alianza Empresarial en SLP",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 837,
+    "texto": "Medio Ambiente rechaza el parque eólico de Ordunte por sus impactos \"irreversibles\"",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 838,
+    "texto": "300 personas participan en una jornada sobre los desafíos de la innovación",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 839,
+    "texto": "Fitch calificó en BB+ propuesta de emisión de deuda externa de Ecopetrol",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 840,
+    "texto": "Una fiscalidad que no merme la competitividad de las empresas",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 841,
+    "texto": "¿A cuánto llegó la inflación de Alemania, la más alta desde 1981?",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 842,
+    "texto": "Los siete gigantes de internet pierden un cuarto de billón de euros tras la crisis de Facebook",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 843,
+    "texto": "“La casa es tiempo para la familia”, profesora que se hizo viral con su reflexión",
+    "categoria": "gente"
+  },
+  {
+    "id": 844,
+    "texto": "El Gobierno quiere terminar su mandato con el desempleo en un dígito, ¿cómo lo hará?",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 845,
+    "texto": "Esteban Piedrahíta: “Si las empresas crecen, crecemos todos”",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 846,
+    "texto": "Corficolombiana: economía crecerá 5,3 % en 2021; no se perderá grado de inversión",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 847,
+    "texto": "Rappi va camino a convertirse en una SuperApp; anuncia alianzas con Smart Taxi y Arauco",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 848,
+    "texto": "¿La FED cambia su perspectiva de recesión económica en EE. UU.?",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 849,
+    "texto": "Hombre fue incapacitado por dos días y agregó un uno para no trabajar durante 21",
+    "categoria": "otros"
+  },
+  {
+    "id": 850,
+    "texto": "Shell recortará hasta 9.000 empleos para agilizar su estructura empresarial",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 851,
+    "texto": "Nace Econexia en Colombia para la reactivación de pymes y recuperación económica",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 852,
+    "texto": "Huelga en el diario 'Ya' por el expediente de regulación de empleo",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 853,
+    "texto": "Podemos descarta negociar con Errejón para reconducir la crisis",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 854,
+    "texto": "Elecciones en EE.UU. llevan al dólar en Colombia abajo de los $3.800",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 855,
+    "texto": "El remedio casero para eliminar las arrugas y la flacidez: ¿cómo prepararlo?",
+    "categoria": "gente"
+  },
+  {
+    "id": 856,
+    "texto": "La respuesta de la política fiscal a la crisis",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 857,
+    "texto": "Rusia acaba de prohibir la entrada de estos famosos de Hollywood; hay un ganador del premio Oscar",
+    "categoria": "otros"
+  },
+  {
+    "id": 858,
+    "texto": "Orange Bank nombra CEO en España a Borja Sola ante su nueva etapa de crecimiento",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 859,
+    "texto": "Kodak demanda a Sony y la acusa de usurpar sus patentes de fotografía digital",
+    "categoria": "innovación"
+  },
+  {
+    "id": 860,
+    "texto": "DVD, EL NUEVO CD",
+    "categoria": "innovación"
+  },
+  {
+    "id": 861,
+    "texto": "Bancolombia nombra a Álvaro Carmona como nuevo vicepresidente de Tecnología",
+    "categoria": "innovación"
+  },
+  {
+    "id": 862,
+    "texto": "Creación de empresas en Bogotá se podrá realizar en cuatro horas",
+    "categoria": "innovación"
+  },
+  {
+    "id": 863,
+    "texto": "Ventas en segundo día sin IVA podrían aumentar 75 % con chatbot",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 864,
+    "texto": "El nuevo primer ministro británico será anunciado en septiembre",
+    "categoria": "otros"
+  },
+  {
+    "id": 865,
+    "texto": "Melina Ramírez aclara rumores sobre su supuesto nuevo embarazo",
+    "categoria": "gente"
+  },
+  {
+    "id": 866,
+    "texto": "Adiós a las tradicionales cajas de cartón de Johnnie Walker Black",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 867,
+    "texto": "Renault fabricará el nuevo Nissan Micra en Francia",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 868,
+    "texto": "Cartagena repitió como sede del encuentro portuario más importante de América Latina",
+    "categoria": "innovación"
+  },
+  {
+    "id": 869,
+    "texto": "Los socios de Unisource exigen a Telefónica que defina su política de alianzas internacionales",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 870,
+    "texto": "¿Su empresa ayuda al medio ambiente? Podría tener estos beneficios tributarios",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 871,
+    "texto": "La policía interviene la televisión local de Marinaleda por piratear la señal de Digital +",
+    "categoria": "innovación"
+  },
+  {
+    "id": 872,
+    "texto": "Habrá proyecto de ley para modernización de entidades deportivas",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 873,
+    "texto": "Lo último: el soplón de Uber cuenta las razones de su filtración, ¿por qué lo hizo?",
+    "categoria": "otros"
+  },
+  {
+    "id": 874,
+    "texto": "Té: ¿cuántas tazas hay que beber para mejorar la salud reproductiva masculina?",
+    "categoria": "gente"
+  },
+  {
+    "id": 875,
+    "texto": "Obesidad en humanos",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 876,
+    "texto": "Influencer Daniel Habif y su esposa fueron víctimas de ataque violento, intolerante y xenófobo en Londres",
+    "categoria": "gente"
+  },
+  {
+    "id": 877,
+    "texto": "Alemania debate que la industria de productos desechables contribuya a limpiar las ciudades",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 878,
+    "texto": "Fuest: “Necesitamos un equilibrio entre flexibilidad fiscal y disciplina financiera”",
+    "categoria": "innovación"
+  },
+  {
+    "id": 879,
+    "texto": "Vacaciones de fin de año: así subiría el costo de los hoteles con la tributaria de Petro; haga cuentas",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 880,
+    "texto": "Playas de Atlántico recibirán visitantes a partir del 18 de septiembre",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 881,
+    "texto": "Colombia ya tiene Conpes para la inclusión y educación financiera",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 882,
+    "texto": "Deuda externa de Colombia, cerca de máximos en noviembre de 2020",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 883,
+    "texto": "Los trabajadores afectados por un ERE hasta julio triplican a los de todo 2008",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 884,
+    "texto": "Bad Bunny causó conmoción en el escenario: besó a dos bailarines en la boca y la polémica se encendió de inmediato",
+    "categoria": "gente"
+  },
+  {
+    "id": 885,
+    "texto": "Una treintena de comunidades de la Amazonia peruana, en emergencia por derrames de petróleo",
+    "categoria": "innovación"
+  },
+  {
+    "id": 886,
+    "texto": "Juan Valdez busca empoderar a empresarias del campo con “Mujeres Cafeteras”",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 887,
+    "texto": "Medellín le apuesta a la innovación, la tecnología y el emprendimiento: así funcionan los Centros del Valle del Software",
+    "categoria": "innovación"
+  },
+  {
+    "id": 888,
+    "texto": "Rabat, decidido a jugar a fondo la baza de su alianza con Estados Unidos",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 889,
+    "texto": "Ecologistas denuncia a la ministra de Medio Ambiente",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 890,
+    "texto": "Aprueban beneficios para privados que inviertan en compra de vacunas contra Covid en Colombia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 891,
+    "texto": "Video",
+    "categoria": "otros"
+  },
+  {
+    "id": 892,
+    "texto": "Avianca abrirá cinco nuevas rutas entre varias ciudades colombianas",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 893,
+    "texto": "Presidente Duque: recuperar 3,5 millones de empleos en Colombia motiva, pero todavía falta",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 894,
+    "texto": "La ONU pide a las partes en conflicto en Libia que cesen los combates en los puertos petroleros – Publimetro Colombia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 895,
+    "texto": "Las mejores mantas eléctricas",
+    "categoria": "innovación"
+  },
+  {
+    "id": 896,
+    "texto": "Italia tiene poder reforzado hasta final de año para vetar a ACS y sus socios en Atlantia",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 897,
+    "texto": "Si tienes una cuenta gratuita de la vieja ‘G Suite’, Google te obligará a pagar: ¿cuándo?",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 898,
+    "texto": "Empresas de EE.UU. apoyarán emprendedores en Colombia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 899,
+    "texto": "La patronal logística advierte de que algunas empresas han detenido su flota en España por el precio del gas",
+    "categoria": "innovación"
+  },
+  {
+    "id": 900,
+    "texto": "Nace un proyecto para que abogados en formación puedan acceder a juicios online",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 901,
+    "texto": "Gallardón plantea una alianza con Barcelona para superar la \"parálisis política\" española",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 902,
+    "texto": "Todo lo que debe saber sobre el desfile de las celebridades en la Met Gala 2022",
+    "categoria": "gente"
+  },
+  {
+    "id": 903,
+    "texto": "El PNV pide al Gobierno otros 290 millones de euros en sus enmiendas a los Presupuestos",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 904,
+    "texto": "Comenzó Bi-ON 2022: Congreso Nacional de Energía Inteligente en Cali",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 905,
+    "texto": "Por qué el algodón puede producir resfriados y el lino pica: cuáles son realmente los mejores tejidos contra el calor",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 906,
+    "texto": "Las mejores empresas de España en materia de sostenibilidad ESG",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 907,
+    "texto": "Toallas higiénicas gratis: este medio de transporte las ofrecerá tal como ocurre en Japón y Corea del Sur",
+    "categoria": "otros"
+  },
+  {
+    "id": 908,
+    "texto": "Llamamiento para negociar un marco de relaciones laborales",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 909,
+    "texto": "Trabajo revisará todas las pensiones de invalidez",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 910,
+    "texto": "Medio Ambiente culpa a los barcos de la basura flotante del norte",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 911,
+    "texto": "Precio de gas natural se disparó más de un 60 % tras ataque de Rusia a Ucrania",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 912,
+    "texto": "Adiós a las botellas de agua a un euro en el aeropuerto: las tiendas podrán volver a disparar los precios",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 913,
+    "texto": "La Alianza chií elige a un nuevo candidato para dirigir Irak",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 914,
+    "texto": "Cómo avanza Tigo en la transformación digital",
+    "categoria": "innovación"
+  },
+  {
+    "id": 915,
+    "texto": "“Una desproporcionada alza de impuestos afectará a todos los colombianos”: AmCham Colombia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 916,
+    "texto": "Las universidades de Granada y Sevilla están entre las 10 mejores de España en investigación",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 917,
+    "texto": "Zapatero anuncia una revisión del Plan Energético coincidiendo con la entrada en vigor de Kioto",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 918,
+    "texto": "Esta es la causa por la cual se generan las arrugas verticales en el escote",
+    "categoria": "gente"
+  },
+  {
+    "id": 919,
+    "texto": "MinInterior de Ecuador dice que la identificación de los presos asesinados “llevará días”",
+    "categoria": "otros"
+  },
+  {
+    "id": 920,
+    "texto": "Homs ve \"cada vez más inevitable\" un entendimiento entre CiU y ERC",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 921,
+    "texto": "Recursos humanos debe ganarse el apellido digital",
+    "categoria": "innovación"
+  },
+  {
+    "id": 922,
+    "texto": "Confirmado: Renunció Sandra Forero, presidenta de Camacol de Colombia",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 923,
+    "texto": "Vía Digital debe informar de que su descodificador no es compatible",
+    "categoria": "innovación"
+  },
+  {
+    "id": 924,
+    "texto": "Presidente Duque reiteró a las calificadoras de riesgo el pedido de no evaluar a Colombia con criterio prepandémico",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 925,
+    "texto": "Retrasos en proyectos de infraestructura energética subirán costos y restricciones en mediano plazo",
+    "categoria": "infraesctructura"
+  },
+  {
+    "id": 926,
+    "texto": "España se está desertizando a un ritmo acelerado, según un informe de la OCDE sobre medio ambiente",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 927,
+    "texto": "Avianca Holdings nombra al mexicano Manuel Ambriz como nuevo Chief Commercial Officer",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 928,
+    "texto": "Inversión extranjera en Colombia creció 36,3 % a marzo de 2022",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 929,
+    "texto": "Agua de perejil para reducir el colesterol elevado: así se prepara",
+    "categoria": "gente"
+  },
+  {
+    "id": 930,
+    "texto": "Salud en la piscina: efectos del cloro y por qué es necesaria una ducha previa (y no orinar dentro)",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 931,
+    "texto": "Laetitia confeccionará prendas por demanda para ser una marca más sostenibles",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 932,
+    "texto": "Atento: usted sí puede entrar a Estados Unidos sin visa. Solo tiene que tener pasaporte de uno de estos otros países",
+    "categoria": "otros"
+  },
+  {
+    "id": 933,
+    "texto": "Consumo creará un organismo para inspeccionar y sancionar fraudes masivos en España",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 934,
+    "texto": "Bogotá, cada vez más competitiva",
+    "categoria": "innovación"
+  },
+  {
+    "id": 935,
+    "texto": "Así debe ser el nuevo líder empresarial",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 936,
+    "texto": "El Congreso amplía los beneficios de las hipotecas inversas con un seguro deducible en el IRPF",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 937,
+    "texto": "El mango, una fruta supersaludable, que ayuda a prevenir algunos tipos de cáncer",
+    "categoria": "gente"
+  },
+  {
+    "id": 938,
+    "texto": "UGT de Cataluña plantea el despido de uno de cada cinco de sus trabajadores",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 939,
+    "texto": "¿Cómo preparar el té de hojas de guanábana para la hipertensión?",
+    "categoria": "gente"
+  },
+  {
+    "id": 940,
+    "texto": "Moody´s sobre Colombia: Deuda es alta y Regla Fiscal debe ajustarse",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 941,
+    "texto": "Los 'best sellers' de la gestión empresarial, con CincoDías",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 942,
+    "texto": "\"Hay que generar empleo, contribuir al bienestar social y respetar a las comunidades\"",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 943,
+    "texto": "Por lo menos 13 presos murieron tras riña en la cárcel de Ecuador",
+    "categoria": "otros"
+  },
+  {
+    "id": 944,
+    "texto": "Medio Ambiente considera \"no prioritarias\" tres nuevas presas que el Canal cree \"indispensables\"",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 945,
+    "texto": "Exportación de cereales ucranianos estarían cerca de recuperar niveles previos a la guerra",
+    "categoria": "otros"
+  },
+  {
+    "id": 946,
+    "texto": "Tiendas de barrio en Colombia vienen con buena dinámica",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 947,
+    "texto": "Precio del dólar hoy en Colombia jueves 25 enero de 2018",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 948,
+    "texto": "EE UU lanza el mayor ataque contra las defensas iraquíes en cuatro años",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 949,
+    "texto": "Mike Bahía contó por qué no mostrará el rostro de su hijo Kai",
+    "categoria": "gente"
+  },
+  {
+    "id": 950,
+    "texto": "Este miércoles inicia el World Business Forum 2021 en Bogotá",
+    "categoria": "innovación"
+  },
+  {
+    "id": 951,
+    "texto": "Medio Ambiente se incauta de los leones abandonados por Ángel Cristo",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 952,
+    "texto": "Inició transición del Colcap en Bolsa de Colombia al Msci Colcap",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 953,
+    "texto": "Los sindicatos exigen a Trabajo que asegure el empleo en Ford",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 954,
+    "texto": "Miocardiopatía: qué es, cuáles son las causas y qué factores de riesgo tiene",
+    "categoria": "gente"
+  },
+  {
+    "id": 955,
+    "texto": "Relevante | Hay cambio de fecha en Junta Directiva de septiembre del BanRep de Colombia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 956,
+    "texto": "Comer gratis por ser ‘influencer’: a los usuarios de redes sociales ya no se la cuelan tan fácil",
+    "categoria": "innovación"
+  },
+  {
+    "id": 957,
+    "texto": "Calambres: así se prepara el jugo natural que ayuda a prevenirlos",
+    "categoria": "gente"
+  },
+  {
+    "id": 958,
+    "texto": "Bankia dice que la banca tendrá menos oficinas, pero muy grandes y con más gestores",
+    "categoria": "innovación"
+  },
+  {
+    "id": 959,
+    "texto": "La OTAN dice que necesitaría 30 días para tomar el control del bastión de los talibanes",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 960,
+    "texto": "Mapfre y Santander ultiman una alianza para seguros de auto",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 961,
+    "texto": "¿Carolina Cruz se irá de Colombia? Inesperada respuesta despertó dudas",
+    "categoria": "gente"
+  },
+  {
+    "id": 962,
+    "texto": "“Se ha recuperado el 88,4 % de los empleos perdidos por la pandemia”: gerente del Banco de la República",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 963,
+    "texto": "El truco para lograr que las manos no se vean arrugadas",
+    "categoria": "gente"
+  },
+  {
+    "id": 964,
+    "texto": "MinHacienda estudia “atenuar velocidad de ajuste” de finanzas públicas en Colombia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 965,
+    "texto": "Brasil, la alternativa latinoamericana",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 966,
+    "texto": "El MOPTMA dedicará 2.000 millones menos a medio ambiente",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 967,
+    "texto": "Alemania ordenó nuevos confinamientos por pandemia: cierran bares y restaurantes",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 968,
+    "texto": "La ayuda para contratar de uso exclusivo en microempresas y autónomos",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 969,
+    "texto": "Habrá fuerte aumento de lluvias en Colombia, Panamá y Venezuela",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 970,
+    "texto": "‘Podcasts’ de crimen, terror y misterio recomendados para noviembre",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 971,
+    "texto": "Dua Lipa vivió el fuerte sismo que despertó a Ciudad de México, ¿cómo reaccionó?",
+    "categoria": "gente"
+  },
+  {
+    "id": 972,
+    "texto": "Mercado laboral en EE. UU. se deterioró en diciembre; analistas esperaban más empleos",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 973,
+    "texto": "Le hizo el ‘feo’ a Epa Colombia: creadora de Barbie Bichota no lanzaría muñeca de la influencer",
+    "categoria": "gente"
+  },
+  {
+    "id": 974,
+    "texto": "Fitch no es tan pesimista sobre candidatura de Petro en Colombia; llegan más candidatos",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 975,
+    "texto": "Ingresos de las 9.000 empresas siguientes más grandes del país crecieron 28,9 % en 2021",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 976,
+    "texto": "La CMT critica con dureza la fusión de los reguladores que impulsa el Gobierno",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 977,
+    "texto": "A vueltas con la indemnización por cierre a los concesionarios de vehículos",
+    "categoria": "regulaciones"
+  },
+  {
+    "id": 978,
+    "texto": "tyba llega a Chile como una funcionalidad dentro de app local",
+    "categoria": "innovación"
+  },
+  {
+    "id": 979,
+    "texto": "Diez consejos de grandes empresarios para emprendedores",
+    "categoria": "innovación"
+  },
+  {
+    "id": 980,
+    "texto": "Cepal y la fundación Kellogg presentes en la Feria de la Innovación Social",
+    "categoria": "innovación"
+  },
+  {
+    "id": 981,
+    "texto": "Piedras en la vesícula: los remedios naturales que ayudan a eliminarlas",
+    "categoria": "gente"
+  },
+  {
+    "id": 982,
+    "texto": "Bush financia a la Alianza que lucha contra los talibán",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 983,
+    "texto": "Lo raro es vivir",
+    "categoria": "innovación"
+  },
+  {
+    "id": 984,
+    "texto": "Bogotá amplía cupos para programa Empleo Joven; habrá más crédito con Bancóldex",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 985,
+    "texto": "Una recuperación económica inclusiva",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 986,
+    "texto": "Presionan al Gobierno para que radique la reforma tributaria: ¿quiénes y por qué?",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 987,
+    "texto": "Faltan 740.000 hogares por reclamar devolución del IVA en Colombia",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 988,
+    "texto": "Virutex Ilko recibe certificación como empresa B en Colombia",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 989,
+    "texto": "Fundación Empresarios por la Educación propone alternativas para reducir brechas en educación",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 990,
+    "texto": "Ojo: La fuerte caída en el valor de la acción de Ecopetrol golpea directamente a 17 millones de ahorradores de los fondos de pensiones, ¿por qué?",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 991,
+    "texto": "¿Dónde se guarda lo que subes a la nube?",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 992,
+    "texto": "Té de romero para purificar el hígado y combatir la diabetes: así se prepara",
+    "categoria": "gente"
+  },
+  {
+    "id": 993,
+    "texto": "El medio ambiente cercano al lector",
+    "categoria": "sostenibilidad"
+  },
+  {
+    "id": 994,
+    "texto": "“Dios libre a Colombia de una dictadura socialista radical”: John Milton Rodríguez anuncia su voto por Rodolfo Hernández",
+    "categoria": "alianzas"
+  },
+  {
+    "id": 995,
+    "texto": "Anguita propone crear un fondo de inversión con los beneficios empresariales",
+    "categoria": "reputacion"
+  },
+  {
+    "id": 996,
+    "texto": "Inflación: ¿cómo afecta la guerra Rusia-Ucrania a Latinoamérica?",
+    "categoria": "macroeconomia"
+  },
+  {
+    "id": 997,
+    "texto": "Así fue como Naldy le pidió noviazgo a Aida Victoria Merlano",
+    "categoria": "gente"
+  },
+  {
+    "id": 998,
+    "texto": "Ofertas de empleo en Colombia: hay más de 700 vacantes para jóvenes ¿cómo postularse?",
+    "categoria": "innovación"
+  },
+  {
+    "id": 999,
+    "texto": "Agua de naranja y jengibre: cómo prepararla y cuáles son sus beneficios",
+    "categoria": "gente"
+  }
+]

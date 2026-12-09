@@ -1,0 +1,27 @@
+{
+  "name": "laboratorio-8",
+  "version": "1.0.0",
+  "description": "Titulares de noticias: embeddings de la academia y Qdrant (coseno)",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "ingestar": "tsx src/scripts/ingestar.ts",
+    "buscar": "tsx src/scripts/buscar.ts",
+    "comparar": "tsx src/scripts/comparar.ts"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/core": "^1.5.1",
+    "@langchain/openai": "^1.5.8",
+    "@langchain/qdrant": "^1.0.3",
+    "@qdrant/js-client-rest": "^1.18.0",
+    "dotenv": "^18.0.10"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.12"
+  }
+}

@@ -1,0 +1,36 @@
+Consulta: "inflación en Colombia"
+
+Exacta (KNN, exact=true)
+  1. [0.715] (macroeconomia) Inflación en Colombia: un efecto de la falta de competitividad
+  2. [0.605] (macroeconomia) Inflación de Colombia en el mes de agosto fue de -0,01%
+  3. [0.577] (macroeconomia) Cúcuta, la ciudad con más inflación de Colombia. ¿Qué está pasando en esta capital?
+  4. [0.461] (macroeconomia) ¿Cómo la inflación en Colombia afecta a las tiendas de barrio?
+  5. [0.408] (macroeconomia) Dólar hoy en Colombia, 25 de septiembre: precio de compra y venta en casas de cambio
+
+Aproximada (HNSW, hnsw_ef=64)
+  1. [0.715] (macroeconomia) Inflación en Colombia: un efecto de la falta de competitividad
+  2. [0.605] (macroeconomia) Inflación de Colombia en el mes de agosto fue de -0,01%
+  3. [0.577] (macroeconomia) Cúcuta, la ciudad con más inflación de Colombia. ¿Qué está pasando en esta capital?
+  4. [0.461] (macroeconomia) ¿Cómo la inflación en Colombia afecta a las tiendas de barrio?
+  5. [0.408] (macroeconomia) Dólar hoy en Colombia, 25 de septiembre: precio de compra y venta en casas de cambio
+
+MMR (50 candidatos, diversity=0)
+  1. [0.715] (macroeconomia) Inflación en Colombia: un efecto de la falta de competitividad
+  2. [0.605] (macroeconomia) Inflación de Colombia en el mes de agosto fue de -0,01%
+  3. [0.577] (macroeconomia) Cúcuta, la ciudad con más inflación de Colombia. ¿Qué está pasando en esta capital?
+  4. [0.461] (macroeconomia) ¿Cómo la inflación en Colombia afecta a las tiendas de barrio?
+  5. [0.408] (macroeconomia) Dólar hoy en Colombia, 25 de septiembre: precio de compra y venta en casas de cambio
+
+MMR (50 candidatos, diversity=0.5)
+  1. [0.715] (macroeconomia) Inflación en Colombia: un efecto de la falta de competitividad
+  2. [0.577] (macroeconomia) Cúcuta, la ciudad con más inflación de Colombia. ¿Qué está pasando en esta capital?
+  3. [0.333] (macroeconomia) Dólar Colombia 24 de junio: empieza cerca de los $4.100 a espera de empalme económico
+  4. [0.605] (macroeconomia) Inflación de Colombia en el mes de agosto fue de -0,01%
+  5. [0.363] (macroeconomia) Deuda externa de Colombia, cerca de máximos en noviembre de 2020
+
+MMR (50 candidatos, diversity=1)
+  1. [0.715] (macroeconomia) Inflación en Colombia: un efecto de la falta de competitividad
+  2. [0.275] (macroeconomia) Colombia fija el cupo completo de emisiones de deuda pública de 2021
+  3. [0.246] (innovación) Estas son las noticias más positivas del día en Colombia y el mundo
+  4. [0.236] (macroeconomia) Precios al consumidor en México subieron 4,05 % interanual en agosto
+  5. [0.300] (macroeconomia) Dólar Colombia 1 de julio: abre en máximos de inicio de la pandemia y roza los $4.200

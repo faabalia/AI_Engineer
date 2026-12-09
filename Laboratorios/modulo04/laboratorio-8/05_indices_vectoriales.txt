@@ -1,0 +1,114 @@
+Índices Vectoriales: Fuerza Bruta, IVF y HNSW
+
+Los índices vectoriales definen cómo se escanean y recuperan los vectores dentro de una base de datos vectorial antes de aplicar la búsqueda por similitud. Entender estos mecanismos permite tomar decisiones de optimización cuando los sistemas escalan a millones de registros.
+
+Se cubren tres tipos principales:
+
+Fuerza Bruta (Flat/Exact Search)
+IVF – Índice de Archivo Invertido (Inverted File Index)
+HNSW – Grafo Jerárquico Navegable de Mundo Pequeño (Hierarchical Navigable Small World)
+Fuerza Bruta
+
+La búsqueda por fuerza bruta consiste en comparar el vector de consulta contra todos y cada uno de los vectores almacenados. Si hay 10.000 documentos, se evalúan los 10.000.
+
+Ventaja: precisión perfecta. Si el vector existe, se recupera sin excepción.
+
+Desventaja: no escala. Con un millón de registros, cada consulta consume cantidades desproporcionadas de RAM y CPU. En entornos con múltiples agentes o usuarios concurrentes, esto colapsa el servidor.
+
+Analogía: buscar un paquete revisando uno por uno todos los casilleros de una oficina. Funciona con 10 casilleros, es inviable con un millón.
+
+IVF – Índice de Archivo Invertido
+
+IVF agrupa los vectores en clústeres o categorías por similitud. Al realizar una consulta, el sistema identifica los clústeres más relevantes y busca únicamente dentro de ellos, ignorando el resto.
+
+Ventaja: reduce significativamente el espacio de búsqueda frente a fuerza bruta.
+
+Limitación: si los clústeres contienen decenas de miles de vectores cada uno, la búsqueda interna sigue siendo costosa a gran escala.
+
+Analogía: un almacén donde las estanterías están organizadas por color según categoría. Para encontrar un taladro, se va directamente a la estantería de herramientas, sin revisar la de tornillos ni la de pinturas.
+
+Nota sobre Qdrant: este motor no implementa IVF. Su documentación indica que a gran escala la gestión de memoria se vuelve insostenible con este enfoque, por lo que aplica HNSW de forma nativa.
+
+HNSW – Grafo Jerárquico Navegable de Mundo Pequeño
+
+HNSW construye un grafo donde cada vector (nodo) se conecta con sus vecinos más cercanos mediante aristas. La búsqueda navega este grafo de forma jerárquica, partiendo de nodos de alto nivel y refinando progresivamente hasta llegar a los candidatos más precisos.
+
+Un grafo es simplemente un conjunto de nodos (puntos) conectados por líneas. En este contexto, cada documento/vector es un nodo, y las conexiones representan relaciones de similitud semántica.
+
+Ventaja: escala de forma logarítmica. A medida que crece el volumen de datos, el coste computacional crece mucho más lentamente que con los métodos anteriores.
+
+Analogía: el almacén organizado por categorías (como IVF), pero donde además cada artículo tiene una etiqueta con un prefijo que indica sus relaciones con otros artículos similares. Un taladro industrial y un taladro de precisión para joyería pertenecen a la misma categoría y comparten prefijo, lo que permite navegar entre ellos eficientemente.
+
+Comparativa de rendimiento
+
+Método	Precisión	Coste en búsqueda	Escalabilidad
+Fuerza Bruta	Exacta	Muy alto (O(n))	No escala
+IVF	Alta	Medio	Escala parcialmente
+HNSW	Alta	Bajo (O(log n))	Escala bien
+Implementación en Qdrant
+
+Fuerza Bruta
+
+En Qdrant, la búsqueda exacta se activa pasando el parámetro exact: true en la query:
+
+const results = await client.search("mod4_fuerza_bruta", {
+  vector: queryVector,
+  limit: 3,
+  params: {
+    exact: true,  // activa fuerza bruta
+  },
+  with_payload: true,
+});
+
+Con exact: true, Qdrant revisa todos los vectores de la colección antes de devolver los resultados. Preciso, pero inviable a escala.
+
+HNSW
+
+Al crear una colección en Qdrant, se puede configurar el índice HNSW con dos parámetros clave:
+
+await client.createCollection("mod4_hnsw", {
+  vectors: {
+    size: 1536,
+    distance: "Cosine",
+    hnsw_config: {
+      m: 16,           // conexiones por nodo (vecinos)
+      ef_construct: 100, // candidatos evaluados durante la indexación
+    },
+  },
+});
+
+Parámetro m (conexiones por nodo):
+
+Define cuántos vecinos cercanos se conectan a cada nodo al indexar.
+m: 16 → valor por defecto de Qdrant.
+m: 32 / m: 64 → mayor precisión, mayor consumo de RAM.
+m: 4 / m: 8 → ahorro de memoria, menor precisión.
+Parámetro ef_construct (candidatos en indexación):
+
+Determina cuántos candidatos se evalúan para elegir los m vecinos de cada nodo. Es un "casting" previo a la selección.
+Valores más altos → vecinos mejor seleccionados → búsquedas más precisas, pero indexación más lenta.
+Este coste ocurre solo al indexar, no en cada búsqueda.
+En producción con 56 millones de documentos, el proceso de indexación puede tardar desde varios minutos hasta casi una hora. Durante ese tiempo, Qdrant arranca lentamente mientras construye los grafos.
+
+Para la búsqueda, se puede ajustar adicionalmente el parámetro ef (candidatos recorridos en el grafo durante la query):
+
+const results = await client.search("mod4_hnsw", {
+  vector: queryVector,
+  limit: 3,
+  params: {
+    hnsw_ef: 64,  // candidatos recorridos en el grafo durante la búsqueda
+  },
+  with_payload: true,
+});
+
+hnsw_ef alto → más preciso, más lento en la búsqueda.
+A diferencia de ef_construct, este parámetro impacta en tiempo de query, no de indexación.
+Cuándo importa todo esto
+
+Con 20 documentos, los tres métodos devuelven resultados correctos. La diferencia se hace evidente al escalar:
+
+Millones de vectores → fuerza bruta colapsa el sistema.
+Filtrado por metadatos combinado con búsqueda por similitud → puede ser más efectivo que ajustar HNSW manualmente, porque reduce el espacio de búsqueda antes de aplicar el índice.
+Caso de uso específico → no existe una configuración universal óptima. Los valores de m y ef_construct deben ajustarse según el volumen de datos, los requisitos de latencia y la memoria disponible.
+El objetivo de conocer estos mecanismos no es configurarlos en cada proyecto, sino saber dónde optimizar cuando el sistema empiece a fallar bajo carga.
+

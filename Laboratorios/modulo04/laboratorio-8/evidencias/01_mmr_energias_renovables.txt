@@ -1,0 +1,36 @@
+Consulta: "energías renovables"
+
+Exacta (KNN, exact=true)
+  1. [0.271] (macroeconomia) Cinco desafíos que tendrá el nuevo Gobierno para seguir consolidando el sector energético
+  2. [0.271] (innovación) Los beneficios del fondo europeo Next Generation EU para el autoconsumo eléctrico en las empresas
+  3. [0.269] (alianzas) Repsol crea una tecnológica para transformar residuos en bioetanol
+  4. [0.269] (sostenibilidad) Inversiones de Endesa en medio ambiente
+  5. [0.251] (alianzas) Granja solar del Valle del Cauca genera tanta energía como el consumo de 236 hogares
+
+Aproximada (HNSW, hnsw_ef=64)
+  1. [0.271] (macroeconomia) Cinco desafíos que tendrá el nuevo Gobierno para seguir consolidando el sector energético
+  2. [0.271] (innovación) Los beneficios del fondo europeo Next Generation EU para el autoconsumo eléctrico en las empresas
+  3. [0.269] (alianzas) Repsol crea una tecnológica para transformar residuos en bioetanol
+  4. [0.269] (sostenibilidad) Inversiones de Endesa en medio ambiente
+  5. [0.251] (alianzas) Granja solar del Valle del Cauca genera tanta energía como el consumo de 236 hogares
+
+MMR (50 candidatos, diversity=0)
+  1. [0.271] (macroeconomia) Cinco desafíos que tendrá el nuevo Gobierno para seguir consolidando el sector energético
+  2. [0.271] (innovación) Los beneficios del fondo europeo Next Generation EU para el autoconsumo eléctrico en las empresas
+  3. [0.269] (alianzas) Repsol crea una tecnológica para transformar residuos en bioetanol
+  4. [0.269] (sostenibilidad) Inversiones de Endesa en medio ambiente
+  5. [0.251] (alianzas) Granja solar del Valle del Cauca genera tanta energía como el consumo de 236 hogares
+
+MMR (50 candidatos, diversity=0.5)
+  1. [0.271] (macroeconomia) Cinco desafíos que tendrá el nuevo Gobierno para seguir consolidando el sector energético
+  2. [0.251] (alianzas) Granja solar del Valle del Cauca genera tanta energía como el consumo de 236 hogares
+  3. [0.269] (alianzas) Repsol crea una tecnológica para transformar residuos en bioetanol
+  4. [0.269] (sostenibilidad) Inversiones de Endesa en medio ambiente
+  5. [0.169] (macroeconomia) Gobierno Duque sacará nuevo decreto para agilizar la devolución del IVA a extranjeros
+
+MMR (50 candidatos, diversity=1)
+  1. [0.271] (macroeconomia) Cinco desafíos que tendrá el nuevo Gobierno para seguir consolidando el sector energético
+  2. [0.146] (gente) ¿Qué vitaminas tiene la papa y cuáles son sus beneficios?
+  3. [0.251] (alianzas) Granja solar del Valle del Cauca genera tanta energía como el consumo de 236 hogares
+  4. [0.132] (regulaciones) Trabajo revisará todas las pensiones de invalidez
+  5. [0.154] (sostenibilidad) El mundo se despide de la “catastrófica” gasolina con plomo un siglo después de su invención
