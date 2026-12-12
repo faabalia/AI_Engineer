@@ -1,0 +1,29 @@
+{
+  "name": "laboratorio-pgvector",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "indexar": "tsx src/indexar.ts",
+    "demo-extra": "tsx src/demo-extra.ts",
+    "test:watch": "vitest",
+    "preguntar": "tsx src/preguntar.ts",
+    "comparar": "tsx src/comparar.ts",
+    "diagnostico": "tsx src/diagnostico.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "openai": "^6.49.0",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.15",
+    "vitest": "^4.1.12"
+  }
+}
