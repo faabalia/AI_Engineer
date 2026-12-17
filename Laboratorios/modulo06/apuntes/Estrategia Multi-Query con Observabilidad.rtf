@@ -1,0 +1,291 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2907
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 HelveticaNeue;\f1\fnil\fcharset0 .AppleSystemUIFontMonospaced-Regular;\f2\fnil\fcharset0 .AppleSystemUIFontMonospaced-RegularItalic;
+}
+{\colortbl;\red255\green255\blue255;\red212\green216\blue223;\red25\green27\blue33;\red108\green167\blue68;
+\red161\green121\blue161;\red184\green108\blue49;\red14\green19\blue30;\red223\green180\blue104;\red252\green64\blue119;
+}
+{\*\expandedcolortbl;;\cssrgb\c86275\c87843\c89804;\cssrgb\c12941\c14118\c17255;\cssrgb\c49020\c70196\c33725;
+\cssrgb\c69412\c55686\c69412;\cssrgb\c77647\c50196\c24706;\cssrgb\c6667\c9804\c15686;\cssrgb\c90196\c75294\c48235;\cssrgb\c100000\c36078\c54118;
+}
+{\*\listtable{\list\listtemplateid1\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid1\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid1}
+{\list\listtemplateid2\listhybrid{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{decimal\}}{\leveltext\leveltemplateid101\'01\'00;}{\levelnumbers\'01;}\fi-360\li720\lin720 }{\listname ;}\listid2}
+{\list\listtemplateid3\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid201\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid3}
+{\list\listtemplateid4\listhybrid{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{decimal\}}{\leveltext\leveltemplateid301\'01\'00;}{\levelnumbers\'01;}\fi-360\li720\lin720 }{\listname ;}\listid4}}
+{\*\listoverridetable{\listoverride\listid1\listoverridecount0\ls1}{\listoverride\listid2\listoverridecount0\ls2}{\listoverride\listid3\listoverridecount0\ls3}{\listoverride\listid4\listoverridecount0\ls4}}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\sa480\partightenfactor0
+
+\f0\fs48 \cf2 \expnd0\expndtw0\kerning0
+Estrategia Multi-Query con Observabilidad en RAG\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\fs40 \cf2 \'bfQu\'e9 es la estrategia Multi-Query?\
+\pard\pardeftab720\sa400\partightenfactor0
+
+\fs32 \cf2 La estrategia multi-query es una extensi\'f3n de la t\'e9cnica de reescritura de queries. En lugar de reformular el input del usuario una sola vez para mejorar la b\'fasqueda sem\'e1ntica, se generan m\'faltiples variantes (normalmente entre 3 y 5) desde diferentes \'e1ngulos o puntos de vista.\
+Ejemplo pr\'e1ctico: Si un usuario escribe "che, me lleg\'f3 la notebook y no prende", una sola query reformulada puede no cubrir todos los escenarios relevantes. En un sistema de atenci\'f3n al cliente de una multinacional de electr\'f3nica, esa misma pregunta puede relacionarse con:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa160\partightenfactor0
+\ls1\ilvl0\cf2 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Pol\'edtica de inventario y stock\
+\ls1\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Soporte t\'e9cnico y atenci\'f3n al cliente\
+\ls1\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Reembolsos y devoluciones\
+\ls1\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Satisfacci\'f3n del cliente\
+\ls1\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Relaci\'f3n con proveedores (DOA, cambios de producto)\
+\pard\pardeftab720\sa400\partightenfactor0
+\cf2 Cada variante se orienta a un punto de vista distinto, lo que multiplica las posibilidades de recuperar documentos relevantes del vector store.\
+\pard\pardeftab720\partightenfactor0
+\cf2 \
+\pard\pardeftab720\sa240\partightenfactor0
+
+\fs40 \cf2 Herramientas de Observabilidad: LangFuse\
+\pard\pardeftab720\sa400\partightenfactor0
+
+\fs32 \cf2 Antes de entrar al c\'f3digo, es fundamental contar con observabilidad y trazabilidad. Dos opciones comunes son LangSmith y LangFuse.\
+LangFuse pertenece a la familia ClickHouse y est\'e1 especializado en observabilidad. Puede desplegarse en 
+\f1\fs28 \cb3 localhost
+\f0\fs32 \cb1  (es open source) o consumirse desde la nube creando una cuenta. Permite ver en detalle cada ejecuci\'f3n del pipeline: inputs, outputs, variantes generadas, b\'fasquedas en la base de datos vectorial, costos de tokens y tiempos de respuesta.\
+\pard\pardeftab720\partightenfactor0
+\cf2 \
+\pard\pardeftab720\sa240\partightenfactor0
+
+\fs40 \cf2 Estructura del Pipeline Multi-Retriever\
+\pard\pardeftab720\sa400\partightenfactor0
+
+\fs32 \cf2 El ejemplo se implementa en un archivo llamado 
+\f1\fs28 \cb3 pilot_multi_retriever
+\f0\fs32 \cb1 . A continuaci\'f3n se describen sus componentes principales.\
+\pard\pardeftab720\sa160\partightenfactor0
+\cf2 Constantes y configuraci\'f3n\
+\pard\pardeftab720\partightenfactor0
+
+\f1\fs28 \cf2 \cb3 MODEL = \cf4 \cb3 "gpt-4o-mini"\cf2 \cb3            
+\f2\i \cf5 # Modelo principal para generar la respuesta final
+\f1\i0 \cf2 \
+EXPANDER_MODEL = \cf4 \cb3 "gemini-1.5-flash"\cf2 \cb3   
+\f2\i \cf5 # Modelo para generar las variantes de query
+\f1\i0 \cf2 \
+NUM_VARIANTS = \cf6 3\cf2                 
+\f2\i \cf5 # N\'famero de variantes a generar
+\f1\i0 \cf2 \
+TOP_K_PER_QUERY = \cf6 5\cf2              
+\f2\i \cf5 # Resultados por cada variante
+\f1\i0 \cf2 \
+TOP_K_GENERAL = \cf6 3\cf2                
+\f2\i \cf5 # Resultados finales tras el ranking fusion
+\f1\i0 \cf2 \
+\pard\pardeftab720\qc\partightenfactor0
+
+\fs24 \cf7 \cb1 \
+\pard\pardeftab720\sa400\partightenfactor0
+
+\f0\fs32 \cf2 Se usan modelos econ\'f3micos de baja latencia intencionalmente, para demostrar que con buenas estrategias de retrieval se obtienen resultados precisos sin necesidad de modelos costosos.\
+\pard\pardeftab720\partightenfactor0
+\cf2 \
+\pard\pardeftab720\sa240\partightenfactor0
+
+\fs40 \cf2 Paso a Paso del Pipeline\
+\pard\pardeftab720\sa160\partightenfactor0
+
+\fs32 \cf2 Paso 1 \'97 Inicializaci\'f3n del trace\
+\pard\pardeftab720\sa400\partightenfactor0
+\cf2 Se instancia el observador de LangFuse y se abre una sesi\'f3n de trazabilidad con un 
+\f1\fs28 \cb3 session_id
+\f0\fs32 \cb1  \'fanico (UUID aleatorio). Se registran metadatos como el entorno de ejecuci\'f3n (QA, testing, producci\'f3n), versi\'f3n del pipeline y marca de tiempo.\
+\pard\pardeftab720\partightenfactor0
+
+\f1\fs28 \cf2 \cb3 trace = langfuse.trace(\
+    name=\cf4 \cb3 "RAG PyLine MultiRetriever"\cf2 \cb3 ,\
+    session_id=\cf8 \cb3 str\cf2 \cb3 (uuid.uuid4()),\
+    metadata=\{\cf4 \cb3 "environment"\cf2 \cb3 : \cf4 \cb3 "production"\cf2 \cb3 , \cf4 \cb3 "version"\cf2 \cb3 : \cf4 \cb3 "v1"\cf2 \cb3 \}\
+)\
+\pard\pardeftab720\qc\partightenfactor0
+
+\fs24 \cf7 \cb1 \
+\pard\pardeftab720\sa400\partightenfactor0
+
+\f0\fs32 \cf2 Esto permite, por ejemplo, identificar si un bot respondi\'f3 incorrectamente porque no hab\'eda documentos ingestados en ese momento.\
+\pard\pardeftab720\sa160\partightenfactor0
+\cf2 Paso 2 \'97 Generaci\'f3n de variantes (Expander)\
+\pard\pardeftab720\sa400\partightenfactor0
+\cf2 Una funci\'f3n recibe la pregunta original y, mediante un prompt de sistema, genera 
+\f1\fs28 \cb3 NUM_VARIANTS
+\f0\fs32 \cb1  reformulaciones desde distintos \'e1ngulos sem\'e1nticos (garant\'edas, devoluciones, defectos, env\'edos, etc.). El resultado se combina con la pregunta original:\
+\pard\pardeftab720\partightenfactor0
+
+\f1\fs28 \cf2 \cb3 all_queries = [original_question, *generated_variants]\
+
+\f2\i \cf5 # Resultado: array de 4 elementos (1 original + 3 variantes)
+\f1\i0 \cf2 \
+\pard\pardeftab720\qc\partightenfactor0
+
+\fs24 \cf7 \cb1 \
+\pard\pardeftab720\sa400\partightenfactor0
+
+\f0\fs32 \cf2 El trace registra la fase, el modelo utilizado, el input y las variantes generadas.\
+\pard\pardeftab720\sa160\partightenfactor0
+\cf2 Paso 3 \'97 B\'fasqueda en el vector store\
+\pard\pardeftab720\sa400\partightenfactor0
+\cf2 Para cada query del array 
+\f1\fs28 \cb3 all_queries
+\f0\fs32 \cb1 , se ejecuta una b\'fasqueda por similitud con 
+\f1\fs28 \cb3 TOP_K_PER_QUERY = 5
+\f0\fs32 \cb1 . Con 4 queries (1 original + 3 variantes), se obtienen hasta 20 documentos (con posibles repetidos).\
+\pard\pardeftab720\partightenfactor0
+
+\f1\fs28 \cf2 \cb3 results_matrix = \cf9 await\cf2  Promise.\cf8 \cb3 all\cf2 \cb3 (\
+    [similarity_search(query, top_k=TOP_K_PER_QUERY) \cf9 for\cf2  query \cf9 in\cf2  all_queries]\
+)\
+\pard\pardeftab720\qc\partightenfactor0
+
+\fs24 \cf7 \cb1 \
+\pard\pardeftab720\sa400\partightenfactor0
+
+\f0\fs32 \cf2 El trace registra esta fase como "fase embedding" e incluye el modelo de embeddings utilizado (ej. 
+\f1\fs28 \cb3 text-embedding-3-small
+\f0\fs32 \cb1 ).\
+\pard\pardeftab720\sa160\partightenfactor0
+\cf2 Paso 4 \'97 Reciprocal Rank Fusion (RRF)\
+\pard\pardeftab720\sa400\partightenfactor0
+\cf2 La funci\'f3n RRF fusiona los resultados de todas las b\'fasquedas en un \'fanico ranking ordenado por relevancia. Su utilidad principal es combinar resultados de distintas fuentes (b\'fasqueda sem\'e1ntica + b\'fasqueda por palabras clave) cuyos scores internos no son directamente comparables.\
+El algoritmo:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa160\partightenfactor0
+\ls2\ilvl0\cf2 \kerning1\expnd0\expndtw0 {\listtext	1	}\expnd0\expndtw0\kerning0
+Elimina duplicados (un mismo chunk cuenta una sola vez).\
+\ls2\ilvl0\kerning1\expnd0\expndtw0 {\listtext	2	}\expnd0\expndtw0\kerning0
+Asigna un score fusionado basado en la posici\'f3n de cada documento en cada lista de resultados.\
+\ls2\ilvl0\kerning1\expnd0\expndtw0 {\listtext	3	}\expnd0\expndtw0\kerning0
+Devuelve los documentos ordenados de mayor a menor relevancia.\
+\pard\pardeftab720\sa400\partightenfactor0
+\cf2 Finalmente se filtran los 
+\f1\fs28 \cb3 TOP_K_GENERAL = 3
+\f0\fs32 \cb1  mejores resultados:\
+\pard\pardeftab720\partightenfactor0
+
+\f1\fs28 \cf2 \cb3 ranked_docs = rrf(results_matrix)\
+top_docs = ranked_docs[:TOP_K_GENERAL]\
+\pard\pardeftab720\qc\partightenfactor0
+
+\fs24 \cf7 \cb1 \
+\pard\pardeftab720\sa400\partightenfactor0
+
+\f0\fs32 \cf2 Ejemplo de output en consola:\
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \tamart560 \tamarb560 \trbrdrt\brdrnil \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalb \clshdrawnil \clwWidth16210\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadl0 \clpadb160 \clpadr160 \gaph\cellx4320
+\clvertalb \clshdrawnil \clwWidth4269\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadl160 \clpadb160 \clpadr0 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+
+\fs28 \cf2 Documento\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf2 Score RRF\cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \tamart560 \tamarb560 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt\clvertalbase \clshdrawnil \clwWidth16210\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt160 \clpadl0 \clpadb160 \clpadr160 \gaph\cellx4320
+\clvertalt\clvertalbase \clshdrawnil \clwWidth4269\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt160 \clpadl160 \clpadb160 \clpadr0 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf2 Guardia General - Pool de Devoluciones V2\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf2 0.044\cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \tamart560 \tamarb560 \trbrdrl\brdrnil \trbrdrr\brdrnil 
+\clvertalt\clvertalbase \clshdrawnil \clwWidth16210\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt160 \clpadl0 \clpadb160 \clpadr160 \gaph\cellx4320
+\clvertalt\clvertalbase \clshdrawnil \clwWidth4269\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt160 \clpadl160 \clpadb160 \clpadr0 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf2 Guardia DOA Cambio\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf2 0.042\cell \row
+
+\itap1\trowd \taflags1 \trgaph108\trleft-108 \tamart560 \tamarb560 \trbrdrl\brdrnil \trbrdrt\brdrnil \trbrdrr\brdrnil 
+\clvertalt\clvertalbase \clshdrawnil \clwWidth16210\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt160 \clpadl0 \clpadb160 \clpadr160 \gaph\cellx4320
+\clvertalt\clvertalbase \clshdrawnil \clwWidth4269\clftsWidth3 \clbrdrt\brdrnil \clbrdrl\brdrnil \clbrdrb\brdrnil \clbrdrr\brdrnil \clpadt160 \clpadl160 \clpadb160 \clpadr0 \gaph\cellx8640
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf2 ...\cell 
+\pard\intbl\itap1\pardeftab720\partightenfactor0
+\cf2 ...\cell \lastrow\row
+\pard\pardeftab720\sa160\partightenfactor0
+
+\fs32 \cf2 Paso 5 \'97 Generaci\'f3n de la respuesta\
+\pard\pardeftab720\sa400\partightenfactor0
+\cf2 Los 3 documentos con mayor ranking se pasan como contexto al modelo principal (
+\f1\fs28 \cb3 gpt-4o-mini
+\f0\fs32 \cb1 ) junto con la pregunta original (no las variantes):\
+\pard\pardeftab720\partightenfactor0
+
+\f1\fs28 \cf2 \cb3 response = llm.generate(\
+    system_prompt=SYSTEM_PROMPT,\
+    context=top_docs,\
+    question=original_question\
+)\
+\pard\pardeftab720\qc\partightenfactor0
+
+\fs24 \cf7 \cb1 \
+\pard\pardeftab720\sa400\partightenfactor0
+
+\f0\fs32 \cf2 Ejemplo de respuesta generada:\
+\pard\pardeftab720\sa400\partightenfactor0
+\cf2 \cb3 "Con la informaci\'f3n disponible, si la notebook lleg\'f3 con falla de origen, report\'e1 el problema dentro de los primeros 15 d\'edas. Aplica el DOA: hacen cambio directo por unidad nueva. No devuelven dinero."\cb1 \
+\pard\pardeftab720\partightenfactor0
+\cf2 \
+\pard\pardeftab720\sa240\partightenfactor0
+
+\fs40 \cf2 Observabilidad en LangFuse\
+\pard\pardeftab720\sa400\partightenfactor0
+
+\fs32 \cf2 Una vez ejecutado el pipeline con 
+\f1\fs28 \cb3 pnpm run pipeline2
+\f0\fs32 \cb1 , toda la ejecuci\'f3n queda registrada en LangFuse con la siguiente estructura de fases:\
+\pard\pardeftab720\partightenfactor0
+
+\f1\fs28 \cf4 \cb3 RAG PyLine MultiRetriever\
+\uc0\u9500 \u9472 \u9472  Fase 1\cf2 \cb3 : \cf4 \cb3 Verificaci\'f3n de documentos ingestados\cf2 \cb3 \
+\cf4 \cb3 \uc0\u9500 \u9472 \u9472  Fase 2\cf2 \cb3 : \cf4 \cb3 Expansi\'f3n de queries (variantes generadas)\cf2 \cb3 \
+\cf4 \cb3 \uc0\u9500 \u9472 \u9472  Fase 3\cf2 \cb3 : \cf4 \cb3 B\'fasqueda en vector store\cf2 \cb3 \
+\cf4 \cb3 \uc0\u9474    \u9500 \u9472 \u9472  Search\cf2 \cb3 : \cf4 \cb3 query original\cf2 \cb3 \
+\cf4 \cb3 \uc0\u9474    \u9500 \u9472 \u9472  Search\cf2 \cb3 : \cf4 \cb3 variante 1\cf2 \cb3 \
+\cf4 \cb3 \uc0\u9474    \u9500 \u9472 \u9472  Search\cf2 \cb3 : \cf4 \cb3 variante 2\cf2 \cb3 \
+\cf4 \cb3 \uc0\u9474    \u9492 \u9472 \u9472  Search\cf2 \cb3 : \cf4 \cb3 variante 3\cf2 \cb3 \
+\cf4 \cb3 \uc0\u9500 \u9472 \u9472  Fase 4\cf2 \cb3 : \cf4 \cb3 RRF Ranking Fusion\cf2 \cb3 \
+\cf4 \cb3 \uc0\u9492 \u9472 \u9472  Fase 5\cf2 \cb3 : \cf4 \cb3 Generaci\'f3n de respuesta\cf2 \cb3 \
+\pard\pardeftab720\qc\partightenfactor0
+
+\fs24 \cf7 \cb1 \
+\pard\pardeftab720\sa400\partightenfactor0
+
+\f0\fs32 \cf2 Desde el panel de LangFuse se puede inspeccionar:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa160\partightenfactor0
+\ls3\ilvl0\cf2 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+El prompt de sistema utilizado\
+\ls3\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+El input del usuario y las variantes generadas\
+\ls3\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Los documentos recuperados por cada b\'fasqueda\
+\ls3\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+El costo en tokens y latencia de cada paso\
+\ls3\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+El score y metadata de los documentos finales\
+\pard\pardeftab720\sa400\partightenfactor0
+\cf2 Esto permite clasificar respuestas correctas e incorrectas, detectar problemas de ingesta y optimizar el pipeline con datos reales de producci\'f3n.\
+\pard\pardeftab720\partightenfactor0
+\cf2 \
+\pard\pardeftab720\sa240\partightenfactor0
+
+\fs40 \cf2 Resumen\
+\pard\pardeftab720\sa400\partightenfactor0
+
+\fs32 \cf2 La estrategia multi-query mejora significativamente la calidad del retrieval al:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa160\partightenfactor0
+\ls4\ilvl0\cf2 \kerning1\expnd0\expndtw0 {\listtext	1	}\expnd0\expndtw0\kerning0
+Ampliar la cobertura sem\'e1ntica con m\'faltiples reformulaciones del input.\
+\ls4\ilvl0\kerning1\expnd0\expndtw0 {\listtext	2	}\expnd0\expndtw0\kerning0
+Multiplicar los candidatos recuperados del vector store.\
+\ls4\ilvl0\kerning1\expnd0\expndtw0 {\listtext	3	}\expnd0\expndtw0\kerning0
+Fusionar y rankear los mejores resultados mediante RRF.\
+\ls4\ilvl0\kerning1\expnd0\expndtw0 {\listtext	4	}\expnd0\expndtw0\kerning0
+Generar una respuesta m\'e1s precisa con un contexto m\'e1s rico.\
+\pard\pardeftab720\partightenfactor0
+\cf2 Todo esto, combinado con una capa de observabilidad como LangFuse, permite construir sistemas RAG robustos, trazables y optimizables en producci\'f3n.}

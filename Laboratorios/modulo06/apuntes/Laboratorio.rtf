@@ -1,0 +1,282 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2907
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 HelveticaNeue;\f1\fnil\fcharset0 .AppleSystemUIFontMonospaced-Regular;}
+{\colortbl;\red255\green255\blue255;\red212\green216\blue223;\red25\green27\blue33;\red184\green108\blue49;
+}
+{\*\expandedcolortbl;;\cssrgb\c86275\c87843\c89804;\cssrgb\c12941\c14118\c17255;\cssrgb\c77647\c50196\c24706;
+}
+{\*\listtable{\list\listtemplateid1\listhybrid{\listlevel\levelnfc0\levelnfcn0\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{decimal\}}{\leveltext\leveltemplateid1\'01\'00;}{\levelnumbers\'01;}\fi-360\li720\lin720 }{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid2\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li1440\lin1440 }{\listname ;}\listid1}
+{\list\listtemplateid2\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid101\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid2}
+{\list\listtemplateid3\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid201\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid3}
+{\list\listtemplateid4\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid301\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid4}
+{\list\listtemplateid5\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid401\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid5}
+{\list\listtemplateid6\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid501\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid6}
+{\list\listtemplateid7\listhybrid{\listlevel\levelnfc23\levelnfcn23\leveljc0\leveljcn0\levelfollow0\levelstartat1\levelspace360\levelindent0{\*\levelmarker \{disc\}}{\leveltext\leveltemplateid601\'01\uc0\u8226 ;}{\levelnumbers;}\fi-360\li720\lin720 }{\listname ;}\listid7}}
+{\*\listoverridetable{\listoverride\listid1\listoverridecount0\ls1}{\listoverride\listid2\listoverridecount0\ls2}{\listoverride\listid3\listoverridecount0\ls3}{\listoverride\listid4\listoverridecount0\ls4}{\listoverride\listid5\listoverridecount0\ls5}{\listoverride\listid6\listoverridecount0\ls6}{\listoverride\listid7\listoverridecount0\ls7}}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\sa480\partightenfactor0
+
+\f0\fs48 \cf2 \expnd0\expndtw0\kerning0
+Enunciado\
+\pard\pardeftab720\sa400\partightenfactor0
+
+\fs32 \cf2 Objetivo: medir c\'f3mo falla la b\'fasqueda de un RAG y mejorarla con reescritura de preguntas, multi-query y b\'fasqueda h\'edbrida, comparando las versiones con datos.\
+Programa en Python o TypeScript, a mano o con ayuda de una IA: lo importante es que entiendas el concepto y c\'f3mo funciona. Las funciones van en ingl\'e9s (
+\f1\fs28 \cb3 hybrid_search
+\f0\fs32 \cb1  en Python, 
+\f1\fs28 \cb3 hybridSearch
+\f0\fs32 \cb1  en TypeScript).\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\fs40 \cf2 Actividades a realizar\
+\pard\pardeftab720\sa160\partightenfactor0
+
+\fs32 \cf2 Preparaci\'f3n\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa400\partightenfactor0
+\ls1\ilvl0\cf2 \kerning1\expnd0\expndtw0 {\listtext	1	}\expnd0\expndtw0\kerning0
+Crear una carpeta 
+\f1\fs28 \cb3 laboratorio-retrieval
+\f0\fs32 \cb1 . Puedes partir del c\'f3digo del laboratorio RAG sobre pgvector: necesitas el Postgres con pgvector, el script 
+\f1\fs28 \cb3 indexar
+\f0\fs32 \cb1  y la funci\'f3n 
+\f1\fs28 \cb3 search
+\f0\fs32 \cb1 .\
+\ls1\ilvl0\kerning1\expnd0\expndtw0 {\listtext	2	}\expnd0\expndtw0\kerning0
+Instalar lo mismo que en ese laboratorio y, adem\'e1s, el SDK de Langfuse:\
+\pard\tx940\tx1440\pardeftab720\li1440\fi-1440\sa160\partightenfactor0
+\ls1\ilvl1\cf2 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Python: 
+\f1\fs28 \cb3 pip install langfuse
+\f0\fs32 \cb1 .\
+\ls1\ilvl1\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+TypeScript: 
+\f1\fs28 \cb3 npm install langfuse
+\f0\fs32 \cb1 .\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa400\partightenfactor0
+\ls1\ilvl0\cf2 \kerning1\expnd0\expndtw0 {\listtext	3	}\expnd0\expndtw0\kerning0
+Crear una cuenta gratuita en Langfuse Cloud (o levantarlo en local con Docker) y un proyecto. Copia las claves al 
+\f1\fs28 \cb3 .env
+\f0\fs32 \cb1 :\uc0\u8232 
+\f1\fs28 \cf4 \cb3 OPENAI_API_KEY\cf2 =<tu clave del curso>\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\partightenfactor0
+\ls1\ilvl0\cf4 \kerning1\expnd0\expndtw0 {\listtext	4	}\expnd0\expndtw0\kerning0
+OPENAI_BASE_URL\cf2 =https://ai.commitacademy.io/v1\
+\ls1\ilvl0\cf4 \kerning1\expnd0\expndtw0 {\listtext	5	}\expnd0\expndtw0\kerning0
+MODELO\cf2 =fast\
+\ls1\ilvl0\cf4 \kerning1\expnd0\expndtw0 {\listtext	6	}\expnd0\expndtw0\kerning0
+MODELO_EMBEDDING\cf2 =embed\
+\ls1\ilvl0\cf4 \kerning1\expnd0\expndtw0 {\listtext	7	}\expnd0\expndtw0\kerning0
+DATABASE_URL\cf2 =postgresql://rag:rag@localhost:\cf4 5433\cf2 /rag\
+\ls1\ilvl0\cf4 \kerning1\expnd0\expndtw0 {\listtext	8	}\expnd0\expndtw0\kerning0
+LANGFUSE_PUBLIC_KEY\cf2 =<pk-...>\
+\ls1\ilvl0\cf4 \kerning1\expnd0\expndtw0 {\listtext	9	}\expnd0\expndtw0\kerning0
+LANGFUSE_SECRET_KEY\cf2 =<sk-...>\
+\ls1\ilvl0\cf4 \kerning1\expnd0\expndtw0 {\listtext	10	}\expnd0\expndtw0\kerning0
+LANGFUSE_HOST\cf2 =https://cloud.langfuse.com\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\partightenfactor0
+\ls1\ilvl0\cf2 \kerning1\expnd0\expndtw0 {\listtext	11	}\expnd0\expndtw0\kerning0
+\uc0\u8232 \u8232 
+\f0\fs32 \cb1 Si no puedes usar Langfuse, sirve un archivo 
+\f1\fs28 \cb3 trazas.jsonl
+\f0\fs32 \cb1  con una l\'ednea por fase (las mismas fases y campos que se piden abajo).\
+\pard\pardeftab720\sa160\partightenfactor0
+\cf2 El corpus\
+\pard\pardeftab720\sa400\partightenfactor0
+\cf2 Inventa una tienda (de electr\'f3nica, de bicis, de material deportivo...) y escribe entre 20 y 30 documentos cortos con 
+\f1\fs28 \cb3 id
+\f0\fs32 \cb1 , 
+\f1\fs28 \cb3 titulo
+\f0\fs32 \cb1 , 
+\f1\fs28 \cb3 fecha
+\f0\fs32 \cb1  y 
+\f1\fs28 \cb3 texto
+\f0\fs32 \cb1 . Tiene que ser inventada, para que cualquier dato correcto venga de tus documentos. Entre ellos tiene que haber, a prop\'f3sito:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa160\partightenfactor0
+\ls2\ilvl0\cf2 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Fichas de producto con un c\'f3digo exacto (
+\f1\fs28 \cb3 SKU-LPT1401
+\f0\fs32 \cb1 , 
+\f1\fs28 \cb3 BK-220
+\f0\fs32 \cb1 ...) con precio y stock. Que al menos dos productos se parezcan mucho y solo se distingan por el c\'f3digo.\
+\ls2\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Pol\'edticas escritas con vocabulario formal (devoluciones, garant\'eda, env\'edos, defectos de origen) sobre cosas que la gente pregunta de forma coloquial.\
+\ls2\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Un tema repartido en varios documentos, por ejemplo un producto que llega roto: afecta a env\'edos, garant\'eda y devoluciones.\
+\pard\pardeftab720\sa400\partightenfactor0
+\cf2 Con un documento por chunk basta.\
+\pard\pardeftab720\sa160\partightenfactor0
+\cf2 Las preguntas de prueba\
+\pard\pardeftab720\sa400\partightenfactor0
+\cf2 Escribe un archivo 
+\f1\fs28 \cb3 preguntas.json
+\f0\fs32 \cb1  con 10 preguntas, cada una con el 
+\f1\fs28 \cb3 id
+\f0\fs32 \cb1  del documento (o los documentos) que deber\'eda recuperar:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa160\partightenfactor0
+\ls3\ilvl0\cf2 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+3 preguntas vagas o coloquiales ("lo del reembolso", "me lleg\'f3 y no prende").\
+\ls3\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+3 preguntas con un c\'f3digo exacto ("precio y stock del SKU-LPT1401").\
+\ls3\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+2 preguntas cuya respuesta est\'e1 repartida en varios documentos.\
+\ls3\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+2 preguntas bien formuladas, que deber\'edan funcionar sin ayuda.\
+\pard\pardeftab720\sa160\partightenfactor0
+\cf2 Lo que tiene que hacer tu c\'f3digo\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa160\partightenfactor0
+\ls4\ilvl0\cf2 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+El contrato: todos los buscadores devuelven una lista de 
+\f1\fs28 \cb3 \{ id, titulo, texto, score \}
+\f0\fs32 \cb1  ordenada de mejor a peor. As\'ed cualquier modo se puede cambiar por otro.\
+\ls4\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+B\'fasqueda densa: 
+\f1\fs28 \cb3 denseSearch(pregunta, k)
+\f0\fs32 \cb1 , la b\'fasqueda en pgvector.\
+\ls4\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+El juez: 
+\f1\fs28 \cb3 judgeRewrite(pregunta, hits)
+\f0\fs32 \cb1  recibe la pregunta y los resultados de la b\'fasqueda densa y devuelve 
+\f1\fs28 \cb3 \{ rewrite: boolean, reason: string \}
+\f0\fs32 \cb1 , con salida estructurada. Solo si 
+\f1\fs28 \cb3 rewrite
+\f0\fs32 \cb1  es 
+\f1\fs28 \cb3 true
+\f0\fs32 \cb1  se llama a 
+\f1\fs28 \cb3 rewriteQuery(pregunta)
+\f0\fs32 \cb1  y se vuelve a buscar con la pregunta reescrita.\
+\ls4\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Multi-query: 
+\f1\fs28 \cb3 expandQuery(pregunta, n)
+\f0\fs32 \cb1  genera 
+\f1\fs28 \cb3 n
+\f0\fs32 \cb1  variantes (3 est\'e1 bien) desde \'e1ngulos distintos. Se busca con la original y con cada variante, y las listas se fusionan con RRF.\
+\ls4\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+B\'fasqueda por palabras clave en Postgres: a\'f1ade a la tabla 
+\f1\fs28 \cb3 chunks
+\f0\fs32 \cb1  una columna generada 
+\f1\fs28 \cb3 tsv
+\f0\fs32 \cb1  (
+\f1\fs28 \cb3 tsvector
+\f0\fs32 \cb1 ) con 
+\f1\fs28 \cb3 to_tsvector('spanish', titulo || ' ' || texto)
+\f0\fs32 \cb1  y un \'edndice GIN sobre ella, en 
+\f1\fs28 \cb3 esquema.sql
+\f0\fs32 \cb1  y con 
+\f1\fs28 \cb3 IF NOT EXISTS
+\f0\fs32 \cb1 . Despu\'e9s, 
+\f1\fs28 \cb3 keywordSearch(pregunta, k)
+\f0\fs32 \cb1  busca con 
+\f1\fs28 \cb3 tsv @@ consulta
+\f0\fs32 \cb1 , ordena por 
+\f1\fs28 \cb3 ts_rank(tsv, consulta)
+\f0\fs32 \cb1  y devuelve el mismo contrato que la b\'fasqueda densa. Postgres se encarga de pasar a min\'fasculas, quitar signos y reducir cada palabra a su ra\'edz ("devoluciones" y "devoluci\'f3n" cuentan como la misma). 
+\f1\fs28 \cb3 ts_rank
+\f0\fs32 \cb1  no es exactamente BM25, pero es la misma idea: punt\'faa por las palabras que coinciden, no por el significado.\
+\ls4\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+RRF a mano: 
+\f1\fs28 \cb3 rrf(listas, k = 60)
+\f0\fs32 \cb1  recibe varias listas y devuelve una sola, sin duplicados, ordenada por 
+\f1\fs28 \cb3 \uc0\u931  1 / (60 + posici\'f3n)
+\f0\fs32 \cb1 . Las posiciones empiezan en 1.\
+\ls4\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+B\'fasqueda h\'edbrida: 
+\f1\fs28 \cb3 hybridSearch(pregunta, k)
+\f0\fs32 \cb1  fusiona con 
+\f1\fs28 \cb3 rrf
+\f0\fs32 \cb1  la b\'fasqueda densa y la de palabras clave.\
+\ls4\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+El pipeline: 
+\f1\fs28 \cb3 answerQuestion(pregunta, modo)
+\f0\fs32 \cb1  con cuatro modos: 
+\f1\fs28 \cb3 dense
+\f0\fs32 \cb1 , 
+\f1\fs28 \cb3 rewrite
+\f0\fs32 \cb1 , 
+\f1\fs28 \cb3 multiquery
+\f0\fs32 \cb1  y 
+\f1\fs28 \cb3 hybrid
+\f0\fs32 \cb1 . Busca con el modo elegido, se queda con el top-3 y genera la respuesta pidiendo al modelo que use solo ese contexto.\
+\ls4\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Trazas: cada ejecuci\'f3n abre una traza con un 
+\f1\fs28 \cb3 session_id
+\f0\fs32 \cb1  y registra una fase por paso (documentos indexados, juez, reescritura o variantes, cada b\'fasqueda, fusi\'f3n y generaci\'f3n), con su input, output, tokens y latencia.\
+\ls4\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+La evaluaci\'f3n: un script 
+\f1\fs28 \cb3 evaluar
+\f0\fs32 \cb1  que pasa las 10 preguntas por los 4 modos y escribe una tabla con: pregunta, modo, ids del top-3, si acierta (alg\'fan documento esperado en el top-3), tokens totales y latencia. Al final, el porcentaje de aciertos, los tokens y la latencia media de cada modo.\
+\pard\pardeftab720\sa400\partightenfactor0
+\cf2 Tres pistas:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa160\partightenfactor0
+\ls5\ilvl0\cf2 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Pasa 
+\f1\fs28 \cb3 encoding_format: "float"
+\f0\fs32 \cb1  al pedir los embeddings. Con el formato por defecto, el servicio del curso devuelve vectores que no sirven.\
+\ls5\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Los scores de la b\'fasqueda densa (coseno) y los de 
+\f1\fs28 \cb3 ts_rank
+\f0\fs32 \cb1  no est\'e1n en la misma escala: por eso se fusionan por posici\'f3n con RRF y no sumando scores.\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa160\partightenfactor0
+\ls5\ilvl0
+\f1\fs28 \cf2 \cb3 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+plainto_tsquery
+\f0\fs32 \cb1  une las palabras con AND, as\'ed que una pregunta larga casi nunca encuentra nada. Para unirlas con OR: 
+\f1\fs28 \cb3 to_tsquery('spanish', replace(plainto_tsquery('spanish', $1)::text, '&', '|'))
+\f0\fs32 \cb1 .\
+\pard\pardeftab720\sa160\partightenfactor0
+\cf2 El diagn\'f3stico\
+\pard\pardeftab720\sa400\partightenfactor0
+\cf2 Para cada pregunta que falle en modo 
+\f1\fs28 \cb3 dense
+\f0\fs32 \cb1 , escribe en el 
+\f1\fs28 \cb3 README
+\f0\fs32 \cb1  en qu\'e9 pilar falla (si el dato existe en el \'edndice, si la pregunta est\'e1 bien formulada, si el chunk recuperado sirve o si la respuesta es adecuada) y qu\'e9 modo lo arregla, si alguno lo arregla.\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\fs40 \cf2 \uc0\u55357 \u56550  Entregable\
+\pard\pardeftab720\sa400\partightenfactor0
+
+\fs32 \cf2 El estudiante deber\'e1 enviar un archivo 
+\f1\fs28 \cb3 .zip
+\f0\fs32 \cb1  que contenga:\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa160\partightenfactor0
+\ls6\ilvl0\cf2 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\uc0\u55357 \u56507  El c\'f3digo fuente, el corpus, 
+\f1\fs28 \cb3 preguntas.json
+\f0\fs32 \cb1 , 
+\f1\fs28 \cb3 esquema.sql
+\f0\fs32 \cb1 , 
+\f1\fs28 \cb3 compose.yaml
+\f0\fs32 \cb1  y un 
+\f1\fs28 \cb3 README
+\f0\fs32 \cb1  breve con c\'f3mo indexar, ejecutar el pipeline y la evaluaci\'f3n, m\'e1s el diagn\'f3stico.\
+\ls6\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+\uc0\u55357 \u56522  La tabla de resultados de la evaluaci\'f3n (
+\f1\fs28 \cb3 resultados.csv
+\f0\fs32 \cb1  o 
+\f1\fs28 \cb3 resultados.md
+\f0\fs32 \cb1 ).\
+\pard\pardeftab720\sa240\partightenfactor0
+
+\fs40 \cf2 \uc0\u55357 \u56594  Buenas pr\'e1cticas\
+\pard\tx220\tx720\pardeftab720\li720\fi-720\sa160\partightenfactor0
+\ls7\ilvl0
+\fs32 \cf2 \kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+No incluir el 
+\f1\fs28 \cb3 .env
+\f0\fs32 \cb1  ni las carpetas de dependencias (
+\f1\fs28 \cb3 .venv
+\f0\fs32 \cb1 , 
+\f1\fs28 \cb3 node_modules
+\f0\fs32 \cb1 ) en el 
+\f1\fs28 \cb3 .zip
+\f0\fs32 \cb1 .\
+\ls7\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+No mostrar las claves del curso ni las de Langfuse en las capturas.\
+\ls7\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Indexar una sola vez. Cada ejecuci\'f3n de 
+\f1\fs28 \cb3 evaluar
+\f0\fs32 \cb1  hace unas 40 respuestas m\'e1s el juez y las variantes: prueba primero con 2 preguntas antes de lanzar las 10.\
+\ls7\ilvl0\kerning1\expnd0\expndtw0 {\listtext	\uc0\u8226 	}\expnd0\expndtw0\kerning0
+Apagar el contenedor al terminar con 
+\f1\fs28 \cb3 docker compose down
+\f0\fs32 \cb1 .}
