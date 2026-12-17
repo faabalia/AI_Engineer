@@ -1,0 +1,28 @@
+{
+  "name": "laboratorio-retrieval",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "indexar": "tsx src/indexar.ts",
+    "preguntar": "tsx src/preguntar.ts",
+    "evaluar": "tsx src/evaluar.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "langfuse": "^3.39.2",
+    "openai": "^6.49.0",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.16",
+    "vitest": "^4.1.12"
+  }
+}
