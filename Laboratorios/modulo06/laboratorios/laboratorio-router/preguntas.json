@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "tipo": "vaga",
+    "pregunta": "lo del reembolso, ¿cuánto tardan en devolverme el dinero?",
+    "docs_esperados": [17]
+  },
+  {
+    "id": 2,
+    "tipo": "vaga",
+    "pregunta": "me llegó la caja toda abollada y no sé qué hacer",
+    "docs_esperados": [15]
+  },
+  {
+    "id": 3,
+    "tipo": "vaga",
+    "pregunta": "si compro algo y luego no me convence, ¿puedo devolverlo?",
+    "docs_esperados": [11]
+  },
+  {
+    "id": 4,
+    "tipo": "codigo",
+    "pregunta": "precio y stock de la BK-225",
+    "docs_esperados": [2]
+  },
+  {
+    "id": 5,
+    "tipo": "codigo",
+    "pregunta": "¿cuántos lúmenes tiene el SKU-LUZ301 y cuánto cuesta?",
+    "docs_esperados": [6]
+  },
+  {
+    "id": 6,
+    "tipo": "codigo",
+    "pregunta": "¿quedan cascos CS-54 en talla L?",
+    "docs_esperados": [8]
+  },
+  {
+    "id": 7,
+    "tipo": "repartida",
+    "pregunta": "Me ha llegado la bici eléctrica EB-500 con el cuadro roto: ¿cuánto tiempo tengo para avisar, qué puedo pedir y cuánto me devolverían?",
+    "docs_esperados": [15, 16, 17]
+  },
+  {
+    "id": 8,
+    "tipo": "repartida",
+    "pregunta": "Si devuelvo una bici que pagué a plazos dentro del plazo legal, ¿qué pasa con la financiación y cuándo me devuelven el dinero?",
+    "docs_esperados": [11, 17, 24]
+  },
+  {
+    "id": 9,
+    "tipo": "bien_formulada",
+    "pregunta": "¿Cuál es el plazo para ejercer el derecho de desistimiento y quién asume los costes de devolución?",
+    "docs_esperados": [11]
+  },
+  {
+    "id": 10,
+    "tipo": "bien_formulada",
+    "pregunta": "¿Cuántos años de garantía comercial tiene la batería de una bicicleta eléctrica?",
+    "docs_esperados": [13]
+  }
+]

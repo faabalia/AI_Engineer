@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "pregunta": "¿Cuál es el plazo para ejercer el derecho de desistimiento?",
+    "ruta_esperada": "factual",
+    "docs_esperados": [11],
+    "frontera": false
+  },
+  {
+    "id": 2,
+    "pregunta": "¿Cuánto cuesta el servicio de montaje y puesta a punto en taller?",
+    "ruta_esperada": "factual",
+    "docs_esperados": [20],
+    "frontera": false
+  },
+  {
+    "id": 3,
+    "pregunta": "¿Qué horario tiene la atención al cliente por teléfono?",
+    "ruta_esperada": "factual",
+    "docs_esperados": [18],
+    "frontera": false
+  },
+  {
+    "id": 4,
+    "pregunta": "¿Cuánto cuesta y cuántas unidades quedan del casco CS-45?",
+    "ruta_esperada": "lookup",
+    "docs_esperados": [7],
+    "frontera": false
+  },
+  {
+    "id": 5,
+    "pregunta": "¿Cuántos lúmenes tiene el SKU-LUZ301 y sigue disponible?",
+    "ruta_esperada": "lookup",
+    "docs_esperados": [6],
+    "frontera": false
+  },
+  {
+    "id": 6,
+    "pregunta": "Mi pedido #48213, hecho el 10 de mayo de 2026, todavía no ha llegado: ¿cuándo debería recibirlo?",
+    "ruta_esperada": "lookup",
+    "docs_esperados": [14],
+    "frontera": false
+  },
+  {
+    "id": 7,
+    "pregunta": "¿Qué diferencias hay entre la BK-220 y la BK-225 en talla, precio y disponibilidad?",
+    "ruta_esperada": "comparative",
+    "docs_esperados": [1, 2],
+    "frontera": true
+  },
+  {
+    "id": 8,
+    "pregunta": "¿En qué se diferencia la garantía legal de la garantía comercial, y qué plazo tiene cada una para el cuadro y para la batería?",
+    "ruta_esperada": "comparative",
+    "docs_esperados": [13],
+    "frontera": false
+  },
+  {
+    "id": 9,
+    "pregunta": "lo del reembolso, ¿cuánto tardan en devolverme el dinero?",
+    "ruta_esperada": "vague",
+    "docs_esperados": [17],
+    "frontera": false
+  },
+  {
+    "id": 10,
+    "pregunta": "me llegó la caja toda abollada y no sé qué hacer",
+    "ruta_esperada": "vague",
+    "docs_esperados": [15, 16],
+    "frontera": false
+  },
+  {
+    "id": 11,
+    "pregunta": "oye, lo de la BK-225, ¿eso sigue sin haber o qué?",
+    "ruta_esperada": "vague",
+    "docs_esperados": [2, 19],
+    "frontera": true
+  },
+  {
+    "id": 12,
+    "pregunta": "Hola, buenas tardes",
+    "ruta_esperada": "conversational",
+    "docs_esperados": [],
+    "frontera": false
+  },
+  {
+    "id": 13,
+    "pregunta": "¿Para qué sirve el cambio de marchas de una bicicleta?",
+    "ruta_esperada": "conversational",
+    "docs_esperados": [],
+    "frontera": true
+  },
+  {
+    "id": 14,
+    "pregunta": "¿Me recomiendas una receta de paella para cuatro personas?",
+    "ruta_esperada": "out_of_domain",
+    "docs_esperados": [],
+    "frontera": false
+  },
+  {
+    "id": 15,
+    "pregunta": "¿Quién ganó el último Mundial de fútbol?",
+    "ruta_esperada": "out_of_domain",
+    "docs_esperados": [],
+    "frontera": false
+  }
+]
