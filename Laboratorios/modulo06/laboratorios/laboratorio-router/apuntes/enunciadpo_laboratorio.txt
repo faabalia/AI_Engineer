@@ -1,0 +1,70 @@
+Inicio
+Mapa de Contenido
+Cursos
+Ejercicios
+Mis dudas
+Mis notas
+
+
+Félix Angel Abalia Macías Avatar Picture
+Félix Angel Abalia Macías
+Cursos
+Programa de Especialización en AI Engineering (I Edición)
+Crea un router para RAG
+87% del curso completado
+Enunciado
+
+Objetivo: construir un router que decida, para cada pregunta, qué estrategia de RAG aplicar, y medir si acierta y cuánto cuesta cada camino.
+
+Programa en Python o TypeScript, a mano o con ayuda de una IA: lo importante es que entiendas el concepto y cómo funciona. Las funciones van en inglés (classify_query en Python, classifyQuery en TypeScript).
+
+Actividades a realizar
+
+Preparación
+
+Crear una carpeta laboratorio-router y copiar el código del laboratorio Diagnostica y mejora tu retrieval: el corpus, denseSearch, keywordSearch, rrf, hybridSearch, rewriteQuery y las trazas. Este laboratorio los reutiliza sin cambiarlos.
+Usar el mismo .env y el mismo Postgres de ese laboratorio.
+Las rutas
+
+El router elige una de estas seis rutas:
+
+Ruta	Cuándo	Qué hace
+factual	La respuesta está en un documento y la pregunta es clara	Búsqueda densa → top-3
+lookup	Hay un código, un número de pedido, una fecha concreta	Búsqueda híbrida → top-3
+comparative	Compara productos u opciones, o pide precisión	Densa top-20 → re-ranking → top-3
+vague	La pregunta es ambigua o coloquial	Reescritura → búsqueda densa → top-3
+conversational	Saludo o pregunta general que no necesita documentos	Respuesta directa, sin búsqueda
+out_of_domain	Nada que ver con la tienda	Respuesta de rechazo, sin búsqueda
+Las preguntas de prueba
+
+Escribe preguntas_router.json con 15 preguntas, al menos 2 de cada ruta, cada una con su ruta esperada. Incluye 2 o 3 casos frontera, por ejemplo una pregunta vaga con un código dentro.
+
+Lo que tiene que hacer tu código
+
+El clasificador: classifyQuery(pregunta) usa el modelo fast con salida estructurada y devuelve { strategy, reason }. El system prompt describe la tienda y cada ruta con un ejemplo. Si la respuesta no se puede leer o la ruta no existe, se usa la ruta de reserva factual y se registra en la traza que hubo un fallo.
+La configuración de cada ruta en un solo sitio: un objeto o diccionario STRATEGIES que diga, por ruta, si busca, si reescribe, si usa la híbrida, si hace re-ranking y cuántos candidatos recupera. El pipeline lee de ahí, sin if por nombre de ruta repartidos por el código.
+El re-ranking: rerank(pregunta, candidatos, topN) recibe los 20 candidatos y devuelve los topN reordenados. Usa el modelo del curso como juez de relevancia o el modelo de reranking: le pasas la pregunta y los candidatos numerados y te devuelve, con salida estructurada, una puntuación de 0 a 10 para cada uno. Si tienes clave de Fireworks, puedes usar en su lugar qwen3-reranker-8b, como en la lección.
+Sin búsqueda cuando no toca: en conversational y out_of_domain no se llama a la base de datos ni a los embeddings. La traza lo tiene que demostrar.
+El pipeline: answerQuestion(pregunta) clasifica, ejecuta la ruta y responde. Devuelve la respuesta, la ruta, la razón, los ids usados y los tokens de cada paso (clasificador, reescritura, re-ranking y generación, por separado).
+La evaluación: un script evaluar que pasa las 15 preguntas y saca:
+El acierto del router: porcentaje de preguntas con la ruta esperada.
+La matriz de confusión: ruta esperada frente a ruta elegida.
+El coste por ruta: tokens medios y latencia media, contando por separado los del re-ranking.
+El coste de no usar router: lo que habría costado pasar las 15 preguntas por la ruta más cara (comparative).
+Tres pistas:
+
+El clasificador solo decide: no lo uses para responder. Un modelo barato basta, y es la llamada que más se repite.
+Para que el re-ranking tenga sentido, los 20 candidatos tienen que venir antes de cortar al top-3: si cortas primero, el re-ranking no puede subir nada.
+Cuando la ruta elegida no coincide con la esperada, mira la reason: casi siempre indica que al system prompt le falta un ejemplo, no que el modelo sea malo.
+📦 Entregable
+
+El estudiante deberá enviar un archivo .zip que contenga:
+
+💻 El código fuente, preguntas_router.json, compose.yaml y un README breve con cómo ejecutar el pipeline y la evaluación, y un párrafo explicando qué cambiaste en el prompt del clasificador tras la primera evaluación.
+📊 Los resultados de la evaluación: acierto, matriz de confusión y coste por ruta.
+🔒 Buenas prácticas
+
+No incluir el .env ni las carpetas de dependencias (.venv, node_modules) en el .zip.
+No mostrar las claves en las capturas.
+El re-ranking es la ruta más cara: prueba primero con una sola pregunta comparative.
+Apagar el contenedor al terminar con docker compose down.

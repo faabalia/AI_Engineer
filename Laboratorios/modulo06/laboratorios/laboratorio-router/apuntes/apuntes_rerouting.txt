@@ -1,0 +1,116 @@
+Re-Routing en Pipelines RAG: Enrutamiento Inteligente de Consultas
+
+¿Qué es el Re-Routing?
+
+El re-routing es una estrategia que actúa como adaptador inteligente dentro de un pipeline RAG. Su función es decidir qué modelo o qué camino de ejecución seguir dependiendo de la solicitud recibida. A diferencia del re-ranking (clasificación de resultados) o el rewriting (reescritura de consultas), el re-routing opera a nivel de orquestación: determina cómo procesar la pregunta antes de buscar cualquier respuesta.
+
+Arquitectura del Pipeline
+
+El pipeline se estructura en rutas diferenciadas según la naturaleza de la consulta:
+
+Factual: La respuesta se encuentra directamente en la base de datos vectorial. Se recuperan los top-3 documentos más relevantes y se genera la respuesta.
+Lookup: Se aplica búsqueda híbrida (vectorial + BM25 + RRF), adecuada para consultas con más contexto o especificidad.
+Comparative: Equivale a la estrategia de re-ranking vista anteriormente: se generan ~20 candidatos y se aplica un cross-encoder para clasificarlos.
+Vague: La consulta es ambigua. Se activa primero un paso de reescritura antes de proceder con la búsqueda.
+Conversational: La consulta no requiere búsqueda (ej. "¿cuál es la capital de Alemania?"). El modelo responde directamente.
+Out-of-domain: La consulta está fuera del dominio del sistema. Se devuelve una respuesta vacía o de rechazo.
+Estas rutas son 100% personalizables. Se pueden añadir, eliminar o combinar estrategias según el caso de uso.
+
+Paso 1: Clasificación de la Ruta
+
+El primer paso utiliza un modelo económico y rápido (en este caso, gemini-1.5-flash o similar) cuya única responsabilidad es clasificar la consulta y devolver la ruta correcta. No genera respuestas al usuario.
+
+El system prompt se configura para el dominio específico (ej. tienda de computadoras "ByShop") e instruye al modelo a devolver un JSON con la estrategia seleccionada y la razón:
+
+decision = step_1_classify(question)  # Retorna: { "strategy": "vague", "reason": "..." }
+
+Si el parseo del JSON falla, se aplica un fallback seguro.
+
+Paso 2: Decisión de Búsqueda
+
+Con la decisión tomada, el pipeline evalúa si se necesita recuperar documentos:
+
+if decision.retrieval == "none":
+    return direct_response(question, decision)
+else:
+    return retrieval_response(question, decision, strategy)
+
+Respuesta directa (sin búsqueda): Se usa para rutas conversational y out-of-domain. El system prompt varía según el tipo — responde con normalidad o indica que la consulta está fuera del alcance del sistema.
+
+Paso 3: Reescritura de la Consulta (si aplica)
+
+Si la ruta es vague, se activa el paso de rewriting antes de buscar:
+
+if strategy.needs_rewrite:
+    query = rewrite_query(original_question)
+    # "lo del reembolso" → "¿cuál es el proceso para solicitar un reembolso
+    #  de un pedido y en qué plazo se procesa la devolución?"
+
+El modelo reescribe la pregunta de forma semánticamente rica para optimizar la búsqueda vectorial.
+
+Paso 4: Recuperación de Candidatos
+
+Dependiendo de la estrategia, se aplica búsqueda densa o híbrida:
+
+if not strategy.hybrid:
+    candidates = dense_search(query)          # Solo PGVector
+else:
+    dense_results = dense_search(query)
+    lexical_results = bm25_search(query)
+    candidates = reciprocal_rank_fusion(dense_results, lexical_results)
+
+La búsqueda híbrida combina similitud vectorial con BM25 y aplica RRF (Reciprocal Rank Fusion) para fusionar los rankings.
+
+Paso 5: Re-Ranking (opcional)
+
+Si la estrategia lo requiere, se aplica un cross-encoder sobre los candidatos recuperados:
+
+if strategy.needs_rerank:
+    ranked_docs = rerank(candidates, model="qwen3-reranker-8b")
+
+top_docs = ranked_docs[:TOP_K]  # Configurable, típicamente top-3
+
+Paso 6: Generación de Respuesta Final
+
+Con los documentos filtrados y ordenados, se genera la respuesta usando un modelo más capaz (ej. gpt-4o-mini):
+
+response = generate_answer(
+    question=query,
+    context=top_docs,
+    model="gpt-4o-mini"
+)
+
+Ejemplo de Ejecución
+
+Consulta vaga: "lo del reembolso"
+
+Clasificación: vague
+Razón: menciona reembolso pero sin contexto de compra ni detalle concreto
+Estrategia: dense + rewrite, sin re-ranking
+Query reescrita: "¿cuál es el proceso para solicitar un reembolso de un 
+  pedido realizado en la tienda y en qué plazo se procesa el dinero devuelto?"
+Documentos recuperados: 3 (scores: 0.58, 0.57, 0.54)
+
+Consulta con contexto: "Mi notepad se extravió en el envío #12345, fecha 10 de mayo de 2026"
+
+Clasificación: lookup
+Razón: incluye número de pedido y fecha, requiere consulta específica
+Estrategia: hybrid search, top-5 candidatos → top-3 resultado
+
+Consideraciones de Implementación
+
+Diagnóstico del dominio: Todas estas estrategias funcionan únicamente si están alineadas con el caso de uso. Si el concepto de "reembolso" no existe en el sistema, el router no puede enrutarlo correctamente.
+Modelos económicos para decisiones: El paso de clasificación no necesita un modelo potente. Usar modelos rápidos y baratos aquí reduce costos sin sacrificar calidad en la decisión.
+Trazabilidad: Cada paso del pipeline registra qué estrategia se aplicó, qué documentos se recuperaron y con qué scores, lo que facilita el debugging en producción.
+Composabilidad: Las estrategias internas (densa, híbrida, RRF, re-ranking) son intercambiables. Se puede sustituir BM25 por RRF puro, agregar multi-query, o combinar varias técnicas según el volumen y naturaleza de los documentos.
+Este patrón de re-routing representa una de las arquitecturas RAG más cercanas a sistemas en producción real: un piloto inteligente que delibera la ruta óptima antes de ejecutar cualquier búsqueda.
+
+Código del ejemplo
+
+Descarga el código de esta lección: m6-routing.zip
+
+Necesitas Node 22.18 o superior, pnpm y Docker. Descomprime el zip y, dentro de la carpeta, ejecuta pnpm install, copia .env.example a .env y pon tu clave del curso en OPENAI_API_KEY. También necesitas una clave propia de Fireworks en FIREWORKS_API_KEY, porque sus modelos no están en el servicio del curso. Después lanza pnpm lab:up para preparar la base de datos y pnpm pipeline:routing para ejecutar el ejemplo.
+
+La lección usa los modelos de OpenAI, pero el código viene configurado para el servicio del curso, que es compatible, así que no necesitas una cuenta de OpenAI. Los resultados pueden variar respecto a los de la lección. Si prefieres usar tu cuenta, cambia a la opción 2 del .env.
+
+El código está en TypeScript; las rutas y sus estrategias están en routing.ts. El README.md explica cada paso y qué puedes probar.
