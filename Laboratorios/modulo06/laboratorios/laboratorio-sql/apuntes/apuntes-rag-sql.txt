@@ -1,0 +1,127 @@
+RAG con SQL: Generación y Validación Segura de Consultas con LLM
+
+Este artículo cubre una estrategia de RAG orientada a casos de uso donde se necesitan resultados exactos y sin ambigüedad: consultas sobre bases de datos relacionales. En lugar de recuperar documentos, el sistema genera y valida consultas SQL de forma segura antes de ejecutarlas.
+
+Arquitectura del Pipeline: 6 Fases
+
+El flujo completo se divide en seis fases encadenadas:
+
+Entrada — La pregunta del usuario en lenguaje natural.
+Esquema — Extracción del catálogo de tablas desde la base de datos.
+Borrador — Un LLM decide si la pregunta requiere SQL o documentos.
+Validación — Tres capas: forma, plan y ejecución en sandbox.
+Ejecución — Lanzamiento seguro de la query validada.
+Respuesta — Un LLM convierte el resultado en lenguaje natural.
+La lógica es agnóstica al motor: aplica igual para PostgreSQL, MySQL u otros.
+
+Fase 1: Extracción del Esquema
+
+El pipeline arranca con una configuración estática donde se declaran las tablas permitidas (por ejemplo: productos, clientes, pedidos, pedidos_items) y otros límites como máximo de registros o costo de plan.
+
+const ALLOWED_TABLES = ['productos', 'clientes', 'pedidos', 'pedidos_items'];
+const MAX_ROWS = 500;
+
+La función describeTables() ejecuta una query de introspección sobre el esquema de Postgres para extraer la estructura de esas tablas. Es SQL que tú controlas, no el LLM.
+
+Antes de continuar, el sistema verifica que todas las tablas configuradas existen realmente en la base de datos. Si alguna falta, se aborta con un error claro. Este es el primer filtro de validación.
+
+Fase 2: Borrador con LLM
+
+Con el esquema extraído, se construye un schema_prompt que incluye:
+
+La fecha actual.
+Las columnas y relaciones de las tablas en formato texto.
+Reglas de negocio (opcional pero recomendado): por ejemplo, "excluir pedidos cancelados del cálculo de facturación".
+El system prompt le indica al LLM que actúa como traductor de lenguaje natural a SQL para PostgreSQL, y que solo puede usar las tablas del esquema proporcionado.
+
+La respuesta del LLM se fuerza a un JSON estructurado con tres campos obligatorios:
+
+{
+  "route": "sql | documents",
+  "reason": "Explicación de la decisión",
+  "sql": "SELECT ..."
+}
+
+Si route es documents, el pipeline redirige a las estrategias de RAG con vectores. Si es sql, continúa hacia la validación.
+
+Fase 3: Validación en Tres Capas
+
+Capa 1 — Forma (Shape Validation)
+
+Validación determinista mediante expresiones regulares. Se rechazan queries que contengan:
+
+Caracteres no permitidos (; múltiples, $, comentarios -- o /* */).
+Keywords peligrosos: DELETE, UPDATE, INSERT, DROP, ALTER.
+Cualquier cosa que no sea una sentencia SELECT.
+// Ejemplo de reglas de rechazo
+if (/--|\/\*/.test(sql)) return { error: 'Comentarios no permitidos' };
+if (/\b(DELETE|UPDATE|INSERT|DROP)\b/i.test(sql)) return { error: 'Solo se permite SELECT' };
+
+Si la función retorna null, la query pasa a la siguiente capa.
+
+Capa 2 — Plan (Query Plan)
+
+Se ejecuta EXPLAIN (FORMAT JSON) sobre la query. Esto verifica que PostgreSQL puede parsear y planificar la consulta correctamente, sin ejecutarla.
+
+Sobre el plan resultante se aplican reglas de negocio adicionales:
+
+Tablas permitidas: si el plan referencia una tabla fuera de ALLOWED_TABLES, se rechaza aunque el SQL sea sintácticamente correcto.
+Costo máximo: si el costo estimado del plan supera el umbral configurado, se rechaza.
+Capa 3 — Ejecución en Sandbox
+
+La query se ejecuta envuelta en una subquery para contenerla:
+
+SELECT * FROM (<tu_query>) AS sandbox_result LIMIT 500
+
+Adicionalmente, la conexión se configura con permisos de solo lectura y se incluye un ROLLBACK automático ante cualquier fallo.
+
+Auto-reparación (Fase 4)
+
+Si cualquier capa de validación rechaza la query, el sistema evalúa si el error es reparable. En ese caso, vuelve al LLM con contexto adicional:
+
+"Tu query anterior fue [SQL]. PostgreSQL la rechazó por [razón]. Devuelve la versión corregida."
+
+Si la query reparada pasa la validación, continúa. El número de intentos queda registrado en el trace.
+
+Fase 5: Ejecución y Fase 6: Respuesta Final
+
+Con la query validada, se ejecuta y se obtienen los resultados. Luego se pasa al LLM final con:
+
+La pregunta original del usuario.
+El SQL ejecutado.
+Los resultados de la query.
+Si la respuesta fue truncada por el límite de filas.
+El system prompt de esta fase instruye al modelo a responder con los números exactos, sin redondear ni interpretar, en el idioma del usuario.
+
+Ejemplo en Acción
+
+Pregunta: ¿Cuánto facturamos en el primer trimestre de 2025 por provincia, de mayor a menor?
+
+El sistema:
+
+Extrae el esquema de pedidos_items y clientes.
+Genera un SQL con GROUP BY provincia, ORDER BY facturacion DESC, excluyendo pedidos cancelados.
+Valida en un intento (sin necesidad de reparación).
+Devuelve 7 registros con el ranking por provincia.
+El SQL generado puede copiarse y ejecutarse directamente en cualquier cliente de PostgreSQL, obteniendo el mismo resultado.
+
+Puntos Clave del Diseño
+
+Aspecto	Decisión
+Tablas accesibles	Lista blanca estática en configuración
+Validación de forma	Expresiones regulares, sin LLM
+Validación de plan	EXPLAIN nativo de PostgreSQL
+Ejecución segura	Subquery + rol de solo lectura + rollback
+Auto-reparación	Máximo N intentos con feedback al LLM
+Respuesta final	LLM separado, solo para formatear
+Este enfoque garantiza que el LLM nunca ejecuta directamente nada: genera texto, y el sistema determinista decide si ese texto es seguro para ejecutar.
+
+Código del ejemplo
+
+Descarga el código de esta lección: m6-rag-sql.zip
+
+Necesitas Node 22.18 o superior, pnpm y Docker. Descomprime el zip y, dentro de la carpeta, ejecuta pnpm install, copia .env.example a .env y pon tu clave del curso en OPENAI_API_KEY. Después lanza pnpm lab:up para preparar la base de datos y pnpm pipeline:text-sql para ejecutar el ejemplo.
+
+La lección usa los modelos de OpenAI, pero el código viene configurado para el servicio del curso, que es compatible, así que no necesitas una cuenta de OpenAI. Los resultados pueden variar respecto a los de la lección. Si prefieres usar tu cuenta, cambia a la opción 2 del .env.
+
+El código limita el resultado a 50 filas, no a 500. Con pnpm pipeline:text-sql:eval compruebas si los números son correctos. El README.md explica cada paso y qué puedes probar.

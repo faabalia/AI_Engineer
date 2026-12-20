@@ -1,0 +1,33 @@
+{
+  "name": "laboratorio-sql",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "probar:borrador": "tsx src/probar-borrador.ts",
+    "typecheck": "tsc --noEmit",
+    "preguntar": "tsx src/preguntar.ts",
+    "pruebas": "tsx src/pruebas.ts",
+    "demo:reparacion": "tsx src/demo-reparacion.ts",
+    "test:watch": "vitest",
+    "test:integracion": "vitest run -c vitest.integration.config.ts",
+    "test:todo": "npm run -s typecheck && vitest run && vitest run -c vitest.integration.config.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "openai": "^7.80.0",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

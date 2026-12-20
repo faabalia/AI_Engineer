@@ -1,0 +1,8 @@
+# Secretos y dependencias (nunca van al repo ni al zip)
+.env
+node_modules/
+.venv/
+
+# Generados
+*.zip
+.DS_Store
