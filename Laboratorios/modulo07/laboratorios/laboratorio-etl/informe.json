@@ -1,0 +1,66 @@
+{
+  "loaded": [
+    {
+      "id": "pdf-politica-privacidad",
+      "source": "pdf",
+      "title": "Política de privacidad y protección de datos"
+    },
+    {
+      "id": "pdf-manual-urgencias",
+      "source": "pdf",
+      "title": "Manual de urgencias veterinarias"
+    },
+    {
+      "id": "pdf-retribucion-guardias",
+      "source": "pdf",
+      "title": "Política de retribución de guardias"
+    },
+    {
+      "id": "web-vacunacion-cachorros",
+      "source": "web",
+      "title": "Vacunación de cachorros"
+    },
+    {
+      "id": "web-cuidados-postoperatorio",
+      "source": "web",
+      "title": "Cuidados tras una operación"
+    },
+    {
+      "id": "web-citas-cancelaciones",
+      "source": "web",
+      "title": "Citas y cancelaciones"
+    },
+    {
+      "id": "ticket-TK-1001",
+      "source": "ticket",
+      "title": "Ticket TK-1001 - Consulta general"
+    },
+    {
+      "id": "ticket-TK-1002",
+      "source": "ticket",
+      "title": "Ticket TK-1002 - Vacunación"
+    },
+    {
+      "id": "ticket-TK-1003",
+      "source": "ticket",
+      "title": "Ticket TK-1003 - Urgencias"
+    },
+    {
+      "id": "ticket-TK-1004",
+      "source": "ticket",
+      "title": "Ticket TK-1004 - Cirugía"
+    },
+    {
+      "id": "ticket-TK-1005",
+      "source": "ticket",
+      "title": "Ticket TK-1005 - Consulta general"
+    }
+  ],
+  "errors": [
+    {
+      "sourceId": "pdf-calendario-vacunacion",
+      "phase": "transform",
+      "message": "El fichero no es un PDF válido: no empieza por \"%PDF-\" (empieza por \"Calendario d\")"
+    }
+  ]
+}

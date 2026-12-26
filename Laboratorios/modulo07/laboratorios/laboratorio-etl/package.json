@@ -1,0 +1,36 @@
+{
+  "name": "laboratorio-etl",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generar-fuentes": "tsx scripts/generar-fuentes.ts",
+    "pipeline": "tsx src/main.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "test:integracion": "vitest run -c vitest.integration.config.ts",
+    "test:todo": "npm run -s typecheck && vitest run && vitest run -c vitest.integration.config.ts",
+    "exportar": "tsx scripts/exportar-ejemplos.ts"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "dotenv": "^18.0.10",
+    "pg": "^8.23.1",
+    "turndown": "^7.2.5",
+    "unpdf": "^3.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pdfkit": "^0.17.7",
+    "@types/pg": "^8.23.1",
+    "@types/turndown": "^5.0.6",
+    "pdfkit": "^0.21.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^4.1.12"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

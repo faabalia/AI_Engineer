@@ -1,0 +1,14 @@
+[
+  { "id": "pdf-politica-privacidad", "type": "pdf", "path": "fuentes/pdf/politica-privacidad.pdf", "allowedGroups": ["empleados"] },
+  { "id": "pdf-manual-urgencias", "type": "pdf", "path": "fuentes/pdf/manual-urgencias.pdf", "allowedGroups": ["empleados"] },
+  { "id": "pdf-retribucion-guardias", "type": "pdf", "path": "fuentes/pdf/politica-retribucion-guardias.pdf", "allowedGroups": ["directivos"] },
+  { "id": "pdf-calendario-vacunacion", "type": "pdf", "path": "fuentes/pdf/calendario-vacunacion.pdf", "allowedGroups": ["empleados"] },
+  { "id": "web-vacunacion-cachorros", "type": "web", "path": "fuentes/web/vacunacion-cachorros.html", "allowedGroups": ["empleados", "clientes"] },
+  { "id": "web-cuidados-postoperatorio", "type": "web", "path": "fuentes/web/cuidados-postoperatorio.html", "allowedGroups": ["empleados", "clientes"] },
+  { "id": "web-citas-cancelaciones", "type": "web", "path": "fuentes/web/citas-y-cancelaciones.html", "allowedGroups": ["empleados", "clientes"] },
+  { "id": "ticket-TK-1001", "type": "ticket", "path": "fuentes/tickets.json", "ticketId": "TK-1001", "allowedGroups": ["empleados"] },
+  { "id": "ticket-TK-1002", "type": "ticket", "path": "fuentes/tickets.json", "ticketId": "TK-1002", "allowedGroups": ["empleados"] },
+  { "id": "ticket-TK-1003", "type": "ticket", "path": "fuentes/tickets.json", "ticketId": "TK-1003", "allowedGroups": ["empleados"] },
+  { "id": "ticket-TK-1004", "type": "ticket", "path": "fuentes/tickets.json", "ticketId": "TK-1004", "allowedGroups": ["empleados"] },
+  { "id": "ticket-TK-1005", "type": "ticket", "path": "fuentes/tickets.json", "ticketId": "TK-1005", "allowedGroups": ["empleados"] }
+]

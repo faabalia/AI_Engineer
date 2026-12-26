@@ -1,0 +1,56 @@
+[
+  {
+    "id": "TK-1001",
+    "product": "Consulta general",
+    "status": "closed",
+    "updatedAt": "2026-11-03T10:15:00Z",
+    "messages": [
+      { "author": "Marta Ibáñez", "text": "Hola, soy Marta Ibáñez. Mi perro Toby lleva dos días sin comer. ¿Pueden llamarme al 612 345 678?" },
+      { "author": "Soporte", "text": "Hola Marta, gracias por escribir. Le damos cita mañana a las 10:00 con la Dra. Vidal." },
+      { "author": "Marta Ibáñez", "text": "Perfecto, ahí estaremos. Gracias." }
+    ]
+  },
+  {
+    "id": "TK-1002",
+    "product": "Vacunación",
+    "status": "open",
+    "updatedAt": "2026-11-10T16:40:00Z",
+    "messages": [
+      { "author": "Jorge Salas", "text": "Buenas tardes, soy Jorge Salas. Se me ha pasado la fecha de la vacuna de la rabia de mi gata Luna. Mi teléfono es +34 655 11 22 33." },
+      { "author": "Soporte", "text": "Hola Jorge. Puede venir cualquier tarde sin cita, la vacuna se pone en el momento." }
+    ]
+  },
+  {
+    "id": "TK-1003",
+    "product": "Urgencias",
+    "status": "closed",
+    "updatedAt": "2026-11-14T23:05:00Z",
+    "messages": [
+      { "author": "Lucía Ferrer", "text": "Mi cachorro se ha comido una tableta de chocolate. Soy Lucía Ferrer, llámenme al 698-765-432 por favor." },
+      { "author": "Soporte", "text": "Lucía, traiga ahora mismo a su cachorro. El veterinario de guardia le espera." },
+      { "author": "Lucía Ferrer", "text": "Voy en diez minutos." },
+      { "author": "Soporte", "text": "Lo hemos atendido y está estable. Gracias por avisar tan rápido, Lucía." }
+    ]
+  },
+  {
+    "id": "TK-1004",
+    "product": "Cirugía",
+    "status": "open",
+    "updatedAt": "2026-11-20T09:30:00Z",
+    "messages": [
+      { "author": "Andrés Pons", "text": "Soy Andrés Pons. Mi gato Simba fue operado ayer y la herida está algo roja. Mi móvil: 677 889 900." },
+      { "author": "Soporte", "text": "Hola Andrés. Un poco de rojez es normal, pero revise que no haya pus. Si tiene dudas, tráigalo y lo vemos." }
+    ]
+  },
+  {
+    "id": "TK-1005",
+    "product": "Consulta general",
+    "status": "pending",
+    "updatedAt": "2026-11-25T12:00:00Z",
+    "messages": [
+      { "author": "Carmen Ortuño", "text": "Hola, soy Carmen Ortuño y necesito cambiar la cita del jueves. Pueden escribirme o llamarme al 644 555 321." },
+      { "author": "Soporte", "text": "Hola Carmen, la cambiamos al viernes a las 17:00. Recuerde avisar con 24 horas de antelación en futuras ocasiones." },
+      { "author": "Carmen Ortuño", "text": "Gracias, entonces viernes a las 17:00." }
+    ]
+  }
+]
