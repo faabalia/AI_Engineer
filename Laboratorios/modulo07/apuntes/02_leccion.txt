@@ -1,0 +1,97 @@
+El Reto de los Datos Heterogéneos en Sistemas de IA
+
+Imagina que acabas de incorporarte como ingeniero de IA en una empresa como Lumen Bikes, una tienda de bicicletas eléctricas. Tu primera misión: implementar un sistema de inteligencia artificial que pueda responder preguntas usando la información interna de la empresa.
+
+El problema es que esa información no está en un único lugar ni en un único formato.
+
+Las fuentes de información típicas de una empresa
+
+Una empresa mediana cualquiera suele tener, como mínimo, cuatro o cinco de estas fuentes:
+
+Base de datos SQL — clientes, pedidos, inventario.
+Carpeta en Drive/OneDrive — manuales en PDF de fabricantes y proveedores.
+Help Center / Wiki interna — páginas HTML con procedimientos internos.
+Sistema de tickets (Jira, Linear…) — soporte a clientes.
+Bandeja de correo — emails de proveedores y clientes.
+Grabaciones de reuniones — audios o vídeos de reuniones de ventas, taller, proveedores.
+El reto inmediato es evidente: no puedes simplemente volcar todo esto en pgvector o Qdrant. ¿Cómo haces chunks de un PDF con dibujos? ¿Indexas título y cuerpo del ticket juntos? ¿Separas los emails por conversación o por respuesta? ¿Cómo conviertes un audio en algo buscable?
+
+Tres Tipos de Datos
+
+En ciencias de la computación, los datos se clasifican en tres grandes familias:
+
+Datos estructurados
+
+Tienen un formato fijo y conocido de antemano. El ejemplo canónico es una base de datos SQL: sabemos que cada pedido tiene un id (entero), que cada usuario tiene un nombre y un email (strings). También entran aquí los esquemas JSON o Zod.
+
+Lo que hace fácil trabajar con ellos:
+
+Se pueden consultar directamente con queries (WHERE, SELECT, filtros por atributo).
+Los metadatos (fecha de creación, estado, etc.) ya están disponibles como columnas.
+Datos semiestructurados
+
+Tienen un formato híbrido: parte de la información es fija (como en datos estructurados) y parte es texto libre no controlado.
+
+Ejemplos: PDFs, páginas HTML, tickets de soporte.
+
+El ticket ilustra bien la idea. Un ticket tiene id, título y descripción — campos conocidos. Pero la información valiosa vive en la descripción:
+
+Título: Resolver bug del usuario ID4433
+Descripción: Este usuario se queja mucho. Lo tenemos que resolver antes del viernes.
+
+En esa descripción hay tres datos implícitos: urgencia, fecha límite y motivo. Ninguno está en una columna propia. Eso es semiestructurado: la estructura existe, pero la semántica no está formalizada.
+
+Nota: esto también puede ocurrir en SQL si tienes un campo descripción de texto libre.
+
+Datos no estructurados
+
+No tienen ningún formato predefinido. Una grabación de audio o vídeo es el ejemplo más claro: no hay campos, no hay esquema, hay que "escuchar" el contenido para extraer información.
+
+Los emails también caen aquí en la práctica. Aunque tienen FROM, TO y asunto, la carga informativa está en el cuerpo, que es texto libre.
+
+Los PDFs pueden ser semiestructurados (un manual con tablas) o no estructurados (una novela). Depende del contenido, no del formato.
+
+Retos por tipo de dato
+
+Tipo	Obtención	Búsqueda
+Estructurado	Query directa (SQL, filtros)	Filtros por columna/atributo
+Semiestructurado	Requiere parser para extraer info	Filtros sobre lo estructurado + búsqueda de texto en la parte libre
+No estructurado	Requiere procesador/transformador (ej: transcripción de audio)	Búsqueda de texto, embeddings
+Una query mixta típica sobre emails sería: "Busca todos los mails enviados la semana pasada que contengan la palabra 'inversión'". La fecha es un filtro estructurado; la palabra en el cuerpo es búsqueda de texto no estructurado.
+
+El Documento Canónico
+
+El objetivo de todo este procesamiento es producir siempre el mismo formato de salida, independientemente del origen del dato. Esto se conoce como formato canónico o canonical document.
+
+La idea es la misma que abstraerse del proveedor de LLM: quieres que tu sistema interactúe siempre con el mismo formato, sin importar si la información viene de un PDF, un ticket o una grabación.
+
+Un ejemplo de definición en TypeScript:
+
+type CanonicalDocument = {
+  id: string;
+  updatedAt: Date;
+  title: string;           // Título del PDF, asunto del mail, etc.
+  source: string;          // "wiki" | "pdf" | "ticket" | "email" | "transcript"
+  text: string;            // Markdown limpio
+  allowedGroups: string[]; // Grupos/roles con acceso a este documento
+};
+
+Algunos puntos clave:
+
+text en Markdown: los LLMs trabajan muy bien con Markdown. El objetivo del pipeline es convertir PDFs, transcripciones, correos y tickets a Markdown limpio.
+source: permite trazar el origen del documento si hay errores.
+allowedGroups: fundamental para respetar los permisos originales. Si un documento de Drive solo es accesible para managers, su canonical doc debe reflejarlo. De lo contrario, cualquier usuario podría acceder a esa información a través del RAG.
+El Proceso: de fuentes heterogéneas a Canonical Docs
+
+El flujo general es:
+
+[SQL] [PDFs] [HTML] [Tickets] [Emails] [Grabaciones]
+                        ↓
+              [ Pipeline de ingesta ]
+                        ↓
+              [ Canonical Documents ]
+               (Markdown estructurado)
+
+El primer paso real cuando entras en una empresa es hacer un inventario: identificar dónde está repartida la información, hablar con los distintos departamentos y catalogar cada fuente. Es el paso menos glamuroso, pero es imprescindible.
+
+Una vez tienes el inventario, clasificas cada fuente (estructurada, semiestructurada, no estructurada) y diseñas el proceso de transformación correspondiente. Este proceso es lo que se conoce como ETL (Extract, Transform, Load), que es exactamente lo que se abordará en las siguientes clases.

@@ -1,0 +1,50 @@
+ETL y ELT: Fundamentos de los Pipelines de Datos
+
+El ETL que ya has implementado sin saberlo
+
+Si has implementado un sistema RAG con embeddings, ya has construido un ETL. Cuando se sube una lección nueva a una plataforma, el proceso es el siguiente:
+
+Se trocea el contenido en chunks.
+Se generan los embeddings a través del modelo correspondiente.
+Se guardan en una base de datos vectorial (como PGVector o Qdrant) para su posterior consulta.
+Este proceso tiene un nombre formal: ETL, acrónimo de Extract, Transform, Load.
+
+Las tres fases del ETL
+
+Usando la analogía de un restaurante:
+
+Extract (Extraer): Recibir el camión con los ingredientes en bruto — verduras, carnes, harinas. En el contexto del RAG, sería obtener el texto en Markdown de la lección.
+Transform (Transformar): Pelar patatas, hervir verduras, cocinar la carne. En el RAG, convertir ese Markdown en chunks con sus embeddings asociados.
+Load (Cargar): Guardar cada ingrediente procesado en la cámara frigorífica. En el RAG, persistir los chunks y embeddings en la base de datos vectorial.
+El objetivo es que cuando llegue el servicio — la consulta — todo esté listo para usar directamente, sin tener que procesar nada en el momento.
+
+ETL vs ELT: ¿cuál es la diferencia?
+
+La diferencia es el orden de las operaciones:
+
+Pipeline	Orden	Descripción
+ETL	Extract → Transform → Load	Se transforma antes de guardar. Solo el dato limpio llega al destino.
+ELT	Extract → Load → Transform	Se guarda el dato bruto primero y se transforma dentro del sistema de destino.
+Ambos enfoques no son excluyentes. En un sistema RAG completo es habitual hacer algo parecido a un ELTL: guardar el Markdown en bruto, transformarlo en chunks y embeddings, y volver a cargar el resultado transformado.
+
+¿Cuándo usar cada uno?
+
+ETL es preferible cuando:
+
+La gobernanza de datos es crítica. Al transformar antes de cargar, se puede eliminar información sensible (nombres de usuarios, datos de facturación, historiales médicos) antes de que llegue al almacén de destino.
+No se puede almacenar el dato bruto por restricciones legales o de privacidad.
+ELT es preferible cuando:
+
+Se trabaja con grandes volúmenes de datos no estructurados donde guardar el bruto es necesario o conveniente.
+Se quiere poder repetir la transformación sin volver a consultar la fuente original. Por ejemplo, si se parsea incorrectamente un PDF descargado de una API de Drive o Notion, tener el bruto guardado evita tener que volver a llamar a esa API.
+Herramientas del ecosistema: DBT
+
+DBT (Data Build Tool) es una herramienta ampliamente utilizada en entornos de Big Data y Data Warehousing para implementar este tipo de pipelines. Se integra con plataformas como AWS, BigQuery, Snowflake o Microsoft Azure, y permite definir pipelines de transformación de forma estructurada, incluso visualmente.
+
+El artículo de dbt que se enseña en el vídeo resume bien las diferencias entre los dos enfoques: ETL vs ELT.
+
+En los proyectos de este curso los pipelines se implementarán directamente con código, pero conviene conocer que herramientas como DBT existen y resuelven exactamente este problema a escala empresarial.
+
+La transformación de datos para procesamiento posterior no es un concepto nuevo que haya traído la IA: lleva décadas siendo una pieza fundamental en sistemas de datos. Lo que ha cambiado es la atención que recibe ahora que los pipelines de ingesta son la base de cualquier sistema RAG o de IA generativa.
+
+En la siguiente lección se introducirán los conceptos clave de las distintas fases del proceso y la arquitectura Medallón.

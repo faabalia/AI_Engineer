@@ -1,0 +1,80 @@
+Implementando un sistema ETL en TypeScript
+
+Un sistema ETL (Extract, Transform, Load) es conceptualmente sencillo: se trata de una pipeline de tres fases. Aunque en producción puede complejizarse con ejecuciones asíncronas, despliegues en cloud u herramientas de orquestación, la lógica central siempre es la misma.
+
+La función runPipeline
+
+El núcleo del sistema es una función que ejecuta la pipeline completa recibiendo tres parámetros:
+
+function runPipeline<TRaw, TTransformed>(
+  input: TRaw[],
+  extract: (input: TRaw) => TRaw,
+  transform: (raw: TRaw) => TTransformed,
+  load: (transformed: TTransformed) => void
+)
+
+Extract: obtiene los datos en bruto desde la fuente.
+Transform: convierte los datos brutos al formato deseado.
+Load: persiste los datos transformados en el destino.
+Las tres fases en detalle
+
+Extract
+
+La fase de extracción devuelve los documentos tal como llegan desde la fuente: una petición a la API de Google Drive, Notion, Jira, un bucket de S3, una carpeta con PDFs, etc. El resultado es información bruta: puede ser texto, binarios, PDFs o cualquier otro formato.
+
+// Ejemplo de datos en bruto
+const rawDocuments = [
+  { id: "1", body: "Contenido del documento uno" },
+  { id: "2", body: "Contenido del documento dos" },
+  { id: "3", body: "" }, // Este fallará en la transformación
+]
+
+Transform
+
+Aquí es donde ocurre el procesamiento real. En el ejemplo básico solo se mapea el id y el body, pero en un caso real esta fase puede incluir:
+
+Llamadas a un LLM (por ejemplo, OpenAI) para resumir, traducir o etiquetar contenido.
+Extracción de información estructurada usando esquemas Zod con un prompt como "extráeme la información de este ticket".
+Cualquier lógica de enriquecimiento o normalización de datos.
+function transform(raw: RawDocument): TransformedDocument {
+  if (!raw.body) {
+    throw new Error(`El documento ${raw.id} tiene el body vacío`)
+  }
+  return { id: raw.id, text: raw.body }
+}
+
+Load
+
+La fase de carga persiste los datos transformados. En el ejemplo, la "base de datos" es simplemente un Map en memoria, pero en producción sería una base de datos real, un índice vectorial, etc.
+
+Gestión de errores e idempotencia
+
+Uno de los motivos clave para estructurar el procesamiento como una pipeline es la trazabilidad de errores. La función runPipeline captura y registra los fallos por documento, lo que permite saber exactamente en qué fase y en qué ítem ocurrió el problema:
+
+Error en Extract: fallo al conectar con el servicio externo o al leer el documento.
+Error en Transform: fallo al procesar el contenido (por ejemplo, body vacío, respuesta inesperada del LLM).
+Error en Load: fallo al guardar, posiblemente por un formato incorrecto.
+Además, una pipeline bien diseñada debe ser idempotente: si se reintenta la ejecución solo con los documentos fallidos, el resultado final debe ser el mismo que si todos hubieran procesado correctamente desde el principio. Corregir un documento y reprocesarlo no debe duplicar registros en la base de datos.
+
+Ejecución del ejemplo
+
+Al ejecutar el ejemplo con tres documentos (uno con body vacío), la primera ejecución carga dos correctamente y registra un error. Tras corregir el documento problemático, la segunda ejecución procesa el restante y el total en memoria es tres, no seis.
+
+De este ejemplo a producción
+
+Este código ilustra la lógica esencial. En un entorno productivo, lo habitual es apoyarse en herramientas especializadas:
+
+DBT para transformaciones sobre datos estructurados.
+Apache Airflow o AWS Step Functions para orquestación y escalado de cada fase de forma independiente.
+La lógica de negocio, sin embargo, siempre responderá a esta misma estructura: extraer, transformar y cargar.
+
+Código del ejemplo
+
+Descarga el código de esta lección: m7-etl-typescript.zip
+
+Descomprime el zip y, dentro de la carpeta, ejecuta:
+
+npm install
+npm start
+
+No necesita claves ni base de datos. La primera ejecución carga 2 documentos y deja en failed el que tiene el body vacío. Después lo arregla y repite el pipeline: el Map acaba con 3 filas, no con 5, porque la clave es el id del documento.

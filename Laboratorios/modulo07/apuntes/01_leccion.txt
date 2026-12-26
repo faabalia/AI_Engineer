@@ -1,0 +1,35 @@
+Introducción al Procesamiento de Datos para RAG: Sistemas ETL
+
+Contexto: ¿Dónde estamos en el pipeline de RAG?
+
+Durante los módulos anteriores se han cubierto múltiples técnicas para implementar distintas tipologías de RAG: desde la generación de embeddings y chunks, hasta la construcción de grafos, bases de datos vectoriales, routing, reranking y RRF.
+
+Sin embargo, todo lo visto hasta ahora asume un punto de partida: ya tienes los datos procesados y listos para ser consultados. Es decir, se ha trabajado siempre desde el momento en que la información ya está en un formato utilizable (embeddings almacenados, grafos generados, bases de datos pobladas).
+
+El problema real: los datos en bruto
+
+En la práctica, cuando se incorpora un sistema RAG o agentes de IA a un proyecto existente, el verdadero reto no está en el retrieval ni en el reranking, sino en transformar los datos en bruto en un formato procesable.
+
+Esos datos en bruto pueden provenir de fuentes muy heterogéneas:
+
+PDFs y documentos
+Vídeos e imágenes
+Documentos en Notion, Google Drive u otras plataformas
+Bases de datos internas
+Cualquier otro origen de información de la empresa o proyecto
+El objetivo es convertir todo ese material en embeddings, chunks, grafos o cualquier estructura que el sistema RAG necesite consumir.
+
+Lo que cubre este módulo: sistemas ETL
+
+Este módulo se centra precisamente en esa fase de preparación de datos, representada por el paso previo a todo el pipeline de RAG. Para abordarlo, se introduce un concepto clásico del mundo del Data Science: los sistemas ETL.
+
+ETL son las siglas de:
+
+E — Extract (Extraer)
+T — Transform (Transformar)
+L — Load (Cargar)
+Se dedicará una clase específica a cada una de estas etapas, explicando qué implica cada paso y cómo aplicarlo en el contexto de sistemas RAG.
+
+Objetivo del módulo
+
+Al finalizar este módulo, se habrá aprendido a tomar un conjunto de datos heterogéneos procedentes de múltiples fuentes, ingerirlos en un sistema ETL y obtener como resultado información lista para alimentar cualquier arquitectura RAG, independientemente de si usa embeddings, grafos u otras estructuras.

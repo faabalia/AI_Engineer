@@ -1,0 +1,72 @@
+Arquitectura Medallón, Idempotencia y Estrategias de Carga en Pipelines ETL
+
+La Arquitectura Medallón
+
+La arquitectura medallón es un patrón de organización de datos cuyo objetivo es clasificar la calidad de los datos según su nivel de procesamiento. Se estructura en capas —como los anillos de una medalla— y es especialmente útil para diseñar pipelines ETL/LT robustos.
+
+Las tres capas son:
+
+Bronce: datos en bruto, tal como llegan del origen (PDFs, HTML, JSON, etc.). No han pasado por ninguna transformación. Es importante aclarar que bronce no implica datos no estructurados; una fuente estructurada también puede estar en esta capa.
+Plata: datos limpios y validados. Aquí se encuentran, por ejemplo, los documentos canónicos: deduplicados, normalizados y estandarizados, pero aún sin transformar en entidades finales.
+Oro: datos listos para ser consumidos. En el contexto de RAG, serían los chunks con sus embeddings. En otros contextos, podrían ser tablas SQL optimizadas para dashboards o análisis de negocio.
+Cada capa se genera a partir de la anterior: bronce alimenta plata, y plata alimenta oro. Esto simplifica el código de cada etapa y facilita el mantenimiento.
+
+¿Qué ocurre en cada capa?
+
+Bronce hace poco trabajo. Básicamente almacena el dato original junto con metadatos de ingesta como la fecha de lectura.
+
+Plata es donde ocurre el trabajo más intenso:
+
+Deduplicación de documentos
+Validación de esquemas
+Extracción de contenido (por ejemplo, texto de un PDF a Markdown)
+Ordenación de documentos (útil si se ingestan audios con importancia temporal)
+Controles de calidad del dato
+Decisiones de modelado: por ejemplo, si se quiere separar los chunks por transcripción directa o por temas con timestamps
+Oro recibe muchas lecturas: queries, joins entre tablas, consultas de agentes o usuarios. Los datos deben estar tratados y disponibles para su uso directo.
+
+Idempotencia
+
+Un proceso es idempotente si puede ejecutarse múltiples veces y producir siempre el mismo resultado que si se hubiera ejecutado una sola vez.
+
+Esto es crítico en pipelines con grandes volúmenes de datos. Si un proceso falla en el documento 601 de 1000 y se reintenta desde el principio, los primeros 600 documentos no deben procesarse ni almacenarse dos veces.
+
+Un ejemplo clásico es el de los pagos: si el proceso falla y se reintenta, el cobro debe realizarse una sola vez.
+
+Para conseguir idempotencia en un pipeline de datos hay que tener en cuenta dos aspectos clave:
+
+ID estable por documento: cada documento debe tener un identificador que no cambie arbitrariamente. No puede ser el nombre del fichero ni su contenido, ya que eso generaría duplicados al renombrar o modificar. Al reintentar el proceso, se actualiza el registro existente en lugar de crear uno nuevo.
+
+Uso de transacciones: especialmente importante en embeddings. Si un documento genera 4 chunks y el proceso falla tras actualizar 2, se quedan chunks de versiones distintas mezclados. Con transacciones, o se escriben todos los chunks o no se escribe ninguno. Es preferible tener el estado anterior completo que un estado parcialmente actualizado.
+
+Estrategias de Carga
+
+Existen tres enfoques principales para cargar datos en un pipeline:
+
+Carga completa
+
+Se recarga toda la información cada cierto tiempo. Gracias a la idempotencia, los documentos existentes se actualizan en lugar de duplicarse. Es la opción más sencilla y recomendada cuando el volumen de datos es bajo.
+
+Carga incremental
+
+Solo se cargan los datos nuevos desde la última ingesta, usando una marca temporal (last_ingested_at, por ejemplo). Es más eficiente con grandes volúmenes, pero introduce riesgos:
+
+Documentos perdidos en la ventana de tiempo: si un documento se añade durante los 10 minutos que dura el proceso, puede quedar fuera dependiendo de si se usa la fecha de inicio o de fin del proceso.
+Gestión de eliminados y modificados: la carga incremental por fecha solo detecta adiciones, no borrados ni ediciones.
+CDC (Change Data Capture)
+
+Es la técnica más completa y la más utilizada en sistemas modernos como dbt. En lugar de preguntar "¿qué hay nuevo desde tal fecha?", se leen directamente los cambios ocurridos en la fuente: inserciones, modificaciones y eliminaciones. Esto resuelve los problemas de la carga incremental y ofrece una visión más fiel del estado real de los datos.
+
+Batch vs. Streaming
+
+Estos dos conceptos definen cuándo se ejecuta el proceso de carga:
+
+Batch	Streaming
+Cuándo procesa	Cada X tiempo, por lotes	En tiempo real, al detectar cada cambio
+Infraestructura	Más sencilla y predecible	Más compleja, debe gestionar picos
+Latencia del dato	Mayor (espera al siguiente lote)	Mínima
+Batch es como esperar a que el camión esté lleno antes de hacer el envío. Se tiene control total sobre cuántos documentos se procesan y cuándo.
+
+Streaming lanza el proceso en cuanto llega un cambio. El riesgo es que un pico inesperado —por ejemplo, alguien sube 400 PDFs de golpe— puede saturar la infraestructura.
+
+Recomendación general: empieza siempre con batch. Es más fácil de implementar y mantener. Migra a streaming solo si el negocio requiere que el dato esté disponible casi en tiempo real y no puedes permitirte esperar al siguiente lote.

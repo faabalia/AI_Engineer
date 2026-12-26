@@ -1,0 +1,113 @@
+Tickets, Correos y Fuentes Externas como Conocimiento para la IA
+
+El problema del conocimiento operativo no documentado
+
+Considera este escenario: una tienda de bicicletas eléctricas vende un modelo resistente al agua. Sin embargo, el equipo de soporte recibe constantemente tickets de clientes cuya bici se ha estropeado tras mojarse. La solución siempre es la misma: cambiar la junta del conector de la batería.
+
+Este conocimiento existe en los correos y tickets de soporte, pero no está en ninguna wiki oficial. Sin embargo, es exactamente el tipo de información que una IA de soporte debería poder utilizar para responder a nuevos clientes con el mismo problema.
+
+Los correos electrónicos, tickets de soporte y conversaciones internas son fuentes de conocimiento válidas y valiosas para alimentar sistemas de IA.
+
+Dos formas de usar la misma fuente de datos
+
+Una misma fuente —por ejemplo, los correos o tickets— puede alimentar dos tipos de sistemas distintos:
+
+1. Consulta directa mediante RAG agéntico (sin embeddings)
+
+Cuando un agente de IA recibe una queja por mail, puede lanzar una búsqueda directa en base de datos para recuperar información estructurada del cliente: pedidos, fecha de registro, historial, etc. Esto es un retrieval, aunque no use embeddings. Se implementa mediante tooling con queries SQL u otras consultas directas.
+
+2. Búsqueda semántica mediante embeddings
+
+Si alguien pregunta internamente "¿cuál es la principal queja sobre la bici impermeable?", no hay una query directa que resuelva eso. Aquí sí es necesario haber indexado los mails con embeddings, porque la búsqueda es semántica, no exacta.
+
+La clave es que ambos sistemas pueden alimentarse de la misma fuente, simplemente con pipelines ETL distintos:
+
+Fuente (correos/tickets)
+        │
+        ▼
+Documento Canónico
+   ┌────┴────┐
+   ▼         ▼
+SQL/Tools  Embeddings
+
+Arquitectura basada en conectores
+
+Para gestionar múltiples fuentes de forma limpia, se recomienda una arquitectura de conectores, donde cada tipo de fuente implementa las mismas tres fases del ETL: Extract, Transform, Load.
+
+La implementación varía por fuente, pero la interfaz es consistente:
+
+src/connectors/
+├── tickets.ts   → extract() + transform()
+├── web.ts       → extract() + transform()
+├── pdf.ts       → extract() + transform()
+
+Por ejemplo, el conector de tickets lee desde un JSON (o desde la API de Jira o Linear) y transforma cada ticket en un documento canónico. El conector web, en cambio, lee HTML y extrae el título desde el <h1>.
+
+Ejemplo: procesamiento de tickets
+
+Los tickets en bruto tienen este aspecto:
+
+{
+  "id": "ticket-1001",
+  "product": "Lumen Trail",
+  "status": "open",
+  "messages": [
+    { "author": "Nuria Campos", "text": "Hola, soy Nuria Campos, desde la tormenta del viernes no me carga. Podéis llamarme al..." },
+    { "author": "Soporte", "text": "Hola Nuria, gracias por escribir. Lo revisamos. El equipo de soporte." }
+  ]
+}
+
+Tras aplicar transform(), el documento canónico resultante anonimiza la información personal:
+
+Producto: Lumen Trail
+Cliente: [cliente]
+Fecha: ...
+Hola, soy [cliente]. Desde la tormenta del viernes no carga. Podéis llamarme al [teléfono].
+Hola [cliente], gracias por escribir. Lo revisamos.
+
+Esto es fundamental: si el documento canónico va a alimentar una IA, no conviene que esta tenga acceso a nombres reales, teléfonos u otros datos personales.
+
+Batch vs. Webhooks
+
+Al consumir APIs externas (Jira, Linear, Slack, etc.), hay dos estrategias para mantener los datos actualizados:
+
+Método	Descripción	Cuándo usarlo
+Batch	Proceso periódico (ej. cada hora) que llama a la API y procesa los tickets nuevos	Recomendado para empezar; más fácil de depurar
+Webhook	La API del proveedor llama a tu endpoint cada vez que hay un cambio	Más inmediato; útil cuando el volumen es bajo y la latencia importa
+La recomendación general es empezar con batch para validar que el pipeline ETL funciona correctamente, y migrar a webhooks si el caso de uso lo requiere.
+
+¿Cuál es la unidad del documento canónico?
+
+Una decisión importante es definir qué constituye un único documento canónico. Algunas guías:
+
+Tickets: un ticket completo (con todos sus mensajes) → un documento canónico.
+Hilos de Slack: un thread completo → un documento canónico.
+Cadenas de email: toda la cadena → un documento canónico.
+La razón es simple: un mensaje aislado como "Lo veo bien" no tiene ningún significado por sí solo. Solo cobra sentido dentro del contexto de la conversación completa. Fragmentar conversaciones en documentos individuales degrada la calidad del retrieval.
+
+Consideraciones legales
+
+Al ingestar correos o tickets que incluyen respuestas de terceros (clientes, proveedores), se está procesando información personal de personas que pueden no pertenecer a la organización. Esto tiene implicaciones bajo normativas como el RGPD (Reglamento General de Protección de Datos de la UE).
+
+Antes de ingestar información de terceros en un sistema de IA, es imprescindible verificar las implicaciones legales con el equipo jurídico correspondiente.
+
+Resumen
+
+Los tickets y correos son fuentes de conocimiento operativo que pueden alimentar sistemas de IA.
+Una misma fuente puede generar tanto datos estructurados (para consulta directa) como embeddings (para búsqueda semántica), mediante pipelines ETL independientes.
+La arquitectura de conectores permite encapsular la lógica de extracción y transformación por tipo de fuente, manteniendo el pipeline principal genérico.
+Agrupa conversaciones completas en un único documento canónico para preservar el contexto.
+Evalúa siempre las implicaciones legales antes de ingestar datos de terceros.
+Código del ejemplo
+
+Descarga el código de esta lección: m7-pipeline-typescript.zip
+
+Incluye el corpus de Lumen Bikes y el pipeline completo del módulo, con un conector por fuente en typescript/src/connectors/ (tickets.ts, web.ts, pdf.ts, wiki.ts, etc.). Para ver el conector de tickets en acción:
+
+cd typescript
+npm install
+npx tsx demos/4.3_hilo.ts
+
+Muestra el ticket original y el documento canónico que sale de él: un hilo sin texto repetido y sin el nombre ni el teléfono del cliente. No necesita claves ni base de datos.
+
+El resto del pipeline (ingesta en pgvector, preguntas y pruebas) necesita Docker y la clave del curso. Las instrucciones están en typescript/README.md.

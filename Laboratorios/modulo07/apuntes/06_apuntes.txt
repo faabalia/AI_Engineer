@@ -1,0 +1,133 @@
+Transformación de PDFs y HTML a Markdown para pipelines de IA
+
+En un pipeline de datos para IA, el primer paso consiste en transformar distintas fuentes de información (PDFs, HTML, CSV, etc.) en un documento canónico. En el contexto de inteligencia artificial, ese formato canónico suele ser Markdown, ya que preserva estructura semántica (títulos, listas, tablas) manteniendo la simplicidad del texto plano. Esto lo hace ideal para sistemas RAG, contextos de LLMs y procesamiento posterior.
+
+Validación de formatos antes de procesar
+
+Antes de transformar cualquier fichero, es fundamental validar su formato real, no solo su extensión. La extensión puede mentir: un fichero .html puede ser en realidad un PDF, y procesarlo como HTML generará errores.
+
+La forma correcta de validar es inspeccionar los primeros bytes del fichero (magic bytes), que identifican el formato real:
+
+Los PDFs comienzan con la cabecera %PDF-
+Los ficheros WebVTT (subtítulos y transcripciones) comienzan con WEBVTT
+Los JSON no tienen magic bytes, pero pueden validarse intentando parsearlos con un esquema
+Ante una discrepancia entre extensión y contenido real, hay dos opciones:
+
+Lanzar un error indicando que el fichero no es válido
+Redirigir el fichero al pipeline correcto según su contenido real
+El reto de los PDFs
+
+El PDF es uno de los formatos más complejos de procesar porque no codifica semántica, sino posición. En lugar de indicar "esto es un párrafo" o "esto es un título", un PDF almacena las coordenadas exactas donde debe renderizarse cada carácter. Esto genera varios problemas habituales:
+
+Columnas múltiples: el texto de dos columnas puede leerse como una sola línea mezclada
+Cabeceras y pies de página: se insertan en medio del texto al extraer
+Palabras cortadas: los guiones de separación silábica se tratan como parte del texto
+Pérdida de imágenes y diagramas: al extraer solo texto, se pierde el contenido visual
+Existe un espectro de complejidad en PDFs:
+
+Solo texto (novela, manual simple): basta con extraer el texto
+Texto con tablas y columnas: requiere detección de bloques
+Texto con imágenes y diagramas (libro de biología): requiere procesamiento visual (OCR)
+Herramientas para convertir PDFs a Markdown
+
+PyPDF
+
+Para casos simples donde solo se necesita extraer texto, PyPDF es una opción ligera y muy utilizada en producción. Permite extraer texto e imágenes de forma sencilla.
+
+Docling
+
+Para casos más complejos, Docling es una herramienta más potente que soporta múltiples formatos de entrada (PDF, Word, PowerPoint, Excel, HTML) y múltiples formatos de salida (Markdown, HTML, JSON). Su documentación tiene ejemplos para cada caso.
+
+Un ejemplo básico de uso:
+
+from docling.document_converter import DocumentConverter
+
+def convertir_pdf(pdf_path: str, output_path: str) -> str:
+    converter = DocumentConverter()
+    result = converter.convert(pdf_path)
+    markdown = result.document.export_to_markdown()
+    return markdown
+
+Docling también permite activar OCR para mejorar la extracción en documentos con contenido visual:
+
+from docling.datamodel.base_models import InputFormat
+from docling.datamodel.pipeline_options import EasyOcrOptions, OcrMacOptions, PdfPipelineOptions
+from docling.document_converter import DocumentConverter, PdfFormatOption
+
+ocr_options = OcrMacOptions(lang=["es-ES"])  # OCR de macOS; en Windows o Linux: EasyOcrOptions(lang=["es"])
+options = PdfPipelineOptions(do_ocr=True, ocr_options=ocr_options)
+converter = DocumentConverter(format_options={InputFormat.PDF: PdfFormatOption(pipeline_options=options)})
+
+El motor de OCR importa. En el vídeo se usa el de macOS (--ocr mac, con ocrmac), que lee bien el anexo escaneado del manual. Con EasyOCR, que funciona en cualquier sistema, "UN 38.3" sale como "UN 38 3".
+
+Validación con hechos conocidos
+
+Docling no comprueba si la conversión ha salido bien: puede terminar sin error aunque falte una página. Por eso el script del ejemplo incluye una función propia, check_known_facts, que busca en el Markdown datos que sabemos que tienen que aparecer:
+
+KNOWN_FACTS = {
+    "La tabla conserva sus filas": "| Carga | 0 °C | 45 °C |",
+    "La palabra cortada se une": "cargue la batería despacio",
+    "Cada título va con su texto": "## 3. Instalación\n\nDesconecte el motor",
+    "Se lee la página escaneada": "UN 38.3",
+}
+
+Esto actúa como un test automatizado que detecta si el parser ha fallado en partes críticas del documento.
+
+En el vídeo, con el OCR de macOS, salen tres PASS y un FAIL: los títulos de las dos columnas quedan seguidos y sin texto debajo. Ni la mejor herramienta lo resuelve todo, y solo lo sabemos porque habíamos escrito qué tenía que salir.
+
+OCR: Optical Character Recognition
+
+Un OCR (Optical Character Recognition) es un sistema que, mediante modelos de visión por computador, reconoce caracteres en imágenes o documentos escaneados. No es una tecnología nueva: lleva décadas en uso (lectores de tickets, facturas, etc.). Actualmente existen modelos OCR ligeros como PaddleOCR que pueden ejecutarse en local.
+
+Activar OCR en Docling puede mejorar resultados en documentos con tablas o formato complejo, pero no siempre es la mejor opción para todos los PDFs.
+
+No existe una solución universal
+
+Un punto clave es que no hay un parser que funcione mejor en todos los casos. En proyectos reales con grandes volúmenes de documentos, la estrategia habitual es:
+
+Definir varias configuraciones del pipeline (con/sin OCR, distintos parsers)
+Ejecutar cada documento con una configuración
+Validar el resultado con tests automáticos (como check_known_facts)
+Si el resultado no es suficientemente bueno, probar con otra configuración
+Dos PDFs de la misma editorial pueden requerir configuraciones completamente distintas para obtener un resultado aceptable.
+
+Alternativa: LLMs multimodales
+
+Los LLMs modernos con capacidades multimodales (como GPT-4o) pueden recibir un PDF directamente y convertirlo a Markdown con alta fidelidad, combinando extracción de texto y OCR visual de forma automática.
+
+# Ejemplo conceptual via API
+response = client.chat.completions.create(
+    model="gpt-4o",
+    messages=[{
+        "role": "user",
+        "content": [
+            {"type": "text", "text": "Convierte este PDF a Markdown"},
+            {"type": "image_url", "image_url": {"url": pdf_as_base64}}
+        ]
+    }]
+)
+
+La contrapartida es el coste en tokens. Para un PDF corto puede ser razonable, pero para ingestas masivas (cientos de documentos largos al día), el coste puede ser prohibitivo. Herramientas como Docling no consumen tokens y, bien configuradas, pueden ofrecer resultados suficientemente buenos.
+
+HTML a Markdown
+
+El proceso para convertir HTML a Markdown es análogo al de PDF, pero generalmente más sencillo. HTML sí codifica semántica (etiquetas <h1>, <p>, <table>), lo que facilita la conversión. Docling también soporta HTML como formato de entrada, por lo que el mismo pipeline puede reutilizarse:
+
+# En lugar de pasar un PDF, se pasa un fichero HTML
+result = converter.convert("documento.html")
+markdown = result.document.export_to_markdown()
+
+La práctica recomendada es extender el pipeline de transformación para que detecte el tipo de fichero y aplique la conversión correspondiente, ya sea PDF u HTML, generando siempre el mismo formato Markdown como salida canónica.
+
+Código del ejemplo
+
+Descarga el código de esta lección: m7-pdf-a-markdown.zip
+
+Incluye el corpus de Lumen Bikes que se usa en todo el módulo (el manual está en corpus/pdf/manual-b500.pdf, y corpus/web/ficha-b700.html es en realidad un PDF) y el script de Docling del vídeo.
+
+Necesitas uv. Desde la carpeta python:
+
+uv run demos/4.2_pdf_a_markdown.py              # OCR con EasyOCR (Windows, Linux y Mac)
+uv run demos/4.2_pdf_a_markdown.py --ocr mac    # OCR de macOS, el del vídeo
+
+uv run instala Docling la primera vez, y Docling descarga sus modelos (unos cientos de MB), así que tarda unos minutos. Después funciona sin conexión y sin claves. El Markdown se guarda en python/salida/.
