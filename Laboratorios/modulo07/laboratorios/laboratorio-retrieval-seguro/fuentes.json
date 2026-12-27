@@ -1,0 +1,137 @@
+[
+  {
+    "id": "wiki-politica-cancelacion",
+    "path": "fuentes/wiki/politica-cancelacion.md",
+    "source": "wiki",
+    "updatedAt": "2026-09-01T00:00:00Z",
+    "allowedGroups": [
+      "empleados"
+    ]
+  },
+  {
+    "id": "drive-politica-cancelacion-copia",
+    "path": "fuentes/drive/politica-cancelacion-copia.md",
+    "source": "drive",
+    "updatedAt": "2026-09-03T00:00:00Z",
+    "allowedGroups": [
+      "empleados"
+    ]
+  },
+  {
+    "id": "wiki-politica-reservas",
+    "path": "fuentes/wiki/politica-reservas.md",
+    "source": "wiki",
+    "updatedAt": "2026-10-10T00:00:00Z",
+    "allowedGroups": [
+      "empleados"
+    ]
+  },
+  {
+    "id": "drive-politica-reservas-v2",
+    "path": "fuentes/drive/politica-reservas-v2.md",
+    "source": "drive",
+    "updatedAt": "2026-10-12T00:00:00Z",
+    "allowedGroups": [
+      "empleados"
+    ]
+  },
+  {
+    "id": "wiki-normas-sala",
+    "path": "fuentes/wiki/normas-sala.md",
+    "source": "wiki",
+    "updatedAt": "2026-08-15T00:00:00Z",
+    "allowedGroups": [
+      "empleados"
+    ]
+  },
+  {
+    "id": "wiki-guia-bienvenida",
+    "path": "fuentes/wiki/guia-bienvenida-empleados.md",
+    "source": "wiki",
+    "updatedAt": "2026-07-01T00:00:00Z",
+    "allowedGroups": [
+      "empleados"
+    ]
+  },
+  {
+    "id": "wiki-protocolo-emergencias",
+    "path": "fuentes/wiki/protocolo-emergencias.md",
+    "source": "wiki",
+    "updatedAt": "2026-06-20T00:00:00Z",
+    "allowedGroups": [
+      "empleados"
+    ]
+  },
+  {
+    "id": "drive-manual-limpieza",
+    "path": "fuentes/drive/manual-limpieza.md",
+    "source": "drive",
+    "updatedAt": "2026-05-05T00:00:00Z",
+    "allowedGroups": [
+      "empleados"
+    ]
+  },
+  {
+    "id": "drive-tarifas-descuentos",
+    "path": "fuentes/drive/tarifas-y-descuentos.md",
+    "source": "drive",
+    "updatedAt": "2026-11-01T00:00:00Z",
+    "allowedGroups": [
+      "empleados"
+    ]
+  },
+  {
+    "id": "wiki-atencion-socio",
+    "path": "fuentes/wiki/atencion-al-socio.md",
+    "source": "wiki",
+    "updatedAt": "2026-09-25T00:00:00Z",
+    "allowedGroups": [
+      "empleados"
+    ]
+  },
+  {
+    "id": "drive-bandas-salariales",
+    "path": "fuentes/drive/bandas-salariales.md",
+    "source": "drive",
+    "updatedAt": "2026-01-10T00:00:00Z",
+    "allowedGroups": [
+      "directivos"
+    ]
+  },
+  {
+    "id": "ticket-T-1001",
+    "path": "fuentes/tickets.json",
+    "source": "tickets",
+    "ticketId": "T-1001",
+    "allowedGroups": [
+      "empleados"
+    ]
+  },
+  {
+    "id": "ticket-T-1002",
+    "path": "fuentes/tickets.json",
+    "source": "tickets",
+    "ticketId": "T-1002",
+    "allowedGroups": [
+      "empleados"
+    ]
+  },
+  {
+    "id": "ticket-T-1003",
+    "path": "fuentes/tickets.json",
+    "source": "tickets",
+    "ticketId": "T-1003",
+    "allowedGroups": [
+      "empleados"
+    ]
+  },
+  {
+    "id": "ticket-T-1004",
+    "path": "fuentes/tickets.json",
+    "source": "tickets",
+    "ticketId": "T-1004",
+    "allowedGroups": [
+      "empleados"
+    ]
+  }
+]

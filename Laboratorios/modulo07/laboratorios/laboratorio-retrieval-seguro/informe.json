@@ -1,0 +1,58 @@
+{
+  "documents": {
+    "total": 14,
+    "inserted": [
+      "wiki-politica-cancelacion",
+      "wiki-politica-reservas",
+      "drive-politica-reservas-v2",
+      "wiki-normas-sala",
+      "wiki-guia-bienvenida",
+      "wiki-protocolo-emergencias",
+      "drive-manual-limpieza",
+      "drive-tarifas-descuentos",
+      "wiki-atencion-socio",
+      "drive-bandas-salariales",
+      "ticket-T-1001",
+      "ticket-T-1002",
+      "ticket-T-1003",
+      "ticket-T-1004"
+    ],
+    "updated": [],
+    "unchanged": [],
+    "deleted": []
+  },
+  "chunks": {
+    "total": 40,
+    "embeddingsGenerated": 40,
+    "regeneratedDocuments": [
+      "wiki-politica-cancelacion",
+      "wiki-politica-reservas",
+      "drive-politica-reservas-v2",
+      "wiki-normas-sala",
+      "wiki-guia-bienvenida",
+      "wiki-protocolo-emergencias",
+      "drive-manual-limpieza",
+      "drive-tarifas-descuentos",
+      "wiki-atencion-socio",
+      "drive-bandas-salariales",
+      "ticket-T-1001",
+      "ticket-T-1002",
+      "ticket-T-1003",
+      "ticket-T-1004"
+    ],
+    "permissionsSynced": 0
+  },
+  "ignoredDuplicates": [
+    {
+      "id": "drive-politica-cancelacion-copia",
+      "duplicateOf": "wiki-politica-cancelacion"
+    }
+  ],
+  "nearDuplicates": [
+    {
+      "a": "wiki-politica-reservas",
+      "b": "drive-politica-reservas-v2",
+      "similarity": 0.9365079365079365
+    }
+  ]
+}

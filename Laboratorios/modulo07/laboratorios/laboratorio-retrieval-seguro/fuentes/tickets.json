@@ -1,0 +1,36 @@
+[
+  {
+    "id": "T-1001",
+    "updatedAt": "2026-11-03T10:15:00Z",
+    "messages": [
+      { "author": "Laura Pineda", "text": "Me habéis cobrado dos veces la cuota de noviembre. Mi DNI es 23456789D y mi correo laura.pineda@correo.example." },
+      { "author": "Soporte", "text": "Hola Laura, hemos comprobado el cargo duplicado. Devolvemos el importe en un máximo de diez días hábiles." }
+    ]
+  },
+  {
+    "id": "T-1002",
+    "updatedAt": "2026-11-12T17:40:00Z",
+    "messages": [
+      { "author": "Diego Arranz", "text": "No puedo reservar la clase de spinning, la aplicación me dice que estoy bloqueado. Llamadme al 622 98 76 54." },
+      { "author": "Soporte", "text": "Tenías tres faltas en los últimos treinta días, por eso el bloqueo dura una semana." },
+      { "author": "Diego Arranz", "text": "Una fue por gripe y tengo el justificante." },
+      { "author": "Soporte", "text": "Tráelo a recepción y anulamos esa falta." }
+    ]
+  },
+  {
+    "id": "T-1003",
+    "updatedAt": "2026-11-20T08:05:00Z",
+    "messages": [
+      { "author": "Sofía Marín", "text": "Me han operado de la rodilla y no podré ir en dos meses. ¿Puedo parar la cuota? Mi teléfono es +34655443322." },
+      { "author": "Soporte", "text": "Sí, puedes congelarla presentando el informe médico. Envíalo a bajas@gimnasiopulso.example." }
+    ]
+  },
+  {
+    "id": "T-1004",
+    "updatedAt": "2026-12-01T19:20:00Z",
+    "messages": [
+      { "author": "Iván Robledo", "text": "La cinta de correr número 4 da tirones desde ayer. Soy el socio con DNI 34567890V." },
+      { "author": "Soporte", "text": "Gracias por avisar. La hemos señalizado y el técnico viene el jueves." }
+    ]
+  }
+]
