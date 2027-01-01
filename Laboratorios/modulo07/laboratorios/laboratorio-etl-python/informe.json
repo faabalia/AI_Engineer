@@ -1,0 +1,69 @@
+{
+  "total": 12,
+  "loaded_count": 11,
+  "error_count": 1,
+  "loaded": [
+    {
+      "id": "pdf-manual-taller",
+      "source": "pdf",
+      "title": "Manual de taller"
+    },
+    {
+      "id": "pdf-tarifas-taller",
+      "source": "pdf",
+      "title": "Tarifas de taller"
+    },
+    {
+      "id": "pdf-comisiones-ventas",
+      "source": "pdf",
+      "title": "Comisiones de ventas"
+    },
+    {
+      "id": "web-mantenimiento-cadena",
+      "source": "web",
+      "title": "Cómo cuidar la cadena"
+    },
+    {
+      "id": "web-cambios-devoluciones",
+      "source": "web",
+      "title": "Cambios y devoluciones"
+    },
+    {
+      "id": "web-bateria-electrica",
+      "source": "web",
+      "title": "Batería de tu bicicleta eléctrica"
+    },
+    {
+      "id": "ticket-TK-2001",
+      "source": "ticket",
+      "title": "Ticket TK-2001 · Bicicleta urbana"
+    },
+    {
+      "id": "ticket-TK-2002",
+      "source": "ticket",
+      "title": "Ticket TK-2002 · Bicicleta eléctrica"
+    },
+    {
+      "id": "ticket-TK-2003",
+      "source": "ticket",
+      "title": "Ticket TK-2003 · Casco"
+    },
+    {
+      "id": "ticket-TK-2004",
+      "source": "ticket",
+      "title": "Ticket TK-2004 · Bicicleta de montaña"
+    },
+    {
+      "id": "ticket-TK-2005",
+      "source": "ticket",
+      "title": "Ticket TK-2005 · Recambios"
+    }
+  ],
+  "errors": [
+    {
+      "source_id": "pdf-horario-taller",
+      "phase": "transform",
+      "message": "No es un PDF válido: no empieza por \"%PDF-\" (empieza por 'Horario del taller: ')"
+    }
+  ]
+}

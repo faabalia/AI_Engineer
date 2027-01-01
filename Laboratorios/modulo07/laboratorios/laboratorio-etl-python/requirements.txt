@@ -1,0 +1,6 @@
+psycopg[binary]==3.3.11
+docling==2.159.2
+beautifulsoup4==4.15.0
+markdownify==1.2.4
+python-dotenv==1.2.5
+onnxruntime==1.32.0

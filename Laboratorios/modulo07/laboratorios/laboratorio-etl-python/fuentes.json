@@ -1,0 +1,14 @@
+[
+  { "id": "pdf-manual-taller", "type": "pdf", "path": "fuentes/pdf/manual-taller.pdf", "allowedGroups": ["empleados"] },
+  { "id": "pdf-tarifas-taller", "type": "pdf", "path": "fuentes/pdf/tarifas-taller.pdf", "allowedGroups": ["empleados", "clientes"] },
+  { "id": "pdf-comisiones-ventas", "type": "pdf", "path": "fuentes/pdf/comisiones-ventas.pdf", "allowedGroups": ["directivos"] },
+  { "id": "pdf-horario-taller", "type": "pdf", "path": "fuentes/pdf/horario-taller.pdf", "allowedGroups": ["empleados"] },
+  { "id": "web-mantenimiento-cadena", "type": "web", "path": "fuentes/web/mantenimiento-cadena.html", "allowedGroups": ["empleados", "clientes"] },
+  { "id": "web-cambios-devoluciones", "type": "web", "path": "fuentes/web/cambios-y-devoluciones.html", "allowedGroups": ["empleados", "clientes"] },
+  { "id": "web-bateria-electrica", "type": "web", "path": "fuentes/web/bateria-electrica.html", "allowedGroups": ["empleados", "clientes"] },
+  { "id": "ticket-TK-2001", "type": "ticket", "path": "fuentes/tickets.json", "ticketId": "TK-2001", "allowedGroups": ["empleados"] },
+  { "id": "ticket-TK-2002", "type": "ticket", "path": "fuentes/tickets.json", "ticketId": "TK-2002", "allowedGroups": ["empleados"] },
+  { "id": "ticket-TK-2003", "type": "ticket", "path": "fuentes/tickets.json", "ticketId": "TK-2003", "allowedGroups": ["empleados"] },
+  { "id": "ticket-TK-2004", "type": "ticket", "path": "fuentes/tickets.json", "ticketId": "TK-2004", "allowedGroups": ["empleados"] },
+  { "id": "ticket-TK-2005", "type": "ticket", "path": "fuentes/tickets.json", "ticketId": "TK-2005", "allowedGroups": ["empleados"] }
+]

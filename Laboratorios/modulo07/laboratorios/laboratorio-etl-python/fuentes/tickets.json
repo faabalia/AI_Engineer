@@ -1,0 +1,54 @@
+[
+  {
+    "id": "TK-2001",
+    "product": "Bicicleta urbana",
+    "status": "closed",
+    "updatedAt": "2026-11-03T10:15:00Z",
+    "messages": [
+      { "author": "Nerea Quintanilla", "text": "Hola, soy Nerea Quintanilla. La cadena se me sale al cambiar al piñón pequeño. Mi teléfono es 612 345 678." },
+      { "author": "Soporte", "text": "Hola, Nerea. Es el tope del cambio. Tráela y lo ajustamos sin coste en la primera revisión." },
+      { "author": "Nerea Quintanilla", "text": "Perfecto, paso el jueves." }
+    ]
+  },
+  {
+    "id": "TK-2002",
+    "product": "Bicicleta eléctrica",
+    "status": "open",
+    "updatedAt": "2026-11-18T16:40:00Z",
+    "messages": [
+      { "author": "Iván Berrocal", "text": "La batería solo dura la mitad que al principio. Llamadme al +34 699-112-233, soy Iván." },
+      { "author": "Soporte", "text": "Iván, necesitamos hacer un diagnóstico de la batería. Está en garantía durante 2 años." }
+    ]
+  },
+  {
+    "id": "TK-2003",
+    "product": "Casco",
+    "status": "closed",
+    "updatedAt": "2026-12-02T09:05:00Z",
+    "messages": [
+      { "author": "Lucía del Olmo", "text": "Quiero devolver un casco que compré hace una semana. Soy Lucía del Olmo, teléfono 911.22.33.44." },
+      { "author": "Soporte", "text": "Sin problema, Lucía. Trae el casco sin usar y la factura. El reembolso tarda como máximo 14 días." }
+    ]
+  },
+  {
+    "id": "TK-2004",
+    "product": "Bicicleta de montaña",
+    "status": "pending",
+    "updatedAt": "2026-12-12T18:22:00Z",
+    "messages": [
+      { "author": "Óscar Villalba", "text": "Los frenos chirrían mucho desde la revisión. Podéis escribir o llamar al 654987321." },
+      { "author": "Soporte", "text": "Óscar, puede ser que las pastillas estén contaminadas. Te llamamos mañana." },
+      { "author": "Óscar Villalba", "text": "Mejor llamad a mi pareja, Marta, al (655) 44 33 22, porque yo estaré trabajando." }
+    ]
+  },
+  {
+    "id": "TK-2005",
+    "product": "Recambios",
+    "status": "closed",
+    "updatedAt": "2026-12-20T12:00:00Z",
+    "messages": [
+      { "author": "Rosa Iturbe", "text": "¿Tenéis la cubierta CUB-28? El pedido 20261215 no me ha llegado. Rosa, 600 00 11 22." },
+      { "author": "Soporte", "text": "Rosa, la cubierta cuesta 31 € y el pedido sale hoy." }
+    ]
+  }
+]
