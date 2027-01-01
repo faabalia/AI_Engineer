@@ -48,7 +48,7 @@ class TicketConnector:
 
         return CanonicalDocument(
             id=raw.source.id,
-            source=raw.source.type,
+            source=raw.source.path.as_posix(),
             title=title,
             text="\n".join(lines),
             updated_at=datetime.fromisoformat(ticket["updatedAt"]),

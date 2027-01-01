@@ -1,6 +1,6 @@
 ---
 id: web-mantenimiento-cadena
-source: web
+source: fuentes/web/mantenimiento-cadena.html
 title: Cómo cuidar la cadena
 updated_at: 2027-01-01T08:58:18.787678+00:00
 allowed_groups: [empleados, clientes]

@@ -13,7 +13,7 @@ SOURCES = [Source(i, SourceType.WEB, Path(f"{i}.html"), ("empleados",)) for i in
 
 
 def document(source):
-    return CanonicalDocument(source.id, source.type, "T", "texto", NOW, source.allowed_groups)
+    return CanonicalDocument(source.id, source.path.as_posix(), "T", "texto", NOW, source.allowed_groups)
 
 
 def run(fail_at: str | None = None):
@@ -63,5 +63,5 @@ def test_records_the_phase_and_goes_on(fail_at, phase):
 def test_report_as_json():
     data = json.loads(report_to_json(run("load")[0]))
     assert (data["total"], data["loaded_count"], data["error_count"]) == (3, 2, 1)
-    assert data["loaded"][0] == {"id": "a", "source": "web", "title": "T"}
+    assert data["loaded"][0] == {"id": "a", "source": "a.html", "title": "T"}
     assert data["errors"] == [{"source_id": "b", "phase": "load", "message": "falla load"}]

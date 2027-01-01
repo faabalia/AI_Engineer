@@ -39,7 +39,7 @@ class CanonicalDocument:
     """El formato común en el que acaban todas las fuentes."""
 
     id: str
-    source: SourceType
+    source: str  # ruta de la fuente; cambia si el fichero se renombra
     title: str
     text: str  # Markdown
     updated_at: datetime

@@ -30,7 +30,7 @@ def test_converts_tags_to_markdown():
 
 def test_copies_metadata_from_the_source():
     document = transform("<main><h1>T</h1></main>")
-    assert (document.id, document.source) == ("web-a", SourceType.WEB)
+    assert (document.id, document.source) == ("web-a", "a.html")
     assert document.allowed_groups == ("empleados",)
     assert document.updated_at == NOW
 

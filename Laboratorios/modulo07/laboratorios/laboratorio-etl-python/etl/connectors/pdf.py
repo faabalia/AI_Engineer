@@ -74,7 +74,7 @@ class PdfConnector:
         text = merge_split_tables(promote_title(markdown, title))
         return CanonicalDocument(
             id=raw.source.id,
-            source=raw.source.type,
+            source=raw.source.path.as_posix(),
             title=title,
             text=text,
             updated_at=raw.modified_at,

@@ -5,7 +5,7 @@ from pathlib import Path
 import psycopg
 from psycopg.rows import dict_row
 
-from etl.models import CanonicalDocument, SourceType
+from etl.models import CanonicalDocument
 
 SCHEMA_FILE = Path(__file__).resolve().parent.parent / "esquema.sql"
 
@@ -36,7 +36,7 @@ def upsert_document(connection: psycopg.Connection, document: CanonicalDocument)
     # Los valores van como parámetros, nunca pegados al texto del SQL.
     connection.execute(UPSERT, {
         "id": document.id,
-        "source": document.source.value,
+        "source": document.source,
         "title": document.title,
         "text": document.text,
         "updated_at": document.updated_at,
@@ -57,6 +57,5 @@ def get_document(connection: psycopg.Connection, document_id: str) -> CanonicalD
         ).fetchone()
     if row is None:
         return None
-    row["source"] = SourceType(row["source"])
     row["allowed_groups"] = tuple(row["allowed_groups"])
     return CanonicalDocument(**row)

@@ -38,7 +38,7 @@ class WebConnector:
         text = markdownify(str(content), heading_style="ATX", bullets="-")
         return CanonicalDocument(
             id=raw.source.id,
-            source=raw.source.type,
+            source=raw.source.path.as_posix(),
             title=title,
             text=re.sub(r"\n{3,}", "\n\n", text).strip(),
             updated_at=raw.modified_at,

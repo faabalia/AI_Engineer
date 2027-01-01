@@ -1,6 +1,6 @@
 ---
 id: ticket-TK-2004
-source: ticket
+source: fuentes/tickets.json
 title: Ticket TK-2004 · Bicicleta de montaña
 updated_at: 2026-12-12T18:22:00+00:00
 allowed_groups: [empleados]

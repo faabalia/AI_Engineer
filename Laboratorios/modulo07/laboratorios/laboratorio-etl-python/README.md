@@ -57,6 +57,7 @@ Lo que Docling no resuelve y hace el conector: poner el título (el encabezado m
 ## Decisiones de diseño
 
 - **Id estable** de `fuentes.json`: renombrar un fichero no crea un documento nuevo.
+- **`source` es la ruta:** guarda el `path` de `fuentes.json`, así que cada documento se puede rastrear hasta su fichero (los cinco tickets comparten `fuentes/tickets.json`). El tipo ya va en el prefijo del `id`.
 - **Idempotencia:** `INSERT ... ON CONFLICT (id) DO UPDATE`. Cada documento se confirma por separado.
 - **Un ticket = un documento.** Cada ticket tiene su entrada en `fuentes.json` (con `ticketId`).
 - **`%PDF-` se valida al inicio de `transform`:** la trampa falla ahí y su copia queda en bronce.
@@ -75,7 +76,7 @@ Ejecutadas con `bash probar.sh`, partiendo de la tabla vacía.
 | 1 | 12 | 11 | 1 | **11** |
 | 2 | 12 | 11 | 1 | **11** |
 
-Son 3 `pdf`, 3 `web` y 5 `ticket`. En `bronze/` sí hay una copia nueva por ejecución: es un histórico.
+Por tipo de fuente son 3 `pdf`, 3 `web` y 5 `ticket`. En `bronze/` sí hay una copia nueva por ejecución: es un histórico.
 
 ### 2. El fichero trampa
 
@@ -87,7 +88,7 @@ pdf-horario-taller [transform]: No es un PDF válido: no empieza por "%PDF-" (em
 
 ### 3. Renombrar un PDF
 
-`manual-taller.pdf` pasa a `manual-v2.pdf` y se cambia solo su `path` en `fuentes.json`. Siguen **11 filas**, con una sola fila "Manual de taller" y el mismo id, `pdf-manual-taller`.
+`manual-taller.pdf` pasa a `manual-v2.pdf` y se cambia solo su `path` en `fuentes.json`. Siguen **11 filas**, con una sola fila "Manual de taller" y el mismo id, `pdf-manual-taller`. Su `source` pasa a ser `fuentes/pdf/manual-v2.pdf`.
 
 ## Límites conocidos
 

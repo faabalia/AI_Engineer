@@ -24,7 +24,7 @@ Pedalumbre, una tienda de bicis inventada. Mismo enunciado que la versión en Ty
 
 **Estructurado, semiestructurado, no estructurado.** Una tabla SQL; un JSON o un HTML; un PDF o un texto libre. El PDF es el peor: guarda **posiciones de letras**, no párrafos ni tablas.
 
-**Documento canónico.** Un solo formato para todas las fuentes: `id`, `source`, `title`, `text` (Markdown), `updated_at`, `allowed_groups`. Lo que viene después (chunking, embeddings, búsqueda) no necesita saber de dónde salió.
+**Documento canónico.** Un solo formato para todas las fuentes: `id`, `source`, `title`, `text` (Markdown), `updated_at`, `allowed_groups`. Lo que viene después (chunking, embeddings, búsqueda) no necesita saber de dónde salió. `source` guarda la **ruta** de la fuente (no el tipo) para rastrear el fichero; al renombrarlo, el upsert la actualiza en la misma fila.
 
 **Arquitectura medallón.** Bronce: el original, sin tocar. Plata: limpio y con formato común (la tabla). Oro: listo para un uso concreto (no se hace aquí).
 
@@ -217,7 +217,7 @@ La idea importante: la arquitectura es la misma. Cambia el lenguaje y la calidad
 3. Para tener el original si `transform` falla o mejora, sin releer el origen.
 4. Es solo parte del nombre; se comprueban los bytes.
 5. Extraer da letras; analizar dice qué es cada bloque y cómo se relaciona.
-6. Un valor en `SourceType`, un conector con `extract` y `transform`, registrarlo en `create_connectors` y ampliar el `CHECK` de la tabla (recreándola o con `ALTER TABLE`). `pipeline.py` no cambia. Si necesita campos propios, también `sources.py`.
+6. Un valor en `SourceType`, un conector con `extract` y `transform`, registrarlo en `create_connectors`. La tabla no cambia, porque `source` es la ruta. `pipeline.py` no cambia. Si necesita campos propios, también `sources.py`.
 7. Con una sola transacción, un fallo desharía las cargas buenas.
 8. `Marta`: no es `author` de ningún mensaje.
 9. No: si el documento pasa a tener menos chunks, sobran los antiguos. Habría que borrarlos e insertar los nuevos en una misma transacción.

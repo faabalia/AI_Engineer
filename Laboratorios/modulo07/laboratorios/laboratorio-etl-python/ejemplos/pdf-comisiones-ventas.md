@@ -1,6 +1,6 @@
 ---
 id: pdf-comisiones-ventas
-source: pdf
+source: fuentes/pdf/comisiones-ventas.pdf
 title: Comisiones de ventas
 updated_at: 2027-01-01T08:57:16.470189+00:00
 allowed_groups: [directivos]

@@ -40,5 +40,6 @@ run >/dev/null
 check "filas tras renombrar" "$(rows)" 11
 check "filas del manual" "$(sql "SELECT count(*) FROM canonical_documents WHERE title = 'Manual de taller'")" 1
 check "id del manual" "$(sql "SELECT id FROM canonical_documents WHERE title = 'Manual de taller'")" pdf-manual-taller
+check "ruta nueva en source" "$(sql "SELECT source FROM canonical_documents WHERE id = 'pdf-manual-taller'")" "$NEW"
 
 exit $failed

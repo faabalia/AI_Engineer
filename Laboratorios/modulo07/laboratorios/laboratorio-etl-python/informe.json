@@ -5,57 +5,57 @@
   "loaded": [
     {
       "id": "pdf-manual-taller",
-      "source": "pdf",
+      "source": "fuentes/pdf/manual-taller.pdf",
       "title": "Manual de taller"
     },
     {
       "id": "pdf-tarifas-taller",
-      "source": "pdf",
+      "source": "fuentes/pdf/tarifas-taller.pdf",
       "title": "Tarifas de taller"
     },
     {
       "id": "pdf-comisiones-ventas",
-      "source": "pdf",
+      "source": "fuentes/pdf/comisiones-ventas.pdf",
       "title": "Comisiones de ventas"
     },
     {
       "id": "web-mantenimiento-cadena",
-      "source": "web",
+      "source": "fuentes/web/mantenimiento-cadena.html",
       "title": "Cómo cuidar la cadena"
     },
     {
       "id": "web-cambios-devoluciones",
-      "source": "web",
+      "source": "fuentes/web/cambios-y-devoluciones.html",
       "title": "Cambios y devoluciones"
     },
     {
       "id": "web-bateria-electrica",
-      "source": "web",
+      "source": "fuentes/web/bateria-electrica.html",
       "title": "Batería de tu bicicleta eléctrica"
     },
     {
       "id": "ticket-TK-2001",
-      "source": "ticket",
+      "source": "fuentes/tickets.json",
       "title": "Ticket TK-2001 · Bicicleta urbana"
     },
     {
       "id": "ticket-TK-2002",
-      "source": "ticket",
+      "source": "fuentes/tickets.json",
       "title": "Ticket TK-2002 · Bicicleta eléctrica"
     },
     {
       "id": "ticket-TK-2003",
-      "source": "ticket",
+      "source": "fuentes/tickets.json",
       "title": "Ticket TK-2003 · Casco"
     },
     {
       "id": "ticket-TK-2004",
-      "source": "ticket",
+      "source": "fuentes/tickets.json",
       "title": "Ticket TK-2004 · Bicicleta de montaña"
     },
     {
       "id": "ticket-TK-2005",
-      "source": "ticket",
+      "source": "fuentes/tickets.json",
       "title": "Ticket TK-2005 · Recambios"
     }
   ],

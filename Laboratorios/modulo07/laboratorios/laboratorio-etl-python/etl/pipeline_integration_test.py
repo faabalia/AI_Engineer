@@ -9,7 +9,7 @@ import pytest
 
 from etl.bronze import save_to_bronze
 from etl.connectors import create_connectors
-from etl.db import count_documents, upsert_document
+from etl.db import count_documents, get_document, upsert_document
 from etl.pipeline import run_pipeline
 from etl.sources import load_sources
 
@@ -41,3 +41,5 @@ def test_load_twice_rename_a_pdf_and_survive_the_trap(connection, tmp_path):
     inventory.write_text(inventory.read_text().replace("manual-taller.pdf", "manual-v2.pdf"))
     assert len(run().loaded) == 11
     assert count_documents(connection) == 11
+    renamed = get_document(connection, "pdf-manual-taller")
+    assert renamed.source == "fuentes/pdf/manual-v2.pdf"
