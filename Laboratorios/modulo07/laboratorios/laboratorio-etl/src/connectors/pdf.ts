@@ -94,7 +94,7 @@ export function createPdfConnector(baseDir: string = process.cwd()): Connector {
 
       return {
         id: raw.source.id,
-        source: raw.source.type,
+        source: raw.source.path,
         title,
         text: markdown,
         updatedAt: raw.modifiedAt,

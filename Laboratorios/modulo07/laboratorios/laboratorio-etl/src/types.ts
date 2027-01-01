@@ -34,8 +34,8 @@ export type RawDocument = {
 /** El formato único (capa plata) que consume el resto del sistema, venga de donde venga. */
 export type CanonicalDocument = {
   id: string;
-  /** Tipo de la fuente de origen: sirve para trazar de dónde salió el documento. */
-  source: SourceType;
+  /** Ruta de la fuente de origen: sirve para trazar de dónde salió el documento. Cambia si el fichero se renombra. */
+  source: string;
   title: string;
   /** Markdown limpio. */
   text: string;
@@ -67,7 +67,7 @@ export type PipelineError = {
 /** Resumen de un documento cargado (el informe no repite todo el texto). */
 export type LoadedDocument = {
   id: string;
-  source: SourceType;
+  source: string;
   title: string;
 };
 

@@ -132,7 +132,7 @@ describe("PDFs reales del laboratorio: hechos conocidos", () => {
     const doc = await convert("politica-privacidad.pdf", "pdf-politica-privacidad");
     expect(doc.title).toBe("Política de privacidad y protección de datos");
     expect(doc.id).toBe("pdf-politica-privacidad");
-    expect(doc.source).toBe("pdf");
+    expect(doc.source).toBe("fuentes/pdf/politica-privacidad.pdf");
     expect(doc.allowedGroups).toEqual(["directivos"]);
     expect(doc.text.startsWith("# Política de privacidad y protección de datos\n\n## 1. Objeto")).toBe(true);
     expect(doc.text).toContain("trata los datos personales de sus clientes y los datos clínicos de sus pacientes.");

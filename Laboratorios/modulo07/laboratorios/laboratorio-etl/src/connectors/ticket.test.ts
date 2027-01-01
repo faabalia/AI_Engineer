@@ -36,7 +36,7 @@ describe("ticketConnector.transform", () => {
   it("convierte el ticket entero en un único documento con todos los mensajes", async () => {
     const doc = await ticketConnector.transform(rawTicket(ticket));
     expect(doc.id).toBe("ticket-TK-9");
-    expect(doc.source).toBe("ticket");
+    expect(doc.source).toBe(source.path);
     expect(doc.title).toBe("Ticket TK-9 - Vacunación");
     expect(doc.updatedAt).toEqual(new Date("2026-11-03T10:15:00Z"));
     expect(doc.allowedGroups).toEqual(["empleados"]);

@@ -117,7 +117,7 @@ export function createTicketConnector(
 
       return {
         id: raw.source.id,
-        source: raw.source.type,
+        source: raw.source.path,
         title: `Ticket ${ticket.id} - ${ticket.product}`,
         text,
         updatedAt: new Date(ticket.updatedAt),

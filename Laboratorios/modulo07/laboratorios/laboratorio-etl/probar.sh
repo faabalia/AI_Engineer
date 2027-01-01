@@ -83,7 +83,7 @@ sed -i.tmp "s#$PDF#$PDF_RENOMBRADO#" fuentes.json && rm -f fuentes.json.tmp
 npm run -s pipeline | grep -E "cargados|Errores"
 comprobar "filas tras renombrar (sin documento nuevo)" 11 "$(filas)"
 comprobar "mismos ids que antes" "$ANTES" "$(sql "SELECT id FROM canonical_documents ORDER BY id" | md5)"
-comprobar "la fuente renombrada se sigue cargando con su id" 1 "$(sql "SELECT count(*) FROM canonical_documents WHERE id='pdf-manual-urgencias'")"
+comprobar "su fila guarda la ruta nueva en source" "$PDF_RENOMBRADO" "$(sql "SELECT source FROM canonical_documents WHERE id='pdf-manual-urgencias'")"
 
 # --- Restauración y resumen -------------------------------------------------------
 titulo "Restaurando ficheros"

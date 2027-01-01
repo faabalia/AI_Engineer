@@ -22,7 +22,7 @@ function fakeConnector(type: SourceType, calls: string[], fail: Record<string, "
       if (fail[raw.source.id] === "transform") throw new Error(`contenido inválido en ${raw.source.id}`);
       return {
         id: raw.source.id,
-        source: type,
+        source: raw.source.path,
         title: `Título ${raw.source.id}`,
         text: "x",
         updatedAt: new Date(),
@@ -60,9 +60,9 @@ describe("runPipeline", () => {
     const report = await runPipeline([source("a"), source("b", "web"), source("c", "ticket")], deps);
     expect(report.errors).toEqual([]);
     expect(report.loaded).toEqual([
-      { id: "a", source: "pdf", title: "Título a" },
-      { id: "b", source: "web", title: "Título b" },
-      { id: "c", source: "ticket", title: "Título c" },
+      { id: "a", source: "fuentes/a", title: "Título a" },
+      { id: "b", source: "fuentes/b", title: "Título b" },
+      { id: "c", source: "fuentes/c", title: "Título c" },
     ]);
   });
 
@@ -80,7 +80,7 @@ describe("runPipeline", () => {
   it("usa el conector que corresponde al tipo de cada fuente", async () => {
     const { deps } = setup();
     const report = await runPipeline([source("a", "ticket")], deps);
-    expect(report.loaded[0]?.source).toBe("ticket");
+    expect(report.loaded[0]?.source).toBe("fuentes/a");
   });
 
   describe("errores", () => {

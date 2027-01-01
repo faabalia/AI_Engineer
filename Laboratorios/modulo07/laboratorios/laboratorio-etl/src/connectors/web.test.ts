@@ -41,7 +41,7 @@ describe("webConnector.transform", () => {
     const doc = await webConnector.transform(rawFrom("<h1>  Título   con\n espacios </h1><p>x</p>"));
     expect(doc).toMatchObject({
       id: "web-prueba",
-      source: "web",
+      source: "pagina.html",
       title: "Título con espacios",
       updatedAt: new Date("2026-12-01T08:00:00Z"),
       allowedGroups: ["empleados", "clientes"],

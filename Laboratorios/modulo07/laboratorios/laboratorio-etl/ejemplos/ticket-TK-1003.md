@@ -1,6 +1,6 @@
 ---
 id: ticket-TK-1003
-source: ticket
+source: fuentes/tickets.json
 title: "Ticket TK-1003 - Urgencias"
 updatedAt: 2026-11-14T23:05:00.000Z
 allowedGroups: ["empleados"]

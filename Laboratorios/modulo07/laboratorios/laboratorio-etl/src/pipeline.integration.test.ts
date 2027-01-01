@@ -100,6 +100,8 @@ describe("pipeline completo con las fuentes reales", () => {
     const after = await pool.query("SELECT id FROM canonical_documents ORDER BY id");
     expect(after.rows).toEqual(before.rows);
     expect(after.rowCount).toBe(11);
+    const renamed = await pool.query("SELECT source FROM canonical_documents WHERE id = 'pdf-manual-urgencias'");
+    expect(renamed.rows[0].source).toBe("fuentes/pdf/urgencias-v2.pdf");
   });
 
   it("los permisos de la fuente llegan a la base: retribución solo para directivos", async () => {
@@ -108,7 +110,7 @@ describe("pipeline completo con las fuentes reales", () => {
   });
 
   it("ningún ticket guardado en la base contiene teléfonos ni nombres de clientes", async () => {
-    const { rows } = await pool.query("SELECT text FROM canonical_documents WHERE source = 'ticket'");
+    const { rows } = await pool.query("SELECT text FROM canonical_documents WHERE id LIKE 'ticket-%'");
     expect(rows).toHaveLength(5);
     for (const { text } of rows as { text: string }[]) {
       expect(text).not.toMatch(/Marta|Jorge|Lucía|Andrés|Carmen|Ibáñez|Salas|Ferrer|Pons|Ortuño/);

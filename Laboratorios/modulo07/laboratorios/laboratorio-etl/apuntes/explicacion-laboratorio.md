@@ -54,7 +54,7 @@ El **mismo formato de salida** sea cual sea el origen. Igual que abstraerse del 
 ```ts
 type CanonicalDocument = {
   id: string;
-  source: SourceType;      // "pdf" | "web" | "ticket"
+  source: string;          // ruta de la fuente, ej. "fuentes/pdf/a.pdf"
   title: string;
   text: string;            // Markdown limpio
   updatedAt: Date;
@@ -63,7 +63,7 @@ type CanonicalDocument = {
 ```
 
 - `text` en **Markdown**: los LLMs lo manejan muy bien y conserva estructura (títulos, listas) con la simplicidad del texto plano.
-- `source` permite **trazar** de dónde salió un documento si hay errores.
+- `source` guarda la **ruta** de la fuente para poder **trazar** de qué fichero salió un documento. El tipo (`pdf`) no bastaría: no dice cuál. Si el fichero se renombra, el upsert actualiza `source` en la misma fila porque el `id` no cambia.
 - `allowedGroups` es **fundamental**: si un documento solo lo ven los directivos, su versión canónica debe reflejarlo. Si no, el RAG lo sirve a cualquiera.
 
 ### Arquitectura medallón
@@ -457,7 +457,7 @@ bronze/pdf-manual-urgencias/2026-12-26T09-37-19-164Z.pdf
 ```sql
 CREATE TABLE IF NOT EXISTS canonical_documents (
   id             TEXT PRIMARY KEY,
-  source         TEXT        NOT NULL CHECK (source IN ('pdf', 'web', 'ticket')),
+  source         TEXT        NOT NULL,
   title          TEXT        NOT NULL,
   text           TEXT        NOT NULL,
   updated_at     TIMESTAMPTZ NOT NULL,
@@ -468,7 +468,7 @@ CREATE TABLE IF NOT EXISTS canonical_documents (
 
 - `IF NOT EXISTS` → se puede ejecutar siempre sin error ni pérdida de datos.
 - **`PRIMARY KEY` sobre `id`** → es lo que permite `ON CONFLICT (id)`.
-- `CHECK` sobre `source` → segunda barrera además de TypeScript.
+- `ALTER TABLE ... DROP CONSTRAINT IF EXISTS` (al final del fichero) → quita el `CHECK` que tenía `source` antes. Hace falta porque `IF NOT EXISTS` no modifica una tabla ya creada.
 - `TEXT[]` → array nativo de Postgres para los grupos.
 - `ingested_at` → cuándo se cargó por última vez.
 
@@ -568,7 +568,7 @@ Se renombró `manual-urgencias.pdf` → `urgencias-v2.pdf` y se cambió **solo e
 ```markdown
 ---
 id: ticket-TK-1003
-source: ticket
+source: fuentes/tickets.json
 title: "Ticket TK-1003 - Urgencias"
 updatedAt: 2026-11-14T23:05:00.000Z
 allowedGroups: ["empleados"]

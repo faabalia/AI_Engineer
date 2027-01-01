@@ -1,6 +1,6 @@
 ---
 id: pdf-manual-urgencias
-source: pdf
+source: fuentes/pdf/manual-urgencias.pdf
 title: "Manual de urgencias veterinarias"
 updatedAt: 2026-12-26T09:18:40.896Z
 allowedGroups: ["empleados"]

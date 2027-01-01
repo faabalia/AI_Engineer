@@ -14,7 +14,7 @@ let pool: pg.Pool;
 
 const doc = (overrides: Partial<CanonicalDocument> = {}): CanonicalDocument => ({
   id: "pdf-a",
-  source: "pdf",
+  source: "fuentes/pdf/a.pdf",
   title: "Título",
   text: "# Título\n\nCafé con ñ y acentos: clínica.",
   updatedAt: new Date("2026-12-01T08:00:00Z"),
@@ -46,8 +46,14 @@ describe("esquema.sql", () => {
     expect(rows).toHaveLength(1);
   });
 
-  it("rechaza un source que no sea pdf, web o ticket", async () => {
-    await expect(createPostgresLoader(pool)(doc({ id: "mal", source: "email" as never }))).rejects.toThrow();
+  it("actualiza una tabla antigua cuyo CHECK solo admitía el tipo en source", async () => {
+    await pool.query(
+      "ALTER TABLE canonical_documents ADD CONSTRAINT canonical_documents_source_check CHECK (source IN ('pdf', 'web', 'ticket')) NOT VALID",
+    );
+    await expect(createPostgresLoader(pool)(doc({ id: "antigua" }))).rejects.toThrow();
+    await applySchema(pool);
+    await createPostgresLoader(pool)(doc({ id: "antigua" }));
+    expect((await getDocument(pool, "antigua"))?.source).toBe("fuentes/pdf/a.pdf");
   });
 });
 
@@ -57,7 +63,7 @@ describe("createPostgresLoader", () => {
     const { rows } = await pool.query("SELECT * FROM canonical_documents WHERE id = 'ida-vuelta'");
     expect(rows[0]).toMatchObject({
       id: "ida-vuelta",
-      source: "pdf",
+      source: "fuentes/pdf/a.pdf",
       title: "Título",
       text: "# Título\n\nCafé con ñ y acentos: clínica.",
       updated_at: new Date("2026-12-01T08:00:00Z"),
@@ -102,8 +108,9 @@ describe("createPostgresLoader", () => {
     const load = createPostgresLoader(pool);
     await load(doc({ id: "pdf-renombrado", text: "mismo contenido" }));
     const before = await countDocuments(pool);
-    await load(doc({ id: "pdf-renombrado", text: "mismo contenido" })); // misma fuente, otra ruta en disco
+    await load(doc({ id: "pdf-renombrado", text: "mismo contenido", source: "fuentes/pdf/b.pdf" }));
     expect(await countDocuments(pool)).toBe(before);
+    expect((await getDocument(pool, "pdf-renombrado"))?.source).toBe("fuentes/pdf/b.pdf");
   });
 
   it("un documento inválido no deja nada a medias", async () => {

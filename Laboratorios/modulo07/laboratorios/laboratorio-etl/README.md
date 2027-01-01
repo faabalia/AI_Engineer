@@ -42,6 +42,7 @@ Otros comandos: `npm test` (112 tests unitarios, sin Docker), `npm run test:inte
 ## Decisiones de diseño
 
 - **Id estable:** viene de `fuentes.json`. Por eso renombrar un fichero no crea un documento nuevo.
+- **`source` es la ruta:** guarda el `path` de `fuentes.json`, así que cada documento se puede rastrear hasta su fichero (los cinco tickets comparten `fuentes/tickets.json`). El tipo no se repite: ya va en el prefijo del `id`.
 - **Idempotencia:** `INSERT ... ON CONFLICT (id) DO UPDATE`. Un solo `INSERT` es atómico, así que no hace falta una transacción explícita (con varios chunks por documento sí haría falta).
 - **Un ticket = un documento:** con todos sus mensajes. Cada ticket tiene su entrada en `fuentes.json` (con `ticketId`) porque `transform()` devuelve un único documento.
 - **Validación `%PDF-`:** al inicio de `transform()` del conector de PDF, antes de pasar el contenido al parser. Por eso la trampa falla en `transform` y su copia en bruto queda guardada en bronce.
@@ -60,7 +61,7 @@ Resultados reales, ejecutados con `npm run pipeline` contra el Postgres de `comp
 | 1 | 12 | 11 | 1 | **11** |
 | 2 | 12 | 11 | 1 | **11** |
 
-Reparto en la tabla: 3 `pdf`, 3 `web`, 5 `ticket`. La segunda ejecución actualiza las filas existentes (`ingested_at` cambia) pero no añade ninguna. En `bronze/` sí hay una copia nueva por ejecución: bronce es un histórico, la idempotencia es propiedad de la capa plata.
+Reparto en la tabla por tipo de fuente: 3 `pdf`, 3 `web`, 5 `ticket`. La segunda ejecución actualiza las filas existentes (`ingested_at` cambia) pero no añade ninguna. En `bronze/` sí hay una copia nueva por ejecución: bronce es un histórico, la idempotencia es propiedad de la capa plata.
 
 ### 2. El fichero trampa
 
@@ -77,7 +78,7 @@ pdf-calendario-vacunacion [transform]: El fichero no es un PDF válido: no empie
 Se renombró `fuentes/pdf/manual-urgencias.pdf` a `urgencias-v2.pdf` y se cambió solo su `path` en `fuentes.json` (el `id` `pdf-manual-urgencias` no se tocó). Tras volver a ejecutar:
 
 - Siguen **11 filas**, sin documento nuevo.
-- La fila `pdf-manual-urgencias` es la misma (mismo `id`, mismo título).
+- La fila `pdf-manual-urgencias` es la misma (mismo `id`, mismo título) y su `source` pasa a ser `fuentes/pdf/urgencias-v2.pdf`.
 - Bronce guardó una copia más de esa fuente, ahora leída desde la nueva ruta.
 
 Si el id saliera del nombre del fichero, habría aparecido un documento nuevo y quedaría el antiguo huérfano en la base.

@@ -1,6 +1,6 @@
 ---
 id: web-vacunacion-cachorros
-source: web
+source: fuentes/web/vacunacion-cachorros.html
 title: "Vacunación de cachorros"
 updatedAt: 2026-12-26T09:18:40.111Z
 allowedGroups: ["empleados","clientes"]
